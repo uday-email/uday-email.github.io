@@ -301,3 +301,13 @@ section.concepts,section.flows,section.subs,section.loyalty,section.how{padding-
   .win img{transition:none}
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
+
+/* link to /how-we-work/ (HelloFOP-style card) */
+.hww-link{display:flex;align-items:center;gap:18px;margin:6px 0 34px;padding:18px 22px;background:#f4f1ec;border:1px solid #e5e1da;border-radius:20px;text-decoration:none;color:#1b1d26;font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.hww-link:hover{color:#1b1d26;transform:translateY(-3px);box-shadow:0 28px 48px -32px #1b1d2647}
+.hww-link img{width:56px;height:56px;border-radius:50%;flex:none}
+.hww-link>span{display:flex;flex-direction:column;gap:2px;line-height:1.4}
+.hww-link b{font-size:18px;font-weight:750;letter-spacing:-.01em}
+.hww-link>span>span{font-size:15px;color:#555866}
+.hww-link em{margin-left:auto;flex:none;font-style:normal;font-weight:700;font-size:15px;background:#1b1d26;color:#fff;border-radius:12px;padding:11px 16px}
+@media (max-width:640px){.hww-link{flex-wrap:wrap;gap:12px}.hww-link em{margin-left:0}}
