@@ -67,15 +67,17 @@
   /* portal places */
   var places = $$('.places [role="tab"]');
   if (places.length) {
-    var navItems = $$('.ph-nav i');
     var pc = tabs(places, function (i) {
-      var s = places[i].getAttribute('data-s');
-      navItems.forEach(function (n) { n.classList.toggle('on', n.getAttribute('data-s') === s); });
+      var img = document.getElementById(places[i].getAttribute('aria-controls'));
+      if (img && img.loading === 'lazy') img.loading = 'eager';
     });
     var cyc = null, took = false;
     var stopP = function () { took = true; if (cyc) { clearInterval(cyc); cyc = null; } };
     keys(places, pc, stopP);
     pc.show(0);
+    // load the other screens once the portal is close, so switching never shows a blank phone
+    var warm = function () { $$('.ph-screen img').forEach(function (im) { im.loading = 'eager'; if (im.hidden) { var x = new Image(); x.src = im.currentSrc || im.src; } }); };
+    if (hasIO) { var wio = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { warm(); wio.disconnect(); } }, { rootMargin: '600px 0px' }); wio.observe($('.portal-body')); } else warm();
     var phone = $('.phone'); if (phone) phone.addEventListener('pointerdown', stopP);
     if (hasIO && !reduce) {
       new IntersectionObserver(function (es) {

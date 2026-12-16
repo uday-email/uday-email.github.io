@@ -314,3 +314,10 @@
   .edits s{background-size:100% 2.5px}
   .tog.on{background:var(--blue)}.tog.on i{transform:translateX(18px)}
 }
+
+/* the phone now shows real HelloFOP screenshots */
+.phone.shot{height:auto;background:#f4f1ec}
+.phone.shot .ph-status{background:#f4f1ec}
+.ph-screen{position:relative;aspect-ratio:390/844;overflow:hidden;background:#f4f1ec}
+.ph-screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;animation:scr .45s cubic-bezier(.22,1,.36,1)}
+.ph-screen img[hidden]{display:none}

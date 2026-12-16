@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400;1,7..72,500&family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=6">
-<link rel="stylesheet" href="/assets/hww.css?v=2">
+<link rel="stylesheet" href="/assets/hww.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -89,11 +89,11 @@
       <p>You get your own client portal. Every task, design, file, update and invoice, live, in one place. You never have to ask where things stand.</p>
       <a class="textlink" href="#portal">Look inside the portal ↓</a>
       <ul class="switches" aria-hidden="true">
-        <li><span>Black Friday · Email 2</span><b class="tog on"><i></i></b></li>
+        <li><span>Email 2: the sale opens</span><b class="tog on"><i></i></b></li>
         <li><span>Welcome flow rebuild</span><b class="tog on"><i></i></b></li>
-        <li><span>November report</span><b class="tog on"><i></i></b></li>
+        <li><span>Our internal notes</span><b class="tog"><i></i></b></li>
       </ul>
-      <p class="hand h-note">switched on for you, from day one</p>
+      <p class="hand h-note">the work is yours to see. our scratch notes stay with us</p>
     </article>
 
     <article class="habit reveal">
@@ -158,116 +158,43 @@
 <section class="hw-sec wrap" id="portal" aria-labelledby="portal-h">
   <div class="sec-head">
     <h2 id="portal-h">Your portal. Open it <mark>any time.</mark></h2>
-    <p>Seven places, and nothing to learn. Pick one to see it on your phone. This is HelloFOP's client portal, the one you'd get.</p>
+    <p>These are real screens from HelloFOP's client portal, the one you'd get. Pick one to see it on the phone.</p>
   </div>
 
   <div class="portal-body">
-    <div class="places" role="tablist" aria-label="Places in your portal" aria-orientation="vertical">
-      <button class="place" role="tab" id="t-home" aria-controls="s-home" aria-selected="true" data-s="home"><b>Home</b><span>What needs you, at the top. Then where every project stands.</span></button>
-      <button class="place" role="tab" id="t-updates" aria-controls="s-updates" aria-selected="false" tabindex="-1" data-s="updates"><b>Updates</b><span>Short notes from us as things move, beside the work we finish.</span></button>
-      <button class="place" role="tab" id="t-work" aria-controls="s-work" aria-selected="false" tabindex="-1" data-s="work"><b>Work</b><span>Every task we share, with its status. Some are yours, and say so.</span></button>
-      <button class="place" role="tab" id="t-calendar" aria-controls="s-calendar" aria-selected="false" tabindex="-1" data-s="calendar"><b>Calendar</b><span>Your send calendar: every campaign, every review call.</span></button>
-      <button class="place" role="tab" id="t-messages" aria-controls="s-messages" aria-selected="false" tabindex="-1" data-s="messages"><b>Messages</b><span>A conversation beside every design, and one for everything else.</span></button>
-      <button class="place" role="tab" id="t-files" aria-controls="s-files" aria-selected="false" tabindex="-1" data-s="files"><b>Files</b><span>Designs, proofs, plans and reports. Documents open right there.</span></button>
-      <button class="place" role="tab" id="t-invoices" aria-controls="s-invoices" aria-selected="false" tabindex="-1" data-s="invoices"><b>Invoices</b><span>Each invoice beside the work it pays for.</span></button>
+    <div class="places" role="tablist" aria-label="Screens in your portal" aria-orientation="vertical">
+      <button class="place" role="tab" id="t-home" aria-controls="s-home" aria-selected="true" data-s="home"><b>Home</b><span>What needs you sits at the top: a sign-off, a task that's yours. Then ask Fop anything about the work.</span></button>
+      <button class="place" role="tab" id="t-week" aria-controls="s-week" aria-selected="false" tabindex="-1" data-s="week"><b>Fop's week</b><span>A plain summary: what we finished, what's due soon and when your next call is.</span></button>
+      <button class="place" role="tab" id="t-task" aria-controls="s-task" aria-selected="false" tabindex="-1" data-s="task"><b>A sign-off</b><span>Approve in one tap, or ask for a change. Either way it lands on our side at once.</span></button>
+      <button class="place" role="tab" id="t-project" aria-controls="s-project" aria-selected="false" tabindex="-1" data-s="project"><b>A project</b><span>How far along it is, what needs you, and every task, file and message in it.</span></button>
+      <button class="place" role="tab" id="t-chat" aria-controls="s-chat" aria-selected="false" tabindex="-1" data-s="chat"><b>Chat</b><span>A conversation beside every task, so feedback stays with the work it's about.</span></button>
+      <button class="place" role="tab" id="t-updates" aria-controls="s-updates" aria-selected="false" tabindex="-1" data-s="updates"><b>Updates</b><span>Short notes from us as the work moves, next to what we finish.</span></button>
+      <button class="place" role="tab" id="t-meetings" aria-controls="s-meetings" aria-selected="false" tabindex="-1" data-s="meetings"><b>Meetings</b><span>Every call and every big send on one list.</span></button>
     </div>
 
     <div class="phone-col">
-      <div class="phone" aria-live="polite">
+      <div class="phone shot">
         <div class="ph-status" aria-hidden="true"><span>9:41</span><span class="ph-url">client.hellofop.com</span><span class="ph-bat"></span></div>
-        <div class="ph-brand"><span class="ph-av">YB</span><div><b>Your Brand</b><small>with Uday Gurram</small></div></div>
-
-        <div class="screen" role="tabpanel" id="s-home" aria-labelledby="t-home">
-          <p class="sc-h">Hello there</p>
-          <p class="sc-sub">Here is where Uday stands on your work.</p>
-          <div class="stats"><span><b>1</b>needs you</span><span><b>3</b>in progress</span><span><b>2</b>planned</span><span><b>9</b>done</span></div>
-          <p class="sc-k">Needs you</p>
-          <div class="item need">
-            <b>Black Friday · Email 2 of 4</b>
-            <small>Uday asked for your sign-off</small>
-            <div class="mini-mail" aria-hidden="true"><i></i><i></i><i></i></div>
-            <div class="acts"><span class="a-ok">Approve</span><span class="a-ch">Ask for a change</span></div>
-          </div>
-          <p class="sc-k">Your projects</p>
-          <div class="proj"><span>Holiday campaigns</span><small>5 of 9 done</small><em style="--p:56%"></em></div>
-          <div class="proj"><span>Welcome flow rebuild</span><small>3 of 6 done</small><em style="--p:50%"></em></div>
+        <div class="ph-screen">
+          <img role="tabpanel" id="s-home" aria-labelledby="t-home" src="/assets/hellofop/portal/home.webp" width="780" height="1688" alt="HelloFOP client portal, Home: Needs you lists a task to do and a sign-off with Approve and Ask for a change, then Ask Fop about your work.">
+          <img role="tabpanel" id="s-week" aria-labelledby="t-week" src="/assets/hellofop/portal/week.webp" width="780" height="1688" alt="Fop's week: tasks finished this week, what is due soon, and the next call." hidden loading="lazy">
+          <img role="tabpanel" id="s-task" aria-labelledby="t-task" src="/assets/hellofop/portal/task.webp" width="780" height="1688" alt="A task waiting for the client's sign-off, with Approve and Ask for a change." hidden loading="lazy">
+          <img role="tabpanel" id="s-project" aria-labelledby="t-project" src="/assets/hellofop/portal/project.webp" width="780" height="1688" alt="A project page: 2 of 6 done, what needs you, and tabs for tasks, files and messages." hidden loading="lazy">
+          <img role="tabpanel" id="s-chat" aria-labelledby="t-chat" src="/assets/hellofop/portal/thread.webp" width="780" height="1688" alt="A conversation on a task between the client and Uday." hidden loading="lazy">
+          <img role="tabpanel" id="s-updates" aria-labelledby="t-updates" src="/assets/hellofop/portal/updates.webp" width="780" height="1688" alt="Updates from Uday, newest first, beside finished work and sign-off requests." hidden loading="lazy">
+          <img role="tabpanel" id="s-meetings" aria-labelledby="t-meetings" src="/assets/hellofop/portal/meetings.webp" width="780" height="1688" alt="Meetings: upcoming calls and sends." hidden loading="lazy">
         </div>
-
-        <div class="screen" role="tabpanel" id="s-updates" aria-labelledby="t-updates" hidden>
-          <p class="sc-h">Updates</p>
-          <p class="sc-sub">From Uday, newest first</p>
-          <div class="item"><small class="tag t-green">Deliverability</small><b>Inbox check passed</b><span>SPF, DKIM and DMARC all aligned. Black Friday sends are clear to go.</span><small>Today, 9:12</small></div>
-          <div class="item"><small class="tag t-apricot">Idea</small><b>A win-back flow for quiet buyers</b><span>Customers who haven't ordered in 90 days. Plan attached for your OK.</span><small>Yesterday</small></div>
-          <div class="item"><small class="tag">Shared</small><b>November report</b><span>What made money, and what we change in December.</span><small>Mon</small></div>
-          <div class="item"><small class="tag">Finished</small><b>Welcome email 1, redesigned</b><small>Fri</small></div>
-        </div>
-
-        <div class="screen" role="tabpanel" id="s-work" aria-labelledby="t-work" hidden>
-          <p class="sc-h">Work</p>
-          <p class="sc-sub">Holiday campaigns · 5 of 9 done</p>
-          <p class="sc-k">Needs you</p>
-          <div class="trow"><span>Pick the subject line, A or B</span><em class="st st-you">Yours to do</em></div>
-          <p class="sc-k">In progress</p>
-          <div class="trow"><span>Black Friday · Email 2 design</span><em class="st">Refining</em></div>
-          <div class="trow"><span>Browse abandonment flow</span><em class="st">Building</em></div>
-          <p class="sc-k">Planned</p>
-          <div class="trow"><span>Win-back flow</span><em class="st st-plan">Planned</em></div>
-          <div class="trow"><span>Post-purchase review ask</span><em class="st st-plan">Planned</em></div>
-          <p class="sc-k">Done</p>
-          <div class="trow done"><span>Welcome email 1 redesign</span><em class="st st-done">Done</em></div>
-        </div>
-
-        <div class="screen" role="tabpanel" id="s-calendar" aria-labelledby="t-calendar" hidden>
-          <p class="sc-h">Calendar</p>
-          <p class="sc-sub">November</p>
-          <div class="cal"><b>Tue 24</b><span>Black Friday teaser</span><small>Sends 10:00</small></div>
-          <div class="cal"><b>Thu 26</b><span>Email 2 review call with Uday</span><small>4:00 pm</small></div>
-          <div class="cal hot"><b>Fri 27</b><span>Black Friday</span><small>Sends 7:00</small></div>
-          <div class="cal"><b>Mon 30</b><span>Cyber Monday</span><small>Sends 9:00</small></div>
-          <div class="cal"><b>Tue 1</b><span>November report</span><small>In Files</small></div>
-        </div>
-
-        <div class="screen" role="tabpanel" id="s-messages" aria-labelledby="t-messages" hidden>
-          <p class="sc-h">Messages</p>
-          <p class="sc-sub">With Uday</p>
-          <div class="msg them"><small>Uday · 9:12</small>Email 2 is in your portal. I tried a warmer headline, and both versions are there.</div>
-          <div class="msg me"><small>You · 9:30</small>Love the warmer one. Can the button say “Shop the drop”?</div>
-          <div class="msg them"><small>Uday · 9:34</small>Done. The new version is up for your sign-off.</div>
-          <div class="compose" aria-hidden="true"><span>Write to Uday</span><b>Send</b></div>
-        </div>
-
-        <div class="screen" role="tabpanel" id="s-files" aria-labelledby="t-files" hidden>
-          <p class="sc-h">Files</p>
-          <p class="sc-sub">Everything in one place</p>
-          <p class="sc-k">Documents</p>
-          <div class="file"><i class="f-doc"></i><span>Q4 lifecycle plan<small>Read it here</small></span></div>
-          <div class="file"><i class="f-doc"></i><span>November report<small>Read it here · updated Monday</small></span></div>
-          <p class="sc-k">Files</p>
-          <div class="file"><i class="f-img"></i><span>Black Friday email 2.png<small>2 versions · from Uday</small></span></div>
-          <div class="file"><i class="f-zip"></i><span>Product photos.zip<small>Sent by you</small></span></div>
-        </div>
-
-        <div class="screen" role="tabpanel" id="s-invoices" aria-labelledby="t-invoices" hidden>
-          <p class="sc-h">Invoices</p>
-          <p class="sc-sub">Beside the work they pay for</p>
-          <div class="inv"><span><b>Monthly retainer · January</b><small>Due 5 Jan</small></span><em class="st st-you">To pay</em></div>
-          <div class="inv"><span><b>Monthly retainer · December</b><small>Paid</small></span><em class="st st-done">Paid</em></div>
-          <div class="inv"><span><b>Holiday campaign design</b><small>Paid</small></span><em class="st st-done">Paid</em></div>
-          <p class="ph-note">You pay us directly. HelloFOP never handles your money.</p>
-        </div>
-
-        <nav class="ph-nav" aria-hidden="true"><i data-s="home">Home</i><i data-s="updates">Updates</i><i data-s="work">Work</i><i data-s="calendar">Calendar</i><i data-s="messages">Chat</i><i data-s="files">Files</i></nav>
       </div>
-      <p class="hand ph-cap">a sample portal with made-up data. yours carries your brand</p>
+      <p class="hand ph-cap">the real HelloFOP portal, shown with an example brand</p>
     </div>
   </div>
 
   <div class="can reveal">
     <p class="mono">What you can do in it</p>
     <dl>
-      <div><dt>Approve, or ask for a change.</dt><dd>One tap on a sign-off. A change request becomes a task on our side at once.</dd></div>
-      <div><dt>Ask for something new.</dt><dd>Write what you need in your own words. It lands in our workspace, ready to plan.</dd></div>
-      <div><dt>See every email first.</dt><dd>Each design is shared for your sign-off before a single customer sees it.</dd></div>
+      <div><dt>Approve, or ask for a change.</dt><dd>One tap on a sign-off. A change request lands on our side at once.</dd></div>
+      <div><dt>Ask Fop about the work.</dt><dd>What waits on you, what's due this week, when the next call is. Answered from your own portal.</dd></div>
+      <div><dt>Send a request.</dt><dd>Write what you need in your own words. It lands in our workspace, ready to plan.</dd></div>
       <div><dt>Choose your emails.</dt><dd>An email as things happen, or one summary a day. Your call.</dd></div>
       <div><dt>No password to remember.</dt><dd>Sign in with a six-digit code sent to your inbox.</dd></div>
       <div><dt>See only what's yours.</dt><dd>You see what we share with you, and your work is kept apart from every other client's.</dd></div>
@@ -293,7 +220,7 @@
     <div class="c-panel">
       <div class="cp" role="tabpanel" id="c-p0" aria-labelledby="c-t0">
         <div><p class="mono">Step 1 · Shared for sign-off</p><h3>We share the design.</h3><p>It's in your portal, marked for your sign-off, with every version side by side.</p></div>
-        <div class="cp-art" aria-hidden="true"><div class="sg-mail"><div class="sgm-top"></div><div class="sgm-hero"><span>Black Friday</span></div><div class="sgm-lines"><i></i><i></i><i></i></div><div class="sgm-btn">Shop the drop</div></div><p class="hand">v2, warmer headline</p></div>
+        <div class="cp-art" aria-hidden="true"><div class="sg-mail"><div class="sgm-top"></div><div class="sgm-hero"><span>New Year sale</span></div><div class="sgm-lines"><i></i><i></i><i></i></div><div class="sgm-btn">Shop the drop</div></div><p class="hand">v2, warmer headline</p></div>
       </div>
       <div class="cp" role="tabpanel" id="c-p1" aria-labelledby="c-t1" hidden>
         <div><p class="mono">Step 2 · Your portal</p><h3>You approve on your phone.</h3><p>One tap, and a few words back if you like. Ask for a change instead, and it becomes a task on our side at once.</p></div>
@@ -305,7 +232,7 @@
       </div>
       <div class="cp" role="tabpanel" id="c-p3" aria-labelledby="c-t3" hidden>
         <div><p class="mono">Step 4 · Files</p><h3>It ships, and the numbers follow.</h3><p>Results land in your portal's Files in plain English: what worked, what didn't, and what we do next.</p></div>
-        <div class="cp-art" aria-hidden="true"><div class="report"><p class="mono">Black Friday results</p><i></i><i></i><i class="s"></i><p class="hand">+ what we change next</p></div></div>
+        <div class="cp-art" aria-hidden="true"><div class="report"><p class="mono">New Year sale results</p><i></i><i></i><i class="s"></i><p class="hand">+ what we change next</p></div></div>
       </div>
       <span class="c-bar" aria-hidden="true"><i></i></span>
     </div>
@@ -357,9 +284,9 @@
 <footer class="foot wrap">
   <div><span class="sig-name">Uday</span><p>Uday Gurram · email designer &amp; lifecycle marketer · founder of <a href="https://hellofop.com/" target="_blank" rel="noopener">HelloFOP</a></p></div>
   <div class="foot-links"><a href="mailto:hello@uday.email">hello@uday.email</a><a href="/case-studies/">Case studies</a><a href="https://www.linkedin.com/in/uday-gurram/" target="_blank" rel="noopener">LinkedIn</a></div>
-  <p class="fineprint">The portal screens on this page are a sample with made-up data. © 2026 Uday Gurram.</p>
+  <p class="fineprint">The portal screens on this page are real HelloFOP screens, shown with an example brand and example work. © 2026 Uday Gurram.</p>
 </footer>
 
-<script src="/assets/hww.js?v=2" defer></script>
+<script src="/assets/hww.js?v=3" defer></script>
 </body>
 </html>
