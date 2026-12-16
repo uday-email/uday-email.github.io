@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=600">
+<title>Christmas Sale email · The Luxury Direct · designed by Uday Gurram</title>
+<style>
+@font-face{font-family:"Jost";font-weight:300;src:url(r/jost-300.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:400;src:url(r/jost-400.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:500;src:url(r/jost-500.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:600;src:url(r/jost-600.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;padding:0;background:#000000}
+/* Only #000000 and #ffffff in the design; colour comes from the product photos alone */
+#mail{width:600px;margin:0 auto;background:#000000;font-family:"Jost",sans-serif;color:#ffffff;overflow:hidden}
+a{color:inherit;text-decoration:none}
+.ph{display:block;width:100%}
+.lbl{font-size:11px;font-weight:600;letter-spacing:.24em}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding:22px 36px 20px}
+.top img{width:112px;display:block}
+.top .r{font-size:10px;font-weight:600;letter-spacing:.2em;text-align:right;line-height:15px}
+
+/* ticker band: every offer, readable even where GIFs don't play */
+.tick{border-top:1px solid #ffffff;border-bottom:1px solid #ffffff;display:flex;height:58px}
+.tick>div{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border-left:1px solid #ffffff;white-space:nowrap}
+.tick>div:first-child{border-left:0}
+.tick b{font-size:24px;font-weight:600;letter-spacing:-.5px}
+.tick b i{display:block;font-style:normal;font-size:8px;font-weight:600;letter-spacing:.2em;line-height:9px;margin-bottom:-2px}
+.tick span{font-size:10px;font-weight:600;letter-spacing:.16em;line-height:12px}
+.go{display:block;margin:26px 36px 34px;background:#ffffff;color:#000000;text-align:center;height:56px;line-height:56px;font-size:14px;font-weight:600;letter-spacing:.24em}
+
+/* within reach */
+.reach{background:#ffffff;color:#000000}
+.reach .hd{padding:46px 36px 26px;display:flex;align-items:flex-end;justify-content:space-between}
+.reach h2{font-size:64px;line-height:60px;font-weight:500;letter-spacing:-2px}
+.reach .hd p{width:190px;font-size:14px;line-height:21px;text-align:right}
+.grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #000000}
+.grid>div{padding:18px 20px 20px 36px;border-bottom:1px solid #000000}
+.grid>div:nth-child(2n){border-left:1px solid #000000;padding-left:20px;padding-right:36px}
+.idx{font-size:11px;font-weight:600;letter-spacing:.2em}
+.gn{font-size:15px;font-weight:600;line-height:20px;margin-top:6px}
+.gd{font-size:13px;line-height:19px;margin-top:4px}
+.gp{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px}
+.gp b{font-size:20px;font-weight:600}
+.gp a{font-size:12px;font-weight:600;letter-spacing:.16em;border-bottom:1px solid #000000;padding-bottom:1px}
+
+/* versace */
+.vhead{padding:44px 36px 22px;display:flex;align-items:flex-end;gap:18px}
+.vhead .big{font-size:120px;line-height:96px;font-weight:300;letter-spacing:-5px}
+.vhead .t{font-size:22px;line-height:27px;font-weight:500;padding-bottom:4px}
+.vhead .t small{display:block;font-size:13px;line-height:19px;font-weight:400;margin-top:6px}
+.vlist{display:flex;border-top:1px solid #ffffff}
+.vlist>a{flex:1;padding:14px 0 18px 36px;border-left:1px solid #ffffff}
+.vlist>a:first-child{border-left:0}
+.vlist>a+a{padding-left:18px}
+.vlist .m{font-size:12px;font-weight:600;letter-spacing:.16em}
+.vlist .w{font-size:13px;text-decoration:line-through;margin-top:4px}
+.vlist .n{font-size:18px;font-weight:600}
+
+/* for her */
+.her{background:#ffffff;color:#000000;display:flex}
+.her .l{width:300px;flex:none}
+.her .l img{width:300px;height:348px;display:block}
+.her .r{flex:1;padding:30px 30px 26px 28px;display:flex;flex-direction:column}
+.her h3{font-size:30px;line-height:33px;font-weight:500;letter-spacing:-.5px}
+.her .it{border-top:1px solid #000000;margin-top:16px;padding-top:12px;display:flex;gap:12px;align-items:center}
+.her .it img{width:46px;display:block}
+.her .it .gn{margin-top:0;font-size:14px;line-height:18px}
+.her .it .gd{margin-top:2px;font-size:12px;line-height:16px}
+.her .pr{font-size:17px;font-weight:600;margin-top:4px}
+.her .pr s{font-size:13px;font-weight:400;margin-left:6px}
+.her .pr em{font-style:normal;font-size:10px;font-weight:600;letter-spacing:.16em;background:#000000;color:#ffffff;padding:3px 6px;margin-left:8px;vertical-align:2px}
+
+/* mystery */
+.mys{display:flex;align-items:center;padding:40px 36px 40px 26px;gap:22px;border-top:1px solid #ffffff}
+.mys .q{font-size:132px;line-height:120px;font-weight:500;letter-spacing:-6px;flex:none}
+.mys .t1{font-size:24px;line-height:29px;font-weight:500}
+.mys .t2{font-size:14px;line-height:21px;margin-top:6px}
+.mys .btn{display:inline-block;margin-top:16px;background:#ffffff;color:#000000;font-size:12px;font-weight:600;letter-spacing:.2em;padding:13px 18px}
+
+/* trust + footer */
+.trust{background:#ffffff;color:#000000;display:flex;padding:26px 36px 28px;gap:18px}
+.trust>div{flex:1;border-top:3px solid #000000;padding-top:10px}
+.trust .h{font-size:12px;font-weight:600;letter-spacing:.06em;line-height:17px}
+.trust .d{font-size:12px;line-height:17px;margin-top:3px}
+.foot{text-align:center;padding:32px 36px 34px}
+.foot img{width:100px}
+.foot .mot{font-size:12px;letter-spacing:.22em;margin-top:10px;font-weight:600}
+.foot .ad{font-size:12px;line-height:18px;margin-top:16px}
+.foot .fine{font-size:11px;line-height:17px;margin-top:12px}
+</style>
+</head>
+<body>
+<div id="mail">
+
+  <div class="top">
+    <img src="r/logo_white.png" alt="The Luxury Direct">
+    <div class="r">CHRISTMAS SALE EXCLUSIVE<br>FREE US SHIPPING OVER $99</div>
+  </div>
+
+  <!-- 1. animated offer reveal: 47% Versace -> 20% Seiko -> redacted ?% mystery -> FREE shipping -->
+  <a href="https://theluxurydirect.com/collections/exclusive-sale" target="_blank" rel="noopener"><img class="ph" src="r/hero.gif" alt="The Christmas Sale: up to 47% off Versace eyewear, 20% off Seiko, a mystery discount in your cart, free US shipping over $99"></a>
+
+  <div class="tick">
+    <div><b><i>UP TO</i>47%</b><span>OFF<br>VERSACE</span></div>
+    <div><b>20%</b><span>OFF<br>SEIKO</span></div>
+    <div><b>?%</b><span>MYSTERY<br>IN CART</span></div>
+    <div><b>$0</b><span>SHIPPING<br>OVER $99</span></div>
+  </div>
+  <a class="go" href="https://theluxurydirect.com/collections/exclusive-sale" target="_blank" rel="noopener">SHOP THE CHRISTMAS SALE &rarr;</a>
+
+  <!-- 2. within reach: watch-hand sweep through four wrists -->
+  <div class="reach">
+    <div class="hd"><h2>Within<br>reach.</h2><p>Four watches, one sweep of the second hand. Each one is in the sale.</p></div>
+    <a href="https://theluxurydirect.com/collections/exclusive-sale" target="_blank" rel="noopener"><img class="ph" src="r/sweep.gif" alt="Hamilton Ventura, Khaki Field Mechanical, Jazzmaster Open Heart and American Classic Valiant on the wrist"></a>
+    <div class="grid">
+      <div><div class="idx">01</div><div class="gn">Hamilton Ventura</div><div class="gd">The 1957 shield, first battery-powered watch.</div><div class="gp"><b>$1,075</b><a href="https://theluxurydirect.com/products/hamilton-ventura-quartz-black-dial-h24411732" target="_blank" rel="noopener">SHOP</a></div></div>
+      <div><div class="idx">02</div><div class="gn">Khaki Field Mechanical</div><div class="gd">Hand-wound, 38mm, up to 80 hours.</div><div class="gp"><b>$550.11</b><a href="https://theluxurydirect.com/products/hamilton-khaki-field-mechanical-black-dial-nylon-mens-watch-h69439931" target="_blank" rel="noopener">SHOP</a></div></div>
+      <div><div class="idx">03</div><div class="gn">Jazzmaster Open Heart</div><div class="gd">An open dial onto the automatic movement.</div><div class="gp"><b>$1,245</b><a href="https://theluxurydirect.com/products/hamilton-jazz-master-opne-heart-auto-stainless-steel-case-silver-dial-round-mens-watch-h32705521" target="_blank" rel="noopener">SHOP</a></div></div>
+      <div><div class="idx">04</div><div class="gn">American Classic Valiant</div><div class="gd">H-10 automatic, 80-hour power reserve.</div><div class="gp"><b>$775</b><a href="https://theluxurydirect.com/products/hamilton-american-classic-valiant-auto-black-h39515734" target="_blank" rel="noopener">SHOP</a></div></div>
+    </div>
+  </div>
+
+  <!-- 3. Versace price drop -->
+  <div class="vhead"><div class="big">47%</div><div class="t">Versace, marked down.<small>Every Versace frame in the sale, up to 47% off.</small></div></div>
+  <a href="https://theluxurydirect.com/collections/exclusive-sale" target="_blank" rel="noopener"><img class="ph" src="r/versace.gif" alt="Versace VE4465F $260 (was $491), VE4361 $249.60 (was $384), VE2199 $264.55 (was $407)"></a>
+  <div class="vlist">
+    <a href="https://theluxurydirect.com/products/versace-ve4465f-gb1-87-black-dark-grey-rectangular-womens-sunglasses_386530507126_" target="_blank" rel="noopener"><div class="m">VE4465F</div><div class="w">$491.00</div><div class="n">$260.00</div></a>
+    <a href="https://theluxurydirect.com/products/versace-0ve4361-gb1-87-black-grey-53mm-cat-eye-unisex-sunglasses_386245027835_" target="_blank" rel="noopener"><div class="m">VE4361</div><div class="w">$384.00</div><div class="n">$249.60</div></a>
+    <a href="https://theluxurydirect.com/products/versace-ve2199-100281-black-gold-gray-polarized-mens-sunglasses" target="_blank" rel="noopener"><div class="m">VE2199</div><div class="w">$407.00</div><div class="n">$264.55</div></a>
+  </div>
+
+  <!-- 4. for her -->
+  <div class="her">
+    <div class="l"><img src="r/michele_sq.jpg" alt="Michele Serein Oval on the wrist"></div>
+    <div class="r">
+      <div class="lbl">FOR HER WRIST</div>
+      <h3 style="margin-top:10px">Small case. Big sparkle.</h3>
+      <div class="it" style="margin-top:auto"><div><div class="gn">Michele Serein Oval</div><div class="gd">112 diamond accents, mother-of-pearl dial, 27mm.</div><div class="pr">$2,200</div></div></div>
+      <div class="it"><img src="r/seiko.jpg" alt="Seiko Presage Cocktail Time SRE007"><div><div class="gn">Seiko Presage Cocktail Time</div><div class="gd">Light blue dial, automatic, 8 diamonds.</div><div class="pr">$460<s>$575</s><em>20% OFF</em></div></div></div>
+    </div>
+  </div>
+
+  <!-- 5. mystery -->
+  <div class="mys">
+    <div class="q">?%</div>
+    <div>
+      <div class="t1">Your mystery discount is already in the cart.</div>
+      <div class="t2">Add anything from the sale to see what you got.</div>
+      <a class="btn" href="https://theluxurydirect.com/collections/exclusive-sale" target="_blank" rel="noopener">REVEAL IT AT CHECKOUT</a>
+    </div>
+  </div>
+
+  <div class="trust">
+    <div><div class="h">Authorized Hamilton dealer</div><div class="d">Every Hamilton with its official warranty.</div></div>
+    <div><div class="h">Brand new, 100% authentic</div><div class="d">In original packaging, every time.</div></div>
+    <div><div class="h">Holiday exchanges</div><div class="d">Ordered by Dec 25? Exchange until Jan 11.</div></div>
+  </div>
+
+  <div class="foot">
+    <img src="r/logo_white.png" alt="The Luxury Direct">
+    <div class="mot">LUXURY WITHIN REACH</div>
+    <div class="ad">2338 Bissonett St, Houston, TX 77005<br>Instagram &nbsp;/&nbsp; Facebook &nbsp;/&nbsp; shop@theluxurydirect.com</div>
+    <div class="fine">You're receiving this because you signed up at theluxurydirect.com.<br>Unsubscribe &nbsp;|&nbsp; Email preferences</div>
+  </div>
+
+</div>
+</body>
+</html>
