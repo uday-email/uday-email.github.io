@@ -163,12 +163,9 @@
       var w = form.elements.website; if (w.value && !/^https?:\/\//i.test(w.value.trim())) w.value = w.value.trim();
       if (!form.reportValidity()) return;
       form.classList.add('sending'); $('.form-error', form).hidden = true;
-      var data = {}; new FormData(form).forEach(function (v, k) { if (k !== '_next') data[k] = v; });
-      if (data._honey) { return; }
-      data._replyto = data.email;
-      fetch('https://formsubmit.co/ajax/hello@uday.email', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
-        .then(function (r) { return r.json(); })
-        .then(function (d) { if (!d || String(d.success) !== 'true') throw new Error(d && d.message); return d; })
+      if (form.elements['bot-field'] && form.elements['bot-field'].value) { return; }
+      var body = new URLSearchParams(new FormData(form)).toString();
+      fetch('https://uday-gurram.netlify.app/__forms.html', { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
         .then(function () {
           var f = form.elements;
           $$('[data-f]').forEach(function (n) { var v = f[n.getAttribute('data-f')]; if (v && v.value) n.textContent = v.value.trim().split(n.getAttribute('data-f') === 'name' ? ' ' : '\u0000')[0]; });
