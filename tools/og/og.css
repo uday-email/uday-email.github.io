@@ -1,0 +1,9 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#16181d;--ink2:#3c3f47;--blue:#2747b0;--hl:#ffe45c;--paper2:#f4f3ef;--serif:"Literata",Georgia,serif;--hand:"Caveat",cursive;--mono:"IBM Plex Mono",monospace}
+html,body{width:1200px;height:630px;overflow:hidden;background:#fff;color:var(--ink);font-family:var(--serif)}
+mark{background:linear-gradient(transparent 12%,var(--hl) 12%,var(--hl) 88%,transparent 88%);color:inherit;padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mono{font-family:var(--mono);font-size:17px;letter-spacing:.02em;color:var(--ink2)}
+.hand{font-family:var(--hand);color:var(--blue);font-weight:700}
+.card{position:absolute;width:250px;border-radius:10px;overflow:hidden;box-shadow:0 30px 50px -22px rgba(22,24,29,.55),0 0 0 1px rgba(0,0,0,.06);background:#fff}
+.card img{display:block;width:100%}
+.stamp{position:absolute;border:5px double var(--blue);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--blue);font-family:var(--mono);text-align:center;background:rgba(255,255,255,.9)}
