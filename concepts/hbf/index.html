@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600">
+<meta charset="utf-8">
+<title>Skip the syrup – Huckle Bee Farms (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Hepta+Slab:wght@400;500;700;800&amp;family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&amp;family=Pinyon+Script&amp;display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#103A6B;--navy2:#0C2D54;--red:#960808;--green:#2E6B3A;--gold:#F2B33D;--warm:#FFFEFA;--sky:#EFF4F9;--ink:#24364F;--soft:#5D6E85;--chalk:#F4EFE3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0A1F38;font-family:'Mulish',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+  .label{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#8FA8C8;margin-bottom:12px}
+  .inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px}
+  .inbox .av{width:40px;height:40px;border-radius:50%;background:var(--red);flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Hepta Slab',serif;font-weight:800;font-size:17px}
+  .inbox .m{flex:1;font-size:14px;line-height:20px;color:#1D1B1A}
+  .inbox .s{font-weight:700}.inbox .pv{color:#77737A;font-size:13px}.inbox .dt{color:#9A969C;font-size:12px;float:right}
+  .credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#7F97B6}
+  .credit b{color:#E6EEF8;font-weight:700}
+
+  .mail{width:600px;background:var(--warm);overflow:hidden;color:var(--navy)}
+  .slab{font-family:'Hepta Slab',Georgia,serif}
+  .topbar{background:var(--navy);color:#fff;font-size:11px;font-weight:800;letter-spacing:1.6px;text-align:center;padding:11px 8px;white-space:nowrap}
+  .head{padding:20px 0 16px;text-align:center}
+  .head img{width:250px;display:block;margin:0 auto}
+  .ging{display:block;width:600px;height:14px}
+
+  .hero{padding:34px 40px 36px}
+  .kick{font-size:12px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase;color:var(--red)}
+  .hero h1{font-family:'Hepta Slab',Georgia,serif;font-weight:800;font-size:50px;line-height:54px;letter-spacing:-1px;color:var(--navy);margin-top:12px}
+  .hero h1 .r{color:var(--red)}
+  .hero p{font-size:17px;line-height:27px;color:var(--ink);margin-top:16px}
+  .hero p b{font-weight:800;color:var(--navy)}
+  .photo{position:relative;margin-top:26px;width:520px;height:380px}
+  .photo img{display:block;width:520px;height:380px;object-fit:cover;border-radius:18px}
+  .seal{position:absolute;right:-14px;top:-18px;width:122px;height:122px;border-radius:50%;background:var(--red);border:4px solid var(--warm);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;transform:rotate(8deg)}
+  .seal .a{font-size:10px;font-weight:800;letter-spacing:1.4px}
+  .seal .b{font-family:'Hepta Slab',serif;font-weight:800;font-size:19px;line-height:21px;margin-top:3px}
+
+  /* menu board */
+  .boardwrap{background:var(--sky);padding:40px 30px 40px}
+  .board{background:var(--navy);border-radius:10px;padding:10px}
+  .board .inner{border:2px solid #D8C9A8;border-radius:6px;padding:28px 26px 24px;position:relative}
+  .board .inner2{position:absolute;left:5px;top:5px;right:5px;bottom:5px;border:1px solid #6F86A6;border-radius:3px}
+  .bh{text-align:center;position:relative}
+  .bh .t1{font-size:11px;font-weight:800;letter-spacing:3.4px;color:var(--gold)}
+  .bh .t2{font-family:'Hepta Slab',serif;font-weight:800;font-size:44px;line-height:48px;color:var(--chalk);margin-top:8px;letter-spacing:1px}
+  .bh .t3{font-family:'Mulish',sans-serif;font-style:italic;font-size:14px;color:#AFC1DA;margin-top:4px}
+  .mug{display:block;margin:14px auto 0}
+  .items{margin-top:16px;position:relative}
+  .it{padding:14px 0 13px;border-top:1px dashed #4D6A91}
+  .it .row{display:flex;align-items:baseline;gap:8px}
+  .it .d{font-family:'Hepta Slab',serif;font-weight:700;font-size:20px;color:var(--chalk);flex:none}
+  .it .dots{flex:1;border-bottom:2px dotted #6F86A6;transform:translateY(-5px)}
+  .it .h{font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--gold);flex:none}
+  .it .w{font-size:13.5px;line-height:20px;color:#BFD0E6;margin-top:4px}
+  .bf{margin-top:6px;border-top:2px solid #D8C9A8;padding-top:16px;text-align:center;position:relative}
+  .bf .p{font-family:'Hepta Slab',serif;font-weight:700;font-size:16px;color:var(--chalk)}
+  .bf .s{font-size:13px;color:#AFC1DA;margin-top:5px}
+  .bf .s b{color:var(--gold);font-weight:800}
+
+  /* labels */
+  .labels{padding:42px 40px 40px;text-align:center}
+  .labels h2,.made h2,.gifts h2{font-family:'Hepta Slab',Georgia,serif;font-weight:800;font-size:32px;line-height:40px;letter-spacing:-.5px;color:var(--navy);margin-top:10px}
+  .labels .sub{font-size:16px;line-height:25px;color:var(--ink);margin-top:10px}
+  .lrow{display:flex;gap:22px;justify-content:center;margin-top:26px}
+  .oval{width:244px;height:300px;border-radius:50%;background:url(r/gingham_tile-c4f4899fdc.png);background-size:64px 64px;padding:9px;flex:none}
+  .oval .o2{width:100%;height:100%;border-radius:50%;background:#fff;border:2px solid var(--green);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 30px}
+  .oval .fl{font-family:'Hepta Slab',serif;font-weight:700;font-size:20px;color:var(--red)}
+  .oval .sc{font-family:'Pinyon Script',cursive;font-size:44px;line-height:46px;color:var(--green)}
+  .oval .ing{font-size:10px;font-weight:800;letter-spacing:1.8px;color:var(--soft);margin-top:10px}
+  .oval .lst{font-size:15px;line-height:21px;color:var(--navy);font-weight:700;margin-top:4px}
+  .oval .tt{font-family:'Hepta Slab',serif;font-weight:700;font-size:14px;color:var(--red);margin-top:8px}
+  .noline{margin-top:24px;display:inline-block;border:2px solid var(--navy);border-radius:40px;padding:10px 22px;font-size:13px;font-weight:800;letter-spacing:1.4px;color:var(--navy)}
+
+  /* made to order */
+  .made{background:var(--sky);padding:42px 40px 40px}
+  .made .sub{font-size:16px;line-height:25px;color:var(--ink);margin-top:10px}
+  .steps{display:flex;margin-top:26px;gap:0}
+  .st{flex:1;text-align:center;padding:0 10px;position:relative}
+  .st .ic{width:74px;height:74px;border-radius:50%;background:#fff;border:2px solid var(--navy);margin:0 auto;display:flex;align-items:center;justify-content:center}
+  .st .n{font-family:'Hepta Slab',serif;font-weight:800;font-size:13px;letter-spacing:1.5px;color:var(--red);margin-top:12px}
+  .st .a{font-family:'Hepta Slab',serif;font-weight:700;font-size:18px;line-height:22px;color:var(--navy);margin-top:4px}
+  .st .b{font-size:13px;line-height:19px;color:var(--ink);margin-top:6px}
+  .arrow{position:absolute;right:-10px;top:30px;font-size:20px;color:var(--red);font-weight:800}
+  .note{margin-top:24px;background:#fff;border-left:4px solid var(--red);padding:14px 18px;font-size:14px;line-height:22px;color:var(--ink)}
+
+  /* gifts */
+  .gifts{padding:42px 40px 40px}
+  .gifts .sub{font-size:16px;line-height:25px;color:var(--ink);margin-top:10px}
+  .gr{display:flex;gap:14px;margin-top:24px}
+  .gc{flex:1;display:flex;flex-direction:column;border:2px solid var(--navy);border-radius:12px;overflow:hidden;background:#fff}
+  .gc img{display:block;width:166px;height:150px;object-fit:cover;border-bottom:2px solid var(--navy)}
+  .gc .in{padding:12px 12px 14px;display:flex;flex-direction:column;flex:1}
+  .gc .nm{font-family:'Hepta Slab',serif;font-weight:700;font-size:16px;line-height:20px;color:var(--navy)}
+  .gc .ds{font-size:12.5px;line-height:18px;color:var(--ink);margin-top:6px;padding-bottom:10px}
+  .gc .pr{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;border-top:2px dotted var(--navy);padding-top:8px}
+  .gc .pr .p{font-family:'Hepta Slab',serif;font-weight:800;font-size:17px;color:var(--red)}
+  .gc .pr .s{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--navy)}
+  .byo{margin-top:20px;background:var(--navy);border-radius:12px;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .byo .t{font-family:'Hepta Slab',serif;font-weight:700;font-size:18px;line-height:23px;color:#fff}
+  .byo .t span{color:var(--gold)}
+  .btn{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:13px;letter-spacing:1.3px;padding:14px 20px;border-radius:30px;text-decoration:none;white-space:nowrap}
+
+  /* veteran */
+  .vet{background:var(--navy);color:#DCE6F2;padding:40px 40px 38px;text-align:center}
+  .vet .star{display:block;margin:0 auto}
+  .vet h2{font-family:'Hepta Slab',Georgia,serif;font-weight:800;font-size:34px;line-height:40px;color:#fff;margin-top:12px}
+  .vet p{font-size:16px;line-height:26px;margin-top:12px;color:#C9D7E8}
+  .quote{margin-top:22px;background:var(--navy2);border:1px solid #2B4F7E;border-radius:12px;padding:18px 22px}
+  .quote .q{font-family:'Hepta Slab',serif;font-size:18px;line-height:27px;color:#fff}
+  .quote .w{font-size:12px;font-weight:800;letter-spacing:1.4px;color:var(--gold);margin-top:8px}
+
+  .foot{padding:28px 44px 28px;text-align:center}
+  .foot img{width:170px;display:block;margin:0 auto}
+  .foot .ship{font-family:'Hepta Slab',serif;font-weight:700;font-size:16px;color:var(--navy);margin-top:12px}
+  .foot .fine{font-size:12px;line-height:19px;color:var(--soft);margin-top:8px}
+</style>
+<style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+  <div class="topbar" id="s-bar">AMERICA'S #1 INFUSED HONEY · VETERAN-OWNED · SMALL-BATCH</div>
+  <div class="head" id="s-head"><img src="r/logo-ff6c435744.png" alt="Huckle Bee Farms"></div>
+
+  <div id="s-hero">
+    <img class="ging" src="r/gingham_strip-2d1884e6ce.png" alt="">
+    <div class="hero">
+      <div class="kick">The winter honey bar</div>
+      <h1><div>Skip the syrup.</div><div class="r">Stir in the honey.</div></h1>
+      <p>This winter, make your café drinks at home with honey infused on our Pennsylvania farm. <b>Our Peppermint Honey is raw honey and peppermint. That's it.</b> No syrup pumps required.</p>
+      <div class="photo"><img src="r/hero-8908fadc0c.jpg" alt="Peppermint Honey with hot cocoa"><div class="seal"><div class="a">BOTTLED FRESH</div><div class="b">when<br>you order</div></div></div>
+    </div>
+  </div>
+
+  <div class="boardwrap" id="s-menu">
+    <div class="board"><div class="inner"><div class="inner2"></div>
+      <div class="bh">
+        <div class="t1">★ NOW SERVING AT YOUR KITCHEN TABLE ★</div>
+        <div class="t2">THE HONEY BAR</div>
+        <div class="t3">Winter menu. You're the barista.</div>
+        <svg class="mug" width="120" height="74" viewBox="0 0 120 74"><path d="M44,6 q-6,8 0,15 t0,15" fill="none" stroke="#AFC1DA" stroke-width="2.4" stroke-linecap="round"></path><path d="M58,2 q-6,8 0,15 t0,15" fill="none" stroke="#AFC1DA" stroke-width="2.4" stroke-linecap="round"></path><path d="M72,6 q-6,8 0,15 t0,15" fill="none" stroke="#AFC1DA" stroke-width="2.4" stroke-linecap="round"></path><path d="M30,36 h56 v18 a16,16 0 0 1 -16,16 h-24 a16,16 0 0 1 -16,-16z" fill="#F4EFE3"></path><path d="M86,42 h6 a9,9 0 0 1 0,18 h-7" fill="none" stroke="#F4EFE3" stroke-width="4"></path><path d="M30,44 h56" stroke="#960808" stroke-width="4"></path><rect x="96" y="4" width="4" height="34" rx="2" fill="#F2B33D" transform="rotate(20 98 21)"></rect><ellipse cx="91" cy="39" rx="6" ry="8" fill="#F2B33D" transform="rotate(20 91 39)"></ellipse></svg>
+      </div>
+      <div class="items">
+        <div class="it"><div class="row"><span class="d">Peppermint Mocha</span><span class="dots"></span><span class="h">Peppermint Honey</span></div><div class="w">A spoonful stirred into hot cocoa. The natural swap for peppermint syrup.</div></div>
+        <div class="it"><div class="row"><span class="d">Irish Cream Latte</span><span class="dots"></span><span class="h">Irish Cream Honey</span></div><div class="w">Drizzled over coffee for a creamy Irish cream twist, no alcohol.</div></div>
+        <div class="it"><div class="row"><span class="d">Hot Toddy</span><span class="dots"></span><span class="h">Bourbon Honey</span></div><div class="w">Warm caramel and toasted oak, stirred into hot tea.</div></div>
+        <div class="it"><div class="row"><span class="d">Campfire Cocoa</span><span class="dots"></span><span class="h">Toasted Marshmallow</span></div><div class="w">Swirled into hot chocolate. S'mores, without the sticky mess.</div></div>
+        <div class="it"><div class="row"><span class="d">Cranberry Tea</span><span class="dots"></span><span class="h">Cranberry Honey</span></div><div class="w">Tart, sweet and bright, made with organic cranberries.</div></div>
+        <div class="it"><div class="row"><span class="d">Gingerbread Tea</span><span class="dots"></span><span class="h">Gingerbread Honey</span></div><div class="w">Gingerbread-cookie spice in a warm cup of tea.</div></div>
+      </div>
+      <div class="bf"><div class="p">Each honey on the menu · $15 for 1 lb · $10 for ½ lb</div><div class="s">Can't pick? <b>Try any flavor in a 2 oz sample for $3.75.</b></div></div>
+    </div></div>
+  </div>
+
+  <div class="labels" id="s-labels">
+    <div class="kick">Read the label</div>
+    <h2>The whole ingredient list fits on the bottle.</h2>
+    <div class="sub">No long list to squint at. Here's everything that goes in.</div>
+    <div class="lrow">
+      <div class="oval"><div class="o2"><div class="fl">Peppermint</div><div class="sc">Honey</div><div class="ing">INGREDIENTS</div><div class="lst">100% pure raw honey and peppermint.</div><div class="tt">That's it.</div></div></div>
+      <div class="oval"><div class="o2"><div class="fl">Cranberry</div><div class="sc">Honey</div><div class="ing">INGREDIENTS</div><div class="lst">100% pure raw honey and organic cranberries.</div><div class="tt">That's it.</div></div></div>
+    </div>
+    <div class="noline">REAL INGREDIENTS · NO SYRUPS · NO ARTIFICIAL FLAVORS</div>
+  </div>
+
+  <div class="made" id="s-made">
+    <div class="kick">Why it tastes so fresh</div>
+    <h2>Your bottle isn't made yet.</h2>
+    <div class="sub">Our infused honey isn't sitting on a shelf somewhere. Your order starts the infusion.</div>
+    <div class="steps">
+      <div class="st"><div class="ic"><svg width="38" height="38" viewBox="0 0 38 38"><rect x="6" y="5" width="26" height="30" rx="3" fill="none" stroke="#103A6B" stroke-width="2.4"></rect><path d="M11,13 h16 M11,19 h16 M11,25 h10" stroke="#103A6B" stroke-width="2.4" stroke-linecap="round"></path></svg></div><div class="n">STEP 1</div><div class="a">You order</div><div class="b">Pick your flavors, or build a gift box.</div><div class="arrow">→</div></div>
+      <div class="st"><div class="ic"><svg width="38" height="38" viewBox="0 0 38 38"><path d="M13,4 h12 v5 h-12z" fill="#F2B33D" stroke="#103A6B" stroke-width="2.2"></path><path d="M12,9 h14 q5,4 5,11 v10 a4,4 0 0 1 -4,4 h-16 a4,4 0 0 1 -4,-4 v-10 q0,-7 5,-11z" fill="#F2B33D" stroke="#103A6B" stroke-width="2.4"></path><ellipse cx="19" cy="23" rx="7" ry="6" fill="#fff" stroke="#960808" stroke-width="1.8"></ellipse></svg></div><div class="n">STEP 2</div><div class="a">We infuse &amp; bottle</div><div class="b">In small batches, on our family farm in Bedford, PA.</div><div class="arrow">→</div></div>
+      <div class="st"><div class="ic"><svg width="40" height="38" viewBox="0 0 40 38"><path d="M4,12 l16,-7 l16,7 v16 l-16,7 l-16,-7z" fill="none" stroke="#103A6B" stroke-width="2.4" stroke-linejoin="round"></path><path d="M4,12 l16,7 l16,-7 M20,19 v16" stroke="#103A6B" stroke-width="2.4" stroke-linejoin="round"></path><path d="M12,8.5 l16,7" stroke="#960808" stroke-width="2.4"></path></svg></div><div class="n">STEP 3</div><div class="a">It ships fresh</div><div class="b">Straight to your door, with tracking.</div></div>
+    </div>
+    <div class="note">That's why there's hardly ever any unsold honey around here. Because we bottle on demand, orders ship within 5–14 business days, fresh.</div>
+  </div>
+
+  <div class="gifts" id="s-gifts">
+    <div class="kick">For the coffee people in your life</div>
+    <h2>Make it a gift.</h2>
+    <div class="gr">
+      <div class="gc"><img src="r/g_coffee-6ebc2cc4c4.jpg" alt="Coffee Lover's Honey Bundle"><div class="in"><div class="nm">Coffee Lover's Bundle</div><div class="ds">Espresso, Bourbon and Irish Cream honeys.</div><div class="pr"><span class="p">$32.40</span><span class="s">SHOP →</span></div></div></div>
+      <div class="gc"><img src="r/g_mug-c2d6b7c100.jpg" alt="Honey Mug Tea Gift Box"><div class="in"><div class="nm">Honey ★ Mug ★ Tea</div><div class="ds">A mug, a honey dipper, a tea and a honey of their choosing.</div><div class="pr"><span class="p">$43.30</span><span class="s">SHOP →</span></div></div></div>
+      <div class="gc"><img src="r/g_pick3-0a56c48445.jpg" alt="Queen Size Pick-3 Gift Box"><div class="in"><div class="nm">Queen Size Pick-3</div><div class="ds">Three 1 lb honeys you choose, in an Amish-made crate.</div><div class="pr"><span class="p">$41.25</span><span class="s">SHOP →</span></div></div></div>
+    </div>
+    <div class="byo"><div class="t">Build your own box. <span>The more you add, the more you save, up to 25% off.</span></div><a class="btn" href="#">BUILD A BOX</a></div>
+  </div>
+
+  <div class="vet" id="s-vet">
+    <svg class="star" width="44" height="42" viewBox="0 0 44 42"><path d="M22,2 L27.3,15.2 L41.5,16 L30.5,25 L34.1,38.8 L22,31 L9.9,38.8 L13.5,25 L2.5,16 L16.7,15.2Z" fill="#F2B33D" stroke="#fff" stroke-width="2" stroke-linejoin="round"></path></svg>
+    <h2>Veteran-owned since 2012.</h2>
+    <p>Huckle Bee Farms was founded by a U.S. military veteran who brought the same discipline, integrity and commitment to doing things right into beekeeping. No mass production. No shortcuts.</p>
+    <div class="quote"><div class="q">"Love supporting a veteran-owned business that actually delivers on quality. The espresso honey is incredible. I put it on everything."</div><div class="w">★★★★★ &nbsp;4.8 FROM 2,000+ VERIFIED REVIEWS</div></div>
+  </div>
+  <img class="ging" src="r/gingham_strip-2d1884e6ce.png" alt="">
+
+  <div class="foot" id="s-foot">
+    <img src="r/logo-ff6c435744.png" alt="Huckle Bee Farms">
+    <div class="ship">Free shipping on orders over $38</div>
+    <div class="fine">Huckle Bee Farms · Bedford, Pennsylvania · 724-747-7855 · customerservice@hucklebeefarms.com<br>You're getting this because you joined our list at hucklebeefarms.com. <u>Unsubscribe</u></div>
+  </div>
+</div></body></html>

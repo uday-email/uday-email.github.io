@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600">
+<meta charset="utf-8">
+<title>A winter's tale of two gatherers – Thistle &amp; Sprig Tea Co. (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=IM+Fell+English+SC&amp;family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  :root{--green:#0E3329;--ink:#25221C;--ink2:#3E3A30;--parch:#F4EEDF;--parch2:#ECE3CD;--soft:#6F6857;--line:#D6CAAA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0A221B;font-family:'Mulish',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+  .label{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#93AFA3;margin-bottom:12px}
+  .inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px}
+  .inbox .av{width:40px;height:40px;border-radius:50%;background:var(--parch);border:1px solid #D6CAAA;flex:none;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .inbox .av img{width:34px;display:block}
+  .inbox .m{flex:1;font-size:14px;line-height:20px;color:#1D1B1A}
+  .inbox .s{font-weight:700}.inbox .pv{color:#77737A;font-size:13px}.inbox .dt{color:#9A969C;font-size:12px;float:right}
+  .credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#88A397}
+  .credit b{color:#E8F0EC;font-weight:700}
+
+  .mail{width:600px;background:var(--parch);overflow:hidden;color:var(--ink)}
+  .fell{font-family:'IM Fell English',Georgia,serif}
+  .sc{font-family:'IM Fell English SC',Georgia,serif}
+  .topbar{background:var(--green);color:var(--parch);font-size:10.5px;font-weight:800;letter-spacing:1.8px;text-align:center;padding:11px 8px;white-space:nowrap}
+  .mast{padding:26px 0 22px;text-align:center}
+  .mast img{width:230px;display:block;margin:0 auto}
+  .hero{display:block;width:600px;height:440px;object-fit:cover}
+
+  /* label-style banner, as on their pouches */
+  .band{display:inline-block;background:var(--ink);color:var(--parch);font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:15px;line-height:20px;padding:3px 14px 4px;letter-spacing:.3px}
+
+  .open{position:relative;padding:40px 48px 46px;text-align:center;overflow:hidden}
+  .open .ink{position:absolute;left:-30px;bottom:-26px;width:250px;opacity:.9}
+  .open .ink2{position:absolute;right:-58px;top:-14px;width:150px;opacity:.85;transform:scaleX(-1)}
+  .open h1{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-weight:400;font-size:46px;line-height:52px;color:var(--ink);margin-top:18px;position:relative}
+  .open p{position:relative;font-size:17px;line-height:29px;color:var(--ink2);margin:16px auto 0;width:400px}
+  .open p b{font-weight:700;color:var(--ink)}
+  .flr{font-family:'IM Fell English',Georgia,serif;font-size:26px;color:var(--soft);margin-top:14px;position:relative}
+
+  .chap{padding:40px 40px 40px;border-top:1px solid var(--line);position:relative}
+  .chap .top{display:flex;gap:26px;align-items:flex-end}
+  .chap .char{width:150px;flex:none;display:flex;justify-content:center}
+  .chap .char img{height:340px;display:block}
+  .chap .no{font-family:'IM Fell English SC',Georgia,serif;font-size:16px;letter-spacing:2.6px;color:var(--soft)}
+  .chap h2{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-weight:400;font-size:38px;line-height:42px;color:var(--ink);margin-top:6px}
+  .chap .tr{font-family:'IM Fell English SC',Georgia,serif;font-size:15px;letter-spacing:2.2px;color:var(--green);margin-top:10px}
+  .chap .tx{font-size:16px;line-height:27px;color:var(--ink2);margin-top:14px}
+  .chap .tx b{font-weight:700;color:var(--ink)}
+  .chap .tx i{font-family:'IM Fell English',Georgia,serif;font-size:18px;color:var(--ink)}
+
+  .feat{display:flex;gap:20px;align-items:center;margin-top:30px;background:var(--parch2);border:1px solid var(--line);padding:20px 22px}
+  .feat .pouch{width:150px;flex:none}
+  .feat .pouch img{width:150px;display:block}
+  .feat .cup{width:96px;height:96px;border-radius:50%;overflow:hidden;border:3px solid #fff;flex:none;align-self:flex-start;margin-top:-34px;margin-left:-58px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+  .feat .cup img{width:96px;height:96px;display:block;object-fit:cover}
+  .feat .ft .nm{font-family:'IM Fell English',Georgia,serif;font-size:30px;line-height:32px;color:var(--ink)}
+  .feat .ft .ds{font-size:14.5px;line-height:22px;color:var(--ink2);margin-top:8px}
+  .feat .ft .ig{font-size:12.5px;line-height:19px;color:var(--soft);margin-top:8px}
+  .feat .ft .pr{display:flex;justify-content:space-between;align-items:center;margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+  .feat .ft .pr span{font-family:'IM Fell English',Georgia,serif;font-size:19px}
+  .feat .ft .pr a{font-size:12px;font-weight:800;letter-spacing:1.4px;color:var(--parch);background:var(--green);padding:10px 14px;text-decoration:none}
+
+  .meadow{display:block;width:600px;height:230px;object-fit:cover}
+  .mcap{background:var(--green);color:var(--parch);text-align:center;padding:12px 20px;font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:17px}
+
+  .three{display:flex;gap:14px;margin-top:30px}
+  .tc{flex:1;background:var(--parch2);border:1px solid var(--line);padding:16px 12px 16px;text-align:center;display:flex;flex-direction:column}
+  .tc img{height:170px;display:block;margin:0 auto}
+  .tc .nm{font-family:'IM Fell English',Georgia,serif;font-size:21px;line-height:24px;color:var(--ink);margin-top:12px}
+  .tc .ds{font-size:12.5px;line-height:19px;color:var(--ink2);margin-top:6px;padding-bottom:10px}
+  .tc .pr{margin-top:auto;border-top:1px solid var(--line);padding-top:9px;font-family:'IM Fell English',Georgia,serif;font-size:17px}
+
+  .agree{padding:44px 40px 40px;border-top:1px solid var(--line);text-align:center;position:relative;overflow:hidden}
+  .agree .pair{display:flex;justify-content:center;align-items:flex-end;gap:10px;margin-top:20px}
+  .agree .pair .c{height:190px;display:block}
+  .agree .pair .p{width:190px;display:block;margin:0 6px}
+  .agree h2{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-weight:400;font-size:40px;line-height:44px;color:var(--ink);margin-top:8px}
+  .agree .tx{font-size:16px;line-height:27px;color:var(--ink2);margin:16px auto 0;width:470px}
+  .seal{display:inline-flex;align-items:center;gap:10px;margin-top:18px;border:1.5px solid var(--ink);padding:8px 14px}
+  .seal .a{font-family:'IM Fell English SC',Georgia,serif;font-size:15px;letter-spacing:1.6px;color:var(--ink)}
+  .seal .b{font-size:12px;color:var(--soft);text-align:left;line-height:16px}
+  .quote{margin:24px auto 0;width:480px;font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:20px;line-height:29px;color:var(--ink)}
+  .quote .w{font-family:'Mulish',sans-serif;font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:1.6px;color:var(--soft);margin-top:10px}
+
+  .epi{display:flex;background:var(--green);color:var(--parch)}
+  .epi img{width:260px;height:300px;object-fit:cover;display:block;flex:none}
+  .epi .t{padding:30px 28px;display:flex;flex-direction:column;justify-content:center}
+  .epi .no{font-family:'IM Fell English SC',Georgia,serif;font-size:15px;letter-spacing:2.6px;color:#B9C9C1}
+  .epi .h{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:30px;line-height:36px;margin-top:8px}
+  .epi .d{font-size:14.5px;line-height:23px;color:#C9D8D1;margin-top:12px}
+
+  .bund{padding:40px 40px 36px;text-align:center}
+  .bund img{width:440px;display:block;margin:16px auto 0}
+  .bund h3{font-family:'IM Fell English',Georgia,serif;font-weight:400;font-size:34px;line-height:38px;color:var(--ink);margin-top:14px}
+  .bund .d{font-size:15.5px;line-height:25px;color:var(--ink2);margin:10px auto 0;width:450px}
+  .bund .pr{font-family:'IM Fell English',Georgia,serif;font-size:22px;color:var(--ink);margin-top:12px}
+  .bund .pr small{font-family:'Mulish',sans-serif;font-size:12.5px;color:var(--soft)}
+  .btn{display:inline-block;margin-top:18px;background:var(--green);color:var(--parch);font-weight:800;font-size:13px;letter-spacing:1.6px;padding:15px 26px;text-decoration:none}
+
+  .foot{position:relative;border-top:1px solid var(--line);padding:30px 44px 30px;text-align:center;overflow:hidden}
+  .foot .ink{position:absolute;right:-24px;bottom:-10px;width:150px;opacity:.75}
+  .foot .ink3{position:absolute;left:-24px;bottom:-10px;width:150px;opacity:.75;transform:scaleX(-1)}
+  .foot .rit{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:21px;line-height:29px;color:var(--ink);position:relative}
+  .foot .fine{font-size:12px;line-height:19px;color:var(--soft);margin-top:12px;position:relative}
+</style>
+<style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+  <div class="topbar" id="s-bar">ORGANIC WHOLE-LEAF BLENDS · NOTHING ARTIFICIAL · FREE SHIPPING OVER $48</div>
+  <div class="mast" id="s-mast"><img src="r/logo-25a2301ce9.png" alt="Thistle and Sprig"></div>
+  <img class="hero" id="s-hero" src="r/hero-671bac0f25.jpg" alt="A cup of tea on a blue book by the fire">
+
+  <div class="open" id="s-open">
+    <img class="ink" src="r/ink_corner-70ea5ab1d9.png" alt="">
+    <img class="ink2" src="r/ink_right-d4da89e680.png" alt="">
+    <div class="band">• A Winter's Tale of Two Gatherers •</div>
+    <h1>Once upon a long<br>winter night…</h1>
+    <p>two gatherers set out to fill your cup. <b>Thistle</b> went looking for roots, bark and spice. <b>Sprig</b> went looking for flowers and herbs. Here's what each of them brought home.</p>
+    <div class="flr">❧</div>
+  </div>
+
+  <div class="chap" id="s-thistle">
+    <div class="top">
+      <div class="char"><img src="r/thistle-164fac1eb4.png" alt="Thistle, the earthy gatherer"></div>
+      <div>
+        <div class="no">Chapter the First</div>
+        <h2>Thistle, who never takes the easy path</h2>
+        <div class="tr">Earthy · Curious · Stubborn</div>
+        <div class="tx">Thistle heads for the woods and comes back with roots, bark and spice: blends with edge and bite, <i>for the chapters that race.</i></div>
+      </div>
+    </div>
+    <div class="feat">
+      <div class="pouch"><img src="r/pouch_chai-726b776c4f.png" alt="Harvest Chai pouch"></div>
+      <div class="cup"><img src="r/cup_chai-c8cfd02e8e.jpg" alt="A cup of Harvest Chai"></div>
+      <div class="ft">
+        <div class="band">• What Thistle brought home •</div>
+        <div class="nm" style="margin-top:10px">Harvest Chai</div>
+        <div class="ds">Ginger and cinnamon forward, rounded out with cardamom. Drink it as is, or as a milk tea.</div>
+        <div class="ig">Organic black tea, organic cinnamon, ginger and cardamom</div>
+        <div class="pr"><span>$14 · 12 pyramids</span><a href="#">BREW IT →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="s-meadow">
+    <img class="meadow" src="r/meadow-b7b9ea7ec3.jpg" alt="A meadow of chamomile and lavender">
+    <div class="mcap">Meanwhile, out in the meadow…</div>
+  </div>
+
+  <div class="chap" id="s-sprig">
+    <div class="top">
+      <div>
+        <div class="no">Chapter the Second</div>
+        <h2>Sprig, who notices everything</h2>
+        <div class="tr">Gentle · Observant · Calm</div>
+        <div class="tx">Sprig walks slowly and comes back with flowers and herbs: blends that soften the cup and restore quiet, <i>for the chapters that linger.</i></div>
+      </div>
+      <div class="char"><img src="r/sprig-18095c07ab.png" alt="Sprig, the gentle gatherer"></div>
+    </div>
+    <div class="three">
+      <div class="tc"><img src="r/pouch_four-a5802e236c.png" alt="Four Sisters pouch"><div class="nm">Four Sisters</div><div class="ds">Chamomile, lavender, peppermint and lemongrass. For the end of the day.</div><div class="pr">$14</div></div>
+      <div class="tc"><img src="r/pouch_lav-b2566315a9.png" alt="Lavender Meadow pouch"><div class="nm">Lavender Meadow</div><div class="ds">Lavender, hibiscus and lemon balm. Steeps a pretty red.</div><div class="pr">$14</div></div>
+      <div class="tc"><img src="r/pouch_mint-9bd16da17d.png" alt="Moonlight Mint pouch"><div class="nm">Moonlight Mint</div><div class="ds">Peppermint and cacao. A caffeine-free treat after dinner.</div><div class="pr">$14</div></div>
+    </div>
+  </div>
+
+  <div class="agree" id="s-agree">
+    <div class="no sc" style="font-size:16px;letter-spacing:2.6px;color:#6F6857">Chapter the Third</div>
+    <h2>In which two opposites agree</h2>
+    <div class="pair"><img class="c" src="r/thistle-164fac1eb4.png" alt="Thistle"><img class="p" src="r/pouch_grey-5c8f0d9751.png" alt="Wild Rosemary Grey pouch"><img class="c" src="r/sprig-18095c07ab.png" alt="Sprig"></div>
+    <div class="tx">Every story needs both. On the coldest nights, they share a pot of <b>Wild Rosemary Grey</b>: black tea, pure bergamot and rosemary, smooth and full-bodied with hints of pine, malt and citrus.</div>
+    <div class="seal"><div class="a">Award-Winning</div><div class="b">2020 Flavor of Georgia winner,<br>under its old name, Georgia Grey</div></div>
+    <div class="quote">"Simply elegant! This earl grey blend has an unusual ingredient, rosemary, that harmonizes really well with the citrusy bergamot. Inspired!"<div class="w">★★★★★ &nbsp;GAIL L.</div></div>
+  </div>
+
+  <div class="epi" id="s-epi">
+    <img src="r/kettle-1255065660.jpg" alt="Tea poured into a Thistle &amp; Sprig mug">
+    <div class="t">
+      <div class="no">Epilogue</div>
+      <div class="h">Fill the kettle, find your mug, open to page one.</div>
+      <div class="d">The few quiet minutes a cup takes to steep are the perfect excuse to begin the next chapter.</div>
+    </div>
+  </div>
+
+  <div class="bund" id="s-bundle">
+    <div class="band">• For the reader on your list •</div>
+    <img src="r/wanderer-35b30166a2.webp" alt="The Wanderer Bundle with travel bag">
+    <h3>The Wanderer Bundle</h3>
+    <div class="d">Moonlight Mint, Wild Rosemary Grey and Four Sisters, with a free travel bag, for tea wherever the next chapter takes you.</div>
+    <div class="pr">$42 <small>· save $12.99 · or all five teas in The Full Garden, $65</small></div>
+    <a class="btn" href="#">CHOOSE YOUR BUNDLE</a>
+  </div>
+
+  <div class="foot" id="s-foot">
+    <img class="ink3" src="r/ink_right-d4da89e680.png" alt="">
+    <img class="ink" src="r/ink_right-d4da89e680.png" alt="">
+    <div class="rit">Tea for wanderers, dreamers &amp; readers.</div>
+    <div class="fine">Thistle &amp; Sprig Tea Co. · Atlanta, Georgia · info@thistleandsprig.com<br>Free shipping over $48 · Plastic-free, biodegradable pyramid sachets<br>You're getting this because you joined our list at thistleandsprig.com. <u>Unsubscribe</u></div>
+  </div>
+</div></body></html>

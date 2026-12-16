@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Ben tested 27 spots along the coast – Jacobsen Salt Co. (concept)</title>
+<style>
+@font-face{font-family:'Clarendon Graphic';src:url(r/Clarendon-Light-0c77222705.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'TWK Lausanne';src:url(r/Lausanne-300-c199248b51.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'TWK Lausanne';src:url(r/Lausanne-550-cc03accec9.woff2) format('woff2');font-weight:550}
+:root{--navy:#262c4a;--white:#f8fafa;--grey:#c2cbcc;--light:#ebeeee;--orange:#dc6842;--gold:#f1b929}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'TWK Lausanne',Arial,sans-serif;font-weight:300;color:var(--navy);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--navy);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:34px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--white);position:relative;overflow:hidden}
+.scroll{position:relative;width:600px;height:2328px;background:url(r/scroll-52a8eebffb.jpg) top left/600px 2328px no-repeat}
+.scroll>*{position:absolute}
+.cl{font-family:'Clarendon Graphic',Georgia,serif;font-weight:300}
+.k{font-family:'TWK Lausanne';font-weight:550;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+
+.logo{left:0;right:0;top:34px;text-align:center}
+.logo img{display:block;width:210px;height:auto;margin:0 auto}
+.n27{left:30px;top:58px;font-family:'Clarendon Graphic';font-size:226px;line-height:226px;color:var(--navy);letter-spacing:-.04em}
+.intro{left:300px;top:96px;width:272px}
+.intro .k{color:var(--orange)}
+.intro p{margin-top:8px;font-family:'Clarendon Graphic';font-size:21px;line-height:28px;color:var(--navy)}
+
+.kept{left:44px;top:636px;width:520px;color:var(--white)}
+.kept h2{font-family:'Clarendon Graphic';font-size:48px;line-height:54px;text-shadow:0 2px 18px rgba(38,44,74,.45)}
+.kept p{margin-top:8px;font-size:16px;line-height:24px;letter-spacing:.02em}
+
+.salt{left:44px;top:850px;width:512px;color:var(--white)}
+.salt h2{font-family:'Clarendon Graphic';font-size:38px;line-height:46px}
+.salt p{margin-top:14px;font-size:17px;line-height:27px;color:#e6e9ea}
+.salt .ne{margin-top:22px;display:flex;align-items:baseline;gap:18px}
+.salt .ne b{font-family:'Clarendon Graphic';font-weight:300;font-size:50px;line-height:52px;color:var(--gold);white-space:nowrap}
+.salt .ne span{font-size:15px;line-height:22px;color:#e6e9ea}
+
+.make{left:44px;top:1300px;width:300px;color:var(--white)}
+.make h2{font-family:'Clarendon Graphic';font-size:38px;line-height:45px}
+.make p{margin-top:14px;font-size:16.5px;line-height:26px;color:#eef0f0}
+
+.crunch{left:0;right:0;top:1846px;text-align:center;color:var(--navy)}
+.crunch h2{font-family:'Clarendon Graphic';font-size:46px;line-height:52px;text-shadow:0 0 18px rgba(248,250,250,.9),0 0 6px rgba(248,250,250,.9)}
+.crunch p{margin:14px auto 0;width:400px;font-family:'Clarendon Graphic';font-size:22px;line-height:30px;text-shadow:0 0 14px rgba(248,250,250,.95)}
+
+.home{position:relative;display:flex;align-items:center;gap:10px;padding:0 44px 0 20px;margin-top:-40px}
+.home img{flex:none;width:250px;height:250px}
+.home .t h2{font-family:'Clarendon Graphic';font-weight:300;font-size:34px;line-height:40px}
+.home .t p{margin-top:10px;font-size:16px;line-height:25px}
+.buy{margin:30px 56px 0;padding-top:26px;border-top:1px solid var(--grey);display:flex;gap:30px}
+.buy div{flex:1}
+.buy .k{color:var(--orange)}
+.buy .p{margin-top:8px;font-family:'Clarendon Graphic';font-size:24px;line-height:30px}
+.buy .d{margin-top:6px;font-size:14.5px;line-height:22px;color:#4a5068}
+.buy a{display:inline-block;margin-top:10px;font-weight:550;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.ship{margin:24px 56px 0;font-size:13.5px;color:#5b6076}
+.sign{padding:44px 56px 46px;display:flex;align-items:center;justify-content:space-between}
+.sign .h{font-family:'Clarendon Graphic';font-weight:300;font-size:26px;line-height:32px}
+.sign .n{margin-top:4px;font-size:14.5px;line-height:22px;color:#4a5068}
+.sign img{width:150px;height:auto}
+
+.foot{background:var(--navy);color:var(--light);text-align:center;padding:24px 40px 22px;font-size:13.5px;line-height:23px}
+.foot span{opacity:.75;font-size:12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="scroll">
+  <div class="logo"><img src="r/logo_blue-839af18c5b.png" alt="Jacobsen Salt Co."></div>
+  <div class="n27">27</div>
+  <div class="intro"><div class="k">Washington &amp; Oregon</div><p>That's how many spots Ben Jacobsen tested along the coast for the right saltwater.</p></div>
+
+  <div class="kept"><h2>This is the one<br>he kept.</h2><p>Netarts Bay, just south of Tillamook, Oregon.</p></div>
+
+  <div class="salt">
+   <h2>Not all saltwater<br>is the same.</h2>
+   <p>The water here has a bright salinity, thanks in part to the oysters, which filter the whole bay naturally. They share it with clams, crabs, bald eagles, egrets, herons and cormorants.</p>
+   <div class="ne"><b>“Ne ta ats”</b><span>The bay's name in the Killamook language: “near the water,” or “many waters.”</span></div>
+  </div>
+
+  <div class="make">
+   <h2>Then we take the water away, slowly.</h2>
+   <p>We pump in seawater, filter it and boil it down to brine. In shallow evaporation pans the brine is gently heated until crystals form on top.</p>
+   <p>We scoop out the flakes, rinse and dry them, and grade every batch by hand.</p>
+  </div>
+
+  <div class="crunch">
+   <h2>What's left is the bay,<br>in a crunch.</h2>
+   <p>Bright and briny, with a delicate crunch and no bitter aftertaste.</p>
+  </div>
+ </div>
+
+ <div class="home">
+  <img src="r/bundle_soft-f18c314eb1.jpg" alt="Netarts Bay Bundle">
+  <div class="t"><h2>This year, finish everything.</h2><p>Crush a few flakes between your fingers over eggs, a salad or a steak. Or leave them whole on a warm chocolate chip cookie.</p></div>
+ </div>
+ <div class="buy">
+  <div><div class="k">Bring the bay home</div><div class="p">Netarts Bay Bundle · $34</div><div class="d">Pure Flake Sea Salt (4 oz), Pure Kosher Sea Salt (1 lb) and a pocket-size Sea Salt Slide Tin.</div><a>Shop the bundle</a></div>
+  <div><div class="k">Just the flakes</div><div class="p">Pure Flake Sea Salt · $15</div><div class="d">Our largest grain. Pyramid-shaped flakes, 4 oz bag.</div><a>Get the flakes</a></div>
+ </div>
+ <div class="ship">Free standard shipping on orders of $75 and up.</div>
+ <div class="sign"><div><div class="h">From the bay,</div><div class="n">Ben Jacobsen and everyone at Jacobsen Salt Co.<br>Harvesting salt from Netarts Bay since 2011</div></div><img src="r/logo_blue-839af18c5b.png" alt=""></div>
+
+ <div class="foot">Shop · Recipes · Visit the bay · Instagram<br><span>Jacobsen Salt Co. · 9820 Whiskey Creek Rd, Tillamook, OR 97141 · Unsubscribe</span></div>
+</div></body></html>

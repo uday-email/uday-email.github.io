@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Give it five minutes – Nguyen Coffee Supply (concept)</title>
+<style>
+@font-face{font-family:'Bebas Neue';src:url(r/BebasNeueBold-3a53fc29dd.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Work Sans';src:url(r/WorkSans-Regular-60344567d5.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Work Sans';src:url(r/WorkSans-Medium-e83ec73ba5.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Nerko One';src:url(r/NerkoOne-Regular-75e6e2c6cf.woff2) format('woff2');font-weight:400}
+:root{--blue:#0032c8;--navy:#001f73;--pink:#ef6079;--sky:#c0edf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Work Sans',Arial,sans-serif;color:var(--blue);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--sky);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:30px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;position:relative;overflow:hidden;background:var(--sky)}
+.scene{position:relative;width:600px;height:4670px;background:url(r/bg-393afeefea.jpg) top left/600px 4670px no-repeat}
+.scene>*{position:absolute}
+.bebas{font-family:'Bebas Neue',Arial,sans-serif;font-weight:700;letter-spacing:.01em}
+.hand{font-family:'Nerko One',cursive;color:var(--pink)}
+
+.logo{left:0;right:0;top:34px;text-align:center}
+.logo img{width:150px;height:auto;display:block;margin:0 auto}
+.kicker{left:0;right:0;top:118px;text-align:center;font-size:25px;color:var(--pink);letter-spacing:.05em}
+.h1{left:0;right:0;top:162px;text-align:center;font-size:110px;line-height:96px;color:var(--blue)}
+.sub{left:75px;width:450px;top:360px;text-align:center;font-size:18px;line-height:28px}
+.t0{left:96px;top:590px;font-size:52px;transform:rotate(-7deg)}
+.t0 small,.t5 small{display:block;font-size:22px;line-height:22px;color:var(--blue);margin-top:2px}
+.intro{left:60px;width:480px;top:906px;text-align:center;font-size:17px;line-height:27px;color:var(--navy)}
+
+.vig{left:4px;width:200px;height:auto}
+.beat{left:220px;width:352px}
+.beat .tm{font-size:46px;line-height:46px}
+.beat h2{margin-top:6px;font-size:46px;line-height:44px;color:var(--blue)}
+.beat p{margin-top:8px;font-size:16px;line-height:24px;color:var(--navy)}
+.ph{left:220px;width:352px;height:170px;border-radius:16px;object-fit:cover}
+.planet{left:214px;width:364px;height:auto}
+
+.t5{left:96px;top:2806px;font-size:52px;transform:rotate(-7deg)}
+.cup{left:0;right:0;top:3106px;text-align:center}
+.cup h2{font-size:58px;line-height:56px;color:var(--blue)}
+.cup p{margin:8px auto 0;width:470px;font-size:17px;line-height:27px;color:var(--navy)}
+
+.bh{left:0;right:0;top:3292px;text-align:center;font-size:60px;line-height:58px;color:var(--blue)}
+.beans{left:60px;width:480px;top:3938px;text-align:center;font-size:16.5px;line-height:27px;color:var(--navy)}
+.beans b{font-family:'Bebas Neue';font-weight:700;font-size:24px;letter-spacing:.03em;color:var(--blue)}
+.beans .note{margin-top:12px}
+.offer{left:50px;width:500px;top:4132px;text-align:center}
+.offer h3{font-size:46px;line-height:46px;color:var(--blue)}
+.offer h3 span{color:var(--pink)}
+.offer p{margin-top:8px;font-size:16.5px;line-height:26px;color:var(--navy)}
+.offer .cta{margin-top:14px;font-size:23px;letter-spacing:.06em}
+.offer .cta a{color:var(--blue);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;margin:0 14px}
+.offer .ship{margin-top:8px;font-size:14px;color:var(--navy)}
+.char{left:240px;top:4404px;width:120px;height:auto}
+.sign{left:0;right:0;top:4528px;text-align:center}
+.sign .hand{font-size:30px;line-height:33px;color:var(--blue)}
+.sign .ap{font-family:'Work Sans';font-weight:500}
+.sign p{margin-top:6px;font-size:14px;color:var(--navy)}
+
+.foot{background:var(--blue);color:#fff;text-align:center;padding:24px 40px 22px;font-size:13px;line-height:22px}
+.foot img{width:110px;height:auto;display:block;margin:0 auto 12px}
+.foot span{opacity:.8;font-size:12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="scene">
+  <div class="logo"><img src="r/logo-fa1d61c792.png" alt="Nguyen Coffee Supply"></div>
+  <div class="kicker bebas">New year, same grind?</div>
+  <div class="h1 bebas">Give it<br>five minutes.</div>
+  <div class="sub">That's how long a phin takes to drip one cup. Your coffee took a lot longer than that to get to you.</div>
+  <div class="t0 hand">0:00<small>first drip</small></div>
+  <div class="intro">Two tablespoons of ground coffee. A splash of hot water to let it bloom. Fill it to the top, and wait. No paper filters, no pods, no electricity. While it drips, here's where your coffee has been.</div>
+
+  <img class="vig" style="top:1146px" src="r/v4-6893a43bff.png" alt="">
+  <div class="beat" style="top:1130px"><div class="tm hand">1:00</div><h2 class="bebas">A family farm</h2><p>It starts in Vietnam's Central Highlands, on the farm Mr. Ton runs as a 4th-generation coffee farmer. We also work with a women-owned co-op in Son La.</p></div>
+  <img class="ph" style="top:1340px" src="r/farm-9c6f8c5311.jpg" alt="Coffee farm in Vietnam">
+
+  <img class="vig" style="top:1556px" src="r/v10-4db3993abc.png" alt="">
+  <div class="beat" style="top:1540px"><div class="tm hand">2:00</div><h2 class="bebas">Picked ripe</h2><p>The cherries are hand-picked at peak ripeness. That's where the sweetness in your cup comes from.</p></div>
+  <img class="ph" style="top:1726px" src="r/cherries-0516fe7478.jpg" alt="Coffee cherries on the branch">
+
+  <img class="vig" style="top:1942px" src="r/v15-d57d534cb8.png" alt="">
+  <div class="beat" style="top:1926px"><div class="tm hand">3:00</div><h2 class="bebas">Then the wash</h2><p>Then it's processed: full wash, semi wash, honey or natural. Yes, that's our founder Sahra with the rake.</p></div>
+  <img class="ph" style="top:2112px" src="r/wash-b02df9a030.jpg" alt="Sahra Nguyen raking coffee in a washing tank">
+
+  <img class="vig" style="top:2328px" src="r/v20-91579ed86a.png" alt="">
+  <div class="beat" style="top:2312px"><div class="tm hand">4:00</div><h2 class="bebas">By sea to Brooklyn</h2><p>The green beans ship to New York by sea. We roast them in small batches every 7 days in Brooklyn. Nothing added, just 100% coffee beans.</p></div>
+  <img class="planet" style="top:2522px" src="r/planet-793fdf91c7.png" alt="Vietnam to Brooklyn">
+
+  <div class="t5 hand">5:00<small>done</small></div>
+  <div class="cup"><h2 class="bebas">Your cup.</h2><p>Stir in condensed milk for cà phê sữa đá, or drink it black. Either way, it was worth the wait.</p></div>
+
+  <div class="bh bebas">Three beans. One phin.</div>
+  <div class="beans">Our original three. <b>Moxy</b> is 100% arabica, sweet and fruity. <b>Loyalty</b> blends arabica and robusta, bold and nutty with a smooth finish. <b>Truegrit</b> is 100% peaberry robusta, with twice the caffeine of Moxy.<div class="note">Robusta has had to push through a lot of stigma. We think it's the future of specialty coffee.</div></div>
+  <div class="offer"><h3 class="bebas">Start with the phin <span>· $15</span></h3><p>Our original 4 oz stainless steel phin sits right on your mug and drips one strong cup, built to last for years. For the traditional bold cup, pair it with Truegrit or Hanoi, $22 a bag.</p><div class="cta bebas"><a>Get the phin</a><a>Shop Truegrit</a></div><div class="ship">Free US shipping on orders $75+</div></div>
+  <img class="char" src="r/phin_char-39853761a5.png" alt="">
+  <div class="sign"><div class="hand">Here<span class="ap">’</span>s to a slower start<br>to the people<span class="ap">’</span>s grind.</div><p>Everyone at Nguyen Coffee Supply, Brooklyn</p></div>
+ </div>
+ <div class="foot"><img src="r/logo_white-6035f5aab3.png" alt="Nguyen Coffee Supply">Coffee · Bundles · Brew Tools · Our Story<br><span>Nguyen Coffee Supply · Brooklyn, New York · Unsubscribe</span></div>
+</div></body></html>

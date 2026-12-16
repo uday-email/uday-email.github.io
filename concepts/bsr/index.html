@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>The first jar was made with two stones – Big Spoon Roasters (concept)</title>
+<style>
+@font-face{font-family:'Proxima Nova';src:url(r/ProximaNova-Medium-7ed232335a.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Proxima Nova';src:url(r/ProximaNova-SemiBold-eea9f2985b.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Proxima Nova';src:url(r/ProximaNova-Bold-cba7275aad.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Proxima Nova';src:url(r/ProximaNova-ExtraBold-75a3fb023d.woff2) format('woff2');font-weight:800}
+@font-face{font-family:'Proxima Nova';src:url(r/ProximaNova-Black-58340faee7.woff2) format('woff2');font-weight:900}
+@font-face{font-family:'DM Sans';src:url(r/DMSans-500-8a0f1984c7.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'DM Sans';src:url(r/DMSans-700-97e21d8150.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'DM Sans';src:url(r/DMSans-500i-8654104650.woff2) format('woff2');font-weight:500;font-style:italic}
+:root{--ink:#222222;--cream:#f6f2ec;--paper:#fffdf9;--yel:#fcc527;--green:#004c46;--teal:#8eccbc;--brick:#aa5254;--orange:#ce7420;--tan:#a38a66}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:34px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--cream);position:relative;overflow:hidden}
+.pn{font-family:'Proxima Nova',Arial,sans-serif}
+.cap{font-family:'Proxima Nova';font-weight:800;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.rule{height:5px;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+
+.top{padding:30px 0 22px;text-align:center}
+.top img{display:block;width:150px;height:auto;margin:0 auto}
+
+.hero{position:relative;padding:30px 0 0;height:560px;z-index:2}
+.hero .t{position:absolute;left:48px;top:30px;width:292px}
+.hero .t .cap{color:var(--brick)}
+.hero h1{margin-top:12px;font-family:'Proxima Nova';font-weight:900;font-size:54px;line-height:54px;letter-spacing:-.01em;text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--brick)}
+.hero p{margin-top:18px;font-size:17px;line-height:27px;width:270px}
+.hero .jar{position:absolute;right:30px;top:150px;width:228px;height:auto;filter:drop-shadow(0 14px 18px rgba(34,34,34,.22))}
+.hero .rl{position:absolute;left:0;right:0;bottom:0}
+
+.skillet{display:block;width:600px;height:400px}
+.paste{padding:48px 52px 50px;text-align:center}
+.paste .a{font-family:'Proxima Nova';font-weight:700;font-size:22px;line-height:30px;color:var(--brick)}
+.paste .b{margin-top:10px;font-family:'Proxima Nova';font-weight:900;font-size:40px;line-height:44px;text-transform:uppercase}
+.paste .b span{background:linear-gradient(transparent 58%,var(--yel) 58%,var(--yel) 92%,transparent 92%)}
+
+.green{position:relative;background:var(--green);color:var(--paper);padding:56px 52px 0}
+.green .cap{color:var(--teal)}
+.green h2{margin-top:10px;font-family:'Proxima Nova';font-weight:900;font-size:42px;line-height:44px;text-transform:uppercase}
+.green p{margin-top:16px;font-size:18px;line-height:28px}
+.green p q{color:var(--yel);font-style:italic;quotes:none}
+.green .race{margin-top:26px;font-family:'Proxima Nova';font-weight:800;font-size:27px;line-height:34px;color:var(--yel)}
+.green img{display:block;width:600px;height:400px;margin:34px -52px 0}
+
+.name{position:relative;padding:58px 52px 56px;min-height:360px}
+.name .spoon{position:absolute;right:30px;top:40px;width:175px;height:auto;transform:rotate(14deg)}
+.name .cap{color:var(--brick)}
+.name h2{margin-top:10px;font-family:'Proxima Nova';font-weight:900;font-size:44px;line-height:46px;text-transform:uppercase;width:330px}
+.name p{margin-top:16px;font-size:19px;line-height:29px;width:320px}
+
+.ing img{display:block;width:600px;height:400px}
+.ing .in{padding:44px 52px 54px}
+.ing h2{font-family:'Proxima Nova';font-weight:900;font-size:40px;line-height:44px;text-transform:uppercase}
+.ing .flow{margin-top:18px;font-size:19px;line-height:31px}
+.ing .flow b{font-family:'Proxima Nova';font-weight:800;color:var(--brick);text-transform:uppercase;letter-spacing:.04em;font-size:16px}
+.ing .tig{float:right;width:120px;height:120px;margin:4px 0 6px 16px}
+
+.offer{position:relative;padding:52px 52px 50px;text-align:center}
+.offer .cap{color:var(--brick)}
+.offer h2{margin-top:12px;font-family:'Proxima Nova';font-weight:900;font-size:44px;line-height:46px;text-transform:uppercase}
+.offer .row{display:flex;align-items:center;gap:22px;margin-top:30px;text-align:left}
+.offer .row img{flex:none}
+.offer .row .j{width:150px;height:auto}
+.offer .row .br{width:230px;height:auto}
+.offer .pt{font-family:'Proxima Nova';font-weight:800;font-size:22px;line-height:27px;text-transform:uppercase}
+.offer .pt span{display:block;font-family:'DM Sans';font-weight:500;font-size:16px;line-height:24px;text-transform:none;margin-top:6px}
+.offer a{display:inline-block;margin-top:10px;font-family:'Proxima Nova';font-weight:800;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);text-decoration:underline;text-decoration-color:var(--yel);text-decoration-thickness:4px;text-underline-offset:6px}
+.offer .ship{margin-top:30px;padding-top:20px;border-top:1.5px solid var(--ink);font-size:16px}
+
+.sign{position:relative;padding:50px 52px 46px;text-align:center}
+.sign .dog{display:block;width:130px;height:130px;margin:0 auto}
+.sign .h{margin-top:18px;font-family:'Proxima Nova';font-weight:900;font-size:30px;line-height:34px;text-transform:uppercase}
+.sign .n{margin-top:12px;font-size:18px;line-height:27px}
+.sign .n i{color:#5d5a55}
+
+.foot{background:var(--ink);color:var(--cream);text-align:center;padding:24px 40px 22px;font-size:14px;line-height:23px}
+.foot span{opacity:.75;font-size:12.5px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="top"><img src="r/logo-4207eb7e1e.png" alt="Big Spoon Roasters"></div>
+ <div class="rule"></div>
+
+ <div class="hero">
+  <div class="t">
+   <div class="cap">Zimbabwe, around 2000</div>
+   <h1>The first jar was made with <em>two stones.</em></h1>
+   <p>Mark was a Peace Corps volunteer, and his favorite food was peanut butter. So he learned to make it the local way: roast the peanuts over an open fire, then pound them with stones.</p>
+  </div>
+  <img class="jar" src="r/jar-749f02c408.webp" alt="Big Spoon Roasters Peanut Butter with Wildflower Honey">
+ </div>
+
+ <img class="skillet" src="r/skillet-e7b337545b.jpg" alt="Peanuts roasting in a cast-iron skillet">
+ <div class="paste">
+  <div class="a">Most people stopped at a coarse paste, to stir into stew.</div>
+  <div class="b">Mark added <span>honey, sea salt</span> and a little <span>coconut oil.</span></div>
+  <div class="a" style="margin-top:14px">It was one of the best things he'd ever tasted.</div>
+ </div>
+
+ <div class="green">
+  <div class="cap">Ten years later, back home</div>
+  <h2>Peanut butter was still boring.</h2>
+  <p>Bread, coffee and beer had all had their small-batch moment. Peanut butter, Mark's favorite food, was still stuck in <q>a mass-produced state of bland inertia.</q></p>
+  <p>Meanwhile Megan, a triathlete, couldn't find an energy bar she liked, so she'd been making her own. Once she started making them with the nut butter Mark was making in their kitchen, friends and family wanted them even more.</p>
+  <div class="race">In January 2011, they sold their first jars and bars at a bicycle race.</div>
+  <img src="r/firstjars-8c0ac396f7.jpg" alt="Mark Overbay filling some of the first Big Spoon Roasters jars">
+ </div>
+
+ <div class="name">
+  <img class="spoon" src="r/spoon-9cab54b6b3.png" alt="A big spoon of peanut butter">
+  <div class="cap">And the name?</div>
+  <h2>Big Spoon is Mark's dad, Gary.</h2>
+  <p>He eats peanut butter by the big spoonful, straight from the jar, a habit that earned him the nickname a long time ago.</p>
+ </div>
+
+ <div class="ing">
+  <img src="r/ingredients-59d723a564.jpg" alt="Peanut Butter with Wildflower Honey with peanuts, honey and salt">
+  <div class="in">
+   <h2>It's still the same four ingredients.</h2>
+   <p class="flow"><img class="tig" src="r/tigers-585e7fece0.png" alt=""><b>Peanuts:</b> High-Oleic Runners, grown by a close-knit community of farmers on North Carolina's Coastal Plain. <b>Honey:</b> raw organic wildflower honey from the Sundarbans in Bengal, India, which is also a sanctuary for tigers. <b>Salt:</b> Jacobsen sea salt. <b>And</b> a few drops of organic virgin coconut oil. Roasted, measured and mixed by hand, in small batches.</p>
+  </div>
+ </div>
+
+ <div class="offer">
+  <div class="cap">Sixteen years ago this month</div>
+  <h2>Start your year the way we started ours.</h2>
+  <div class="row">
+   <img class="j" src="r/jar-749f02c408.webp" alt="">
+   <div><div class="pt">Peanut Butter with Wildflower Honey<span>The flagship, the one from Zimbabwe. 13 oz jar, $11.99.</span></div><a>Get a jar</a></div>
+  </div>
+  <div class="row">
+   <img class="br" src="r/bars-ae8867226d.webp" alt="Peanut Butter Bar Variety Pack">
+   <div><div class="pt">Megan's bars<span>11 grams of protein each. Peanut Butter Bar Variety Pack, 12 bars, $32.99.</span></div><a>Fuel up</a></div>
+  </div>
+  <div class="ship">Free shipping on orders of $75 and up.</div>
+ </div>
+
+ <div class="sign">
+  <img class="dog" src="r/dog-719a4e4975.png" alt="">
+  <div class="h">Eat it by the big spoonful.<br>Gary does.</div>
+  <div class="n">Mark &amp; Megan<br><i>and Riley, Rioja and Grüner, our taste-testers</i></div>
+ </div>
+
+ <div class="foot">Shop · Our story · Wag Butter · Instagram<br><span>Big Spoon Roasters · 500 Meadowlands Drive, Hillsborough, NC 27278 · Unsubscribe</span></div>
+</div></body></html>

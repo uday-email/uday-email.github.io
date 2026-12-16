@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Summer, on the rocks – Ghia (concept)</title>
+<style>
+@font-face{font-family:'FHA';src:url(r/FHA_Condensed_French_NC-f5a8a2fa98.woff2) format('woff2')}
+@font-face{font-family:'Vevey';src:url(r/Vevey_22-Positive-50deaca5a1.ttf) format('truetype')}
+:root{--bur:#651c32;--cream:#fef6ee;--yel:#f0e87b;--pink:#ef6079;--sky:#abcae9;--red:#ad2725;--peach:#faebda}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Vevey',Georgia,serif;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'FHA';font-size:15px;letter-spacing:1.5px;text-transform:uppercase;color:var(--bur);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--bur);display:flex;align-items:center;justify-content:center;color:var(--cream)}
+.inbox .av svg{width:28px;height:auto}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;color:var(--cream);overflow:hidden;position:relative;
+ background:linear-gradient(180deg,#000 0px,#000 1160px,#2a0813 1270px,#651c32 1470px,#8f2f43 1700px,#b8434f 1850px,#e08a62 1935px,#f0e87b 1990px,#f0e87b 3240px,#e39a5c 3300px,#651c32 3380px,#3b0c1c 3560px,#000 3700px,#000 100%)}
+.f{font-family:'FHA',Georgia,serif;font-weight:400}
+.k{font-family:'FHA';font-size:15px;letter-spacing:.18em;text-transform:uppercase}
+
+/* 1. JANUARY */
+.top{text-align:center;padding:30px 0 0}
+.logo{display:block;width:84px;margin:0 auto;color:var(--cream)}
+.logo svg{display:block;width:84px;height:auto}
+.top .k{margin-top:12px;color:var(--yel)}
+.open{padding:44px 56px 0}
+.open h1{font-size:76px;line-height:70px;color:var(--cream)}
+.open h1 span{color:var(--sky)}
+.open p{margin-top:22px;font-size:20px;line-height:31px;width:440px}
+.lamp{position:relative;height:600px;margin-top:10px}
+.lamp img{position:absolute;left:230px;top:0;width:330px;height:648px}
+.lamp .aside{position:absolute;left:56px;top:300px;width:220px;font-size:19px;line-height:29px}
+.lamp .aside em{font-style:normal;color:var(--yel)}
+
+/* 2. MEMORY */
+.mem{padding:150px 56px 130px;position:relative}
+.mem .k{color:var(--yel)}
+.mem blockquote{margin-top:18px;font-family:'FHA';font-size:50px;line-height:52px;color:var(--cream)}
+.mem .who{margin-top:16px;font-size:16px;line-height:22px;opacity:.85}
+.mem p{margin-top:40px;font-size:20px;line-height:31px;width:450px;color:var(--cream)}
+
+/* 3. THE BOTTLE */
+.made{padding:90px 0 0;color:var(--bur)}
+.made .head{padding:0 56px}
+.made .k{color:var(--red)}
+.made h2{margin-top:12px;font-size:64px;line-height:60px}
+.made h2 span{color:var(--red)}
+.made .lede{margin-top:20px;font-size:20px;line-height:31px;width:470px;color:#3a1220}
+.inside{position:relative;margin-top:34px;height:600px}
+.inside img{position:absolute;left:0;top:0;width:600px;height:600px}
+.made .notes{padding:30px 56px 0;display:flex;gap:28px}
+.made .notes div{flex:1;font-size:17px;line-height:26px;color:#3a1220}
+.made .notes b{display:block;font-family:'FHA';font-weight:400;font-size:26px;line-height:28px;color:var(--bur);margin-bottom:6px}
+
+/* 4. BACK TO JANUARY */
+.back{padding:150px 56px 0}
+.back .k{color:var(--yel)}
+.back h2{margin-top:12px;font-size:68px;line-height:62px;color:var(--cream)}
+.back p{margin-top:22px;font-size:20px;line-height:31px;width:460px}
+.back p .t{font-family:'FHA';color:var(--yel);font-size:24px}
+.duo{display:block;width:600px;height:688px;margin-top:20px}
+.count{padding:0 56px;margin-top:-80px;position:relative;text-align:center}
+.count .f{font-size:40px;line-height:44px}
+.count .f span{color:var(--pink)}
+.count p{margin-top:12px;font-size:18px;line-height:27px;opacity:.9}
+
+/* 5. OFFER + SIGN-OFF */
+.offer{text-align:center;padding:48px 56px 50px}
+.offer .f.big{font-size:58px;line-height:56px}
+.offer .pr{margin-top:8px;font-family:'FHA';font-size:34px;line-height:36px;color:var(--yel)}
+.offer .pr small{font-family:'Vevey';font-size:16px;color:var(--cream);opacity:.85;margin-left:8px}
+.offer a{display:inline-block;margin-top:20px;font-family:'FHA';font-size:24px;letter-spacing:.06em;text-transform:uppercase;color:var(--pink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.sign{margin-top:46px;text-align:left;border-top:1px solid rgba(254,246,238,.25);padding-top:30px}
+.sign .f{font-size:42px;line-height:44px;color:var(--pink)}
+.sign p{margin-top:8px;font-size:17px;line-height:25px}
+.sign .ps{margin-top:14px;font-size:15px;opacity:.75}
+
+.foot{background:var(--bur);text-align:center;padding:26px 40px 24px}
+.foot .logo{width:60px}.foot .logo svg{width:60px}
+.foot .m{margin-top:10px;font-size:13px;line-height:21px;opacity:.75}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="top"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-155 -64.7 500 211.6" fill="currentColor"> <path d="M340.9 73.1c-13 29.7-22 35-29.1 35-9.7 0-13.8-8.5-8-23.2C307.8 75.2 337.2 4 340.4-3h-13.8L312 31.8c2.6-23-5-37.7-20.2-37.7-28 0-64.2 42.6-79.8 80.7-16.7 28-25.1 33.3-32.1 33.3-9.7 0-13.8-8.5-8-23.2L209-3h-13.8C192.3 4 161.4 75.2 157 85c-6.8 14.7-18 23.2-27.7 23.2-6.4 0-10.1-5.2-5-19.6 13-30.2 15.7-38.8 17.4-47.1 5.6-28.2-5-47.3-22.4-47.3-12.9 0-28.8 10.6-42.9 27.3l35.3-83.1-13.8-.3L39.8 74c-11.8 28.8-21.2 34-28.3 34-8.8 0-13-7-9.3-19.3l19.6-45.3H-67v8.3a23.8 23.8 0 0120 23.8c0 17.3-22.7 29.7-46.5 29.7-37.9 0-48.5-25.3-41.7-49.7 12.6-44.7 61.7-77.9 110.5-77.9 28.2 0 43.5 15 39 41.5-.2 1.7-1.1 4.7-2.3 8.8h13.2c1.8-5 3-10 4.1-15 10.6-45.6-7.6-77.6-49-77.6-55.9 0-119.3 71.1-132.8 134-9.7 45.5 9 77.6 41 77.6 38.3 0 81.2-35.3 102-91.1H2.7L1 59.6l-4.8 11-8.3 18.8-5.2 12C-27.3 124-20.8 141-4.6 141c16 0 36-13 57.6-66l3.5-7.2c11.4-21.4 28.8-33.2 47.3-33.2 21.7 0 24 14.1 19.7 26.5-2.1 5.6-6.8 15.3-15.3 35.5-10.3 27-7.4 44.4 8.8 44.4 7.3 0 21.4-4.4 38.5-34.7-9.4 30.3 3.8 34.7 14 34.7 9.7 0 19.5-6.9 35.1-31.3 1 17.4 10 31.3 26.1 31.3 17.6 0 37-17.3 52.4-39.7l-2.7 6.8c-9.7 24.7 0 32.9 14.7 32.9 20.2 0 34-28.2 49.9-67.6l-4.1-.3zm-40.9-22c-5 22-33.4 49.4-60.8 49.4-8.8 0-18.8-6.8-15.8-20.3 4.7-21.2 33.4-45.6 59-45.6 14.4 0 20 6 17.6 16.5z"></path> <path d="M206-24.7c13.8 0 29.1-15.3 31.2-26.8 1.1-6.7-1.8-11.1-9.1-11.1-13.3 0-28.5 15.5-30.3 25.8-1.8 10 3.8 12 8.2 12z"></path> </svg></div><div class="k">A story for January</div></div>
+
+ <div class="open">
+  <h1 class="f">It's five o'clock<br>and it's <span>already dark.</span></h1>
+  <p>January. The parties are over, the plans keep getting cancelled, and half your friends have quietly stopped drinking for the month.</p>
+ </div>
+
+ <div class="lamp">
+  <img src="r/og-f6c47978f3.jpg" alt="Ghia Original Apéritif">
+  <div class="aside">This bottle was made for exactly this hour.<br><br><em>To explain why, we have to go back to a summer.</em></div>
+ </div>
+
+ <div class="mem">
+  <div class="k">A long time ago, by the sea</div>
+  <blockquote>“I spent my childhood summers near the Mediterranean, where aperitivo is a way of life.”</blockquote>
+  <div class="who">Mélanie Masarin, who started Ghia</div>
+  <p>Her mother and grandmother made giant jugs of limoncello from freshly picked lemons. The family poured it into the night, sometimes into the morning, until fall came around.</p>
+  <p style="margin-top:18px">What she remembers isn't the limoncello. It's the hour. Everyone at the table, the light going gold, nobody in a hurry.</p>
+ </div>
+
+ <div class="made">
+  <div class="head">
+   <div class="k">So she bottled the hour</div>
+   <h2 class="f">A drink you'd remember <span>in the morning.</span></h2>
+   <div class="lede">Same feeling, no alcohol. Bright and bitter like an Italian amaro, with yuzu, lemon balm, elderflower and rosemary. Look closely at the glass: it says clear-eyed.</div>
+  </div>
+  <div class="inside"><img src="r/inside-f1156b9214.jpg" alt="What's inside Ghia Original Apéritif"></div>
+  <div class="notes">
+   <div><b>Original</b>Sweet on the first sip, then yuzu, then a bitter, savory finish. We like to say it tastes like summer on the rocks.</div>
+   <div><b>Berry</b>Strawberry, black currant and fermented jasmine green tea. Bold, juicy and tart, for later in the evening.</div>
+  </div>
+ </div>
+
+ <div class="back">
+  <div class="k">Now, back to January</div>
+  <h2 class="f">Bring the hour home.</h2>
+  <p><span class="t">At five,</span> when it gets dark: one part Original, three parts soda or tonic, lots of ice. That's aperitivo.</p>
+  <p><span class="t">After dinner,</span> Berry over ice with a squeeze of lime. The last sip of the night.</p>
+ </div>
+ <img class="duo" src="r/duo-a8c1122790.jpg" alt="Ghia Original and Berry">
+ <div class="count">
+  <div class="f">17 pours in every bottle.<br><span>Two bottles,<br>every evening of January.</span></div>
+  <p>With three left over for February.</p>
+ </div>
+
+ <div class="offer">
+  <div class="f big">The Apéritif Duo</div>
+  <div class="pr">$75<small>ships free</small></div>
+  <a>Bring summer home</a>
+  <div class="sign">
+   <div class="f">Cin cin!</div>
+   <p>Mélanie and everyone at Ghia</p>
+   <p class="ps">P.S. Here's to more clear-eyed mornings.</p>
+  </div>
+ </div>
+
+ <div class="foot">
+  <div class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-155 -64.7 500 211.6" fill="currentColor"> <path d="M340.9 73.1c-13 29.7-22 35-29.1 35-9.7 0-13.8-8.5-8-23.2C307.8 75.2 337.2 4 340.4-3h-13.8L312 31.8c2.6-23-5-37.7-20.2-37.7-28 0-64.2 42.6-79.8 80.7-16.7 28-25.1 33.3-32.1 33.3-9.7 0-13.8-8.5-8-23.2L209-3h-13.8C192.3 4 161.4 75.2 157 85c-6.8 14.7-18 23.2-27.7 23.2-6.4 0-10.1-5.2-5-19.6 13-30.2 15.7-38.8 17.4-47.1 5.6-28.2-5-47.3-22.4-47.3-12.9 0-28.8 10.6-42.9 27.3l35.3-83.1-13.8-.3L39.8 74c-11.8 28.8-21.2 34-28.3 34-8.8 0-13-7-9.3-19.3l19.6-45.3H-67v8.3a23.8 23.8 0 0120 23.8c0 17.3-22.7 29.7-46.5 29.7-37.9 0-48.5-25.3-41.7-49.7 12.6-44.7 61.7-77.9 110.5-77.9 28.2 0 43.5 15 39 41.5-.2 1.7-1.1 4.7-2.3 8.8h13.2c1.8-5 3-10 4.1-15 10.6-45.6-7.6-77.6-49-77.6-55.9 0-119.3 71.1-132.8 134-9.7 45.5 9 77.6 41 77.6 38.3 0 81.2-35.3 102-91.1H2.7L1 59.6l-4.8 11-8.3 18.8-5.2 12C-27.3 124-20.8 141-4.6 141c16 0 36-13 57.6-66l3.5-7.2c11.4-21.4 28.8-33.2 47.3-33.2 21.7 0 24 14.1 19.7 26.5-2.1 5.6-6.8 15.3-15.3 35.5-10.3 27-7.4 44.4 8.8 44.4 7.3 0 21.4-4.4 38.5-34.7-9.4 30.3 3.8 34.7 14 34.7 9.7 0 19.5-6.9 35.1-31.3 1 17.4 10 31.3 26.1 31.3 17.6 0 37-17.3 52.4-39.7l-2.7 6.8c-9.7 24.7 0 32.9 14.7 32.9 20.2 0 34-28.2 49.9-67.6l-4.1-.3zm-40.9-22c-5 22-33.4 49.4-60.8 49.4-8.8 0-18.8-6.8-15.8-20.3 4.7-21.2 33.4-45.6 59-45.6 14.4 0 20 6 17.6 16.5z"></path> <path d="M206-24.7c13.8 0 29.1-15.3 31.2-26.8 1.1-6.7-1.8-11.1-9.1-11.1-13.3 0-28.5 15.5-30.3 25.8-1.8 10 3.8 12 8.2 12z"></path> </svg></div>
+  <div class="m">hi@drinkghia.com · Find us in store · Instagram<br>Unsubscribe</div>
+ </div>
+</div></body></html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600">
+<meta charset="utf-8">
+<title>Every box has a team behind it – Storehouse Tea (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  :root{--green:#83AC61;--dgreen:#4E7337;--ink:#292929;--ink2:#4A4A4A;--soft:#777;--pink:#D9467E;--teal:#1E9C94;--yellow:#F2CF3D;--purple:#7A5BA6;--cream:#FBF8F1;--line:#E7E1D3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#22301A;font-family:'Montserrat',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+  .label{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#A9C394;margin-bottom:12px}
+  .inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px}
+  .inbox .av{width:40px;height:40px;border-radius:50%;background:var(--green);flex:none;display:flex;align-items:center;justify-content:center}
+  .inbox .av img{width:24px;display:block}
+  .inbox .m{flex:1;font-size:14px;line-height:20px;color:#1D1B1A}
+  .inbox .s{font-weight:700}.inbox .pv{color:#77737A;font-size:13px}.inbox .dt{color:#9A969C;font-size:12px;float:right}
+  .credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#9DB48A}
+  .credit b{color:#EEF4E8;font-weight:700}
+
+  .mail{width:600px;background:#fff;overflow:hidden;color:var(--ink)}
+  .bask{font-family:'Libre Baskerville',Georgia,serif}
+  .topbar{background:var(--green);color:#fff;font-size:11px;font-weight:700;letter-spacing:1.4px;text-align:center;padding:11px 8px;white-space:nowrap}
+  .head{padding:20px 0 16px;text-align:center}
+  .head img{width:260px;display:block;margin:0 auto}
+  .stripe{display:flex;height:8px}.stripe div{flex:1}
+  .hero img{display:block;width:600px;height:400px;object-fit:cover}
+  .intro{padding:34px 44px 38px;text-align:center}
+  .kick{font-size:11px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase;color:var(--dgreen)}
+  .intro h1{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:38px;line-height:46px;color:var(--ink);margin-top:12px}
+  .intro p{font-size:16px;line-height:27px;color:var(--ink2);margin-top:14px}
+  .intro p b{font-weight:700;color:var(--ink)}
+
+  .paula{background:var(--cream);padding:40px 40px 40px;display:flex;gap:26px;align-items:center}
+  .paula img{width:250px;height:330px;object-fit:cover;display:block;border-radius:6px;flex:none}
+  .paula h2{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:27px;line-height:35px;color:var(--ink);margin-top:10px}
+  .paula .tx{font-size:15px;line-height:25px;color:var(--ink2);margin-top:12px}
+  .paula .q{margin-top:16px;border-left:4px solid var(--pink);padding:4px 0 4px 14px;font-family:'Libre Baskerville',Georgia,serif;font-style:italic;font-size:16.5px;line-height:26px;color:var(--ink)}
+  .paula .q span{display:block;font-family:'Montserrat',sans-serif;font-style:normal;font-size:11px;font-weight:800;letter-spacing:1.6px;color:var(--pink);margin-top:6px}
+
+  .journey{padding:44px 40px 20px}
+  .journey h2,.gifts h2{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:30px;line-height:38px;color:var(--ink);margin-top:10px;text-align:center}
+  .journey .sub,.gifts .sub{font-size:15.5px;line-height:25px;color:var(--ink2);margin-top:10px;text-align:center}
+  .step{display:flex;align-items:center;gap:0;margin-top:30px}
+  .ph img{display:block;width:250px;height:250px;object-fit:cover;border-radius:6px}
+  .tag{position:relative;width:270px;background:#fff;border:1.5px solid #D9D2C2;border-radius:10px;overflow:hidden;box-shadow:0 8px 18px rgba(0,0,0,.08)}
+  .step .tag{margin-left:-20px}
+  .step.flip .tag{margin-left:0;margin-right:-20px;z-index:2}
+  .tag .hole{position:absolute;left:14px;top:14px;width:12px;height:12px;border-radius:50%;background:#fff;border:1.5px solid rgba(0,0,0,.15);z-index:3}
+  .tag .tb{display:flex;align-items:center;gap:10px;padding:12px 16px 12px 36px;color:#fff}
+  .tag .tb .n{font-family:'Libre Baskerville',Georgia,serif;font-size:15px;opacity:.85}
+  .tag .tb .v{font-size:16px;font-weight:800;letter-spacing:2.6px;flex:1}
+  .tag .tb .mk{width:22px;display:block;opacity:.9}
+  .tag .tc{padding:14px 18px 18px}
+  .tag .nm{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:18px;line-height:23px;color:var(--ink)}
+  .tag .rl{font-size:11px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--soft);margin-top:4px}
+  .tag .tx{font-size:13.5px;line-height:21px;color:var(--ink2);margin-top:9px}
+
+  .teamrow{display:flex;justify-content:center;gap:16px;padding:30px 40px 40px}
+  .tm{text-align:center;width:92px}
+  .tm img{width:80px;height:80px;border-radius:50%;object-fit:cover;display:block;margin:0 auto;border:3px solid #fff;box-shadow:0 0 0 2px var(--c)}
+  .tm .a{font-weight:800;font-size:13px;color:var(--ink);margin-top:8px}
+  .tm .b{font-size:10.5px;line-height:14px;color:var(--soft);margin-top:2px}
+  .tmcap{text-align:center;font-family:'Libre Baskerville',Georgia,serif;font-style:italic;font-size:15px;color:var(--ink2);padding:0 40px}
+
+  .gifts{padding:0 0 40px;background:var(--cream)}
+  .gifts .fest{display:block;width:600px;height:300px;object-fit:cover}
+  .gifts .in{padding:34px 40px 0}
+  .gr{display:flex;gap:14px;margin-top:24px}
+  .gc{flex:1;background:#fff;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+  .gc .cb{height:6px}
+  .gc img{display:block;width:166px;height:150px;object-fit:cover}
+  .gc .i{padding:12px 13px 14px;display:flex;flex-direction:column;flex:1}
+  .gc .nm{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:15px;line-height:20px;color:var(--ink)}
+  .gc .ds{font-size:12px;line-height:18px;color:var(--ink2);margin-top:6px;padding-bottom:10px}
+  .gc .pr{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:8px}
+  .gc .pr .p{font-weight:800;font-size:16px;color:var(--ink)}
+  .gc .pr .s{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--dgreen)}
+  .byo{margin-top:18px;display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+  .byo img{width:86px;height:86px;object-fit:cover;border-radius:6px;display:block}
+  .byo .t{font-size:14px;line-height:21px;color:var(--ink2)}
+  .byo .t b{font-family:'Libre Baskerville',Georgia,serif;font-size:16px;color:var(--ink);display:block;margin-bottom:3px}
+  .btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;font-size:14px;letter-spacing:.8px;padding:15px 30px;border-radius:4px;text-decoration:none}
+  .cta{text-align:center;margin-top:26px}
+
+  .tues{position:relative}
+  .tues img.p{display:block;width:600px;height:300px;object-fit:cover}
+  .tues .box{background:var(--dgreen);color:#fff;padding:28px 40px 30px;display:flex;gap:22px;align-items:center}
+  .tues .box .t h3{font-family:'Libre Baskerville',Georgia,serif;font-weight:700;font-size:24px;line-height:31px}
+  .tues .box .t p{font-size:14px;line-height:22px;color:#E3EDD9;margin-top:8px}
+  .tues .badge{width:118px;flex:none;background:#fff;border-radius:8px;padding:10px 8px 8px;text-align:center}
+  .tues .badge img{width:100px;display:block;margin:0 auto}
+  .tues .badge div{font-size:9.5px;font-weight:800;letter-spacing:1px;color:var(--ink);margin-top:4px;line-height:13px}
+
+  .foot{padding:28px 44px 30px;text-align:center}
+  .foot img{width:200px;display:block;margin:0 auto}
+  .foot .pr{font-size:13px;font-weight:700;color:var(--dgreen);margin-top:12px}
+  .foot .fine{font-size:11.5px;line-height:18px;color:var(--soft);margin-top:10px}
+</style>
+<style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+  <div class="topbar" id="s-bar">FREE SAMPLE WITH EVERY ORDER · FREE SHIPPING ON ORDERS $59+</div>
+  <div class="head" id="s-head"><img src="r/logo-08db2b589e.jpg" alt="Storehouse Tea · Sip. Live. Smile."></div>
+  <div class="stripe"><div style="background:#83AC61"></div><div style="background:#D9467E"></div><div style="background:#F2CF3D"></div><div style="background:#1E9C94"></div><div style="background:#7A5BA6"></div></div>
+
+  <div id="s-hero">
+    <div class="hero"><img src="r/hero-ec7028beef.jpg" alt="The Storehouse Tea team"></div>
+    <div class="intro">
+      <div class="kick">Sip. Live. Smile.</div>
+      <h1>Every box has a team behind it.</h1>
+      <p>This season, before you gift a box of Storehouse Tea, we'd love for you to meet the people who made it. <b>We hand-blend over 50 organic, Fair Trade teas in small batches every week</b>, right here in Lakewood, Ohio.</p>
+    </div>
+  </div>
+
+  <div class="paula" id="s-paula">
+    <img src="r/paula_pour-106fc7f7c4.jpg" alt="Paula blending tea by hand">
+    <div>
+      <div class="kick" style="color:#D9467E">Where it started</div>
+      <h2>It started with one cup.</h2>
+      <div class="tx">In 2006, Paula's doctor told her to quit caffeine. A friend who was battling cancer introduced her to organic loose leaf tea, and she was hooked. In 2007 she started Storehouse Tea. A graphic designer by trade, she still designs every box you see.</div>
+      <div class="q">"I discovered how good tea could taste and make me feel!"<span>PAULA HERSHMAN, FOUNDER</span></div>
+    </div>
+  </div>
+
+  <div class="journey" id="s-journey">
+    <div class="kick" style="text-align:center">The journey of your tea</div>
+    <h2>Four stops between the garden and your mug.</h2>
+    <div class="step"><div class="ph"><img src="r/picked-af33bd22d0.jpg" alt="In organic, Fair Trade gardens"></div><div class="tag"><div class="hole"></div><div class="tb" style="background:#1E9C94"><span class="n">01</span><span class="v">PICKED</span><img class="mk" src="r/mark_w-55c1c4c69d.png" alt=""></div><div class="tc"><div class="nm">In organic, Fair Trade gardens</div><div class="rl">Where it grows</div><div class="tx">In India and China, picking tea leaves is often women's work. Supporting those women was one of the reasons Paula started a tea company.</div></div></div></div>
+    <div class="step flip"><div class="tag"><div class="hole"></div><div class="tb" style="background:#D9467E"><span class="n">02</span><span class="v">BLENDED</span><img class="mk" src="r/mark_w-55c1c4c69d.png" alt=""></div><div class="tc"><div class="nm">Erin O'Donnell</div><div class="rl">Head Blender</div><div class="tx">Erin leads our small-batch blending and dreams up new blends. She tended bar first, which is why our tea cocktails are so good.</div></div></div><div class="ph"><img src="r/erin-bafa88cb24.jpg" alt="Erin O'Donnell"></div></div>
+    <div class="step"><div class="ph"><img src="r/yana-3cdfc02bdc.jpg" alt="Yana Khlopetska"></div><div class="tag"><div class="hole"></div><div class="tb" style="background:#7A5BA6"><span class="n">03</span><span class="v">PACKED</span><img class="mk" src="r/mark_w-55c1c4c69d.png" alt=""></div><div class="tc"><div class="nm">Yana Khlopetska</div><div class="rl">Production Lead</div><div class="tx">Yana and her family moved to Cleveland from Ukraine in 2023. A former pro basketball player, she makes sure every order goes out right.</div></div></div></div>
+    <div class="step flip"><div class="tag"><div class="hole"></div><div class="tb" style="background:#83AC61"><span class="n">04</span><span class="v">GIFTED</span><img class="mk" src="r/mark_w-55c1c4c69d.png" alt=""></div><div class="tc"><div class="nm">By you</div><div class="rl">Signature gift box</div><div class="tx">Into the gift box Paula designed, with a free sample tucked inside, and on to someone you love.</div></div></div><div class="ph"><img src="r/giftbox-d9a0aec2b6.jpg" alt="By you"></div></div>
+  </div>
+
+  <div id="s-team">
+    <div class="tmcap">Say hello to the whole TEAm</div>
+    <div class="teamrow">
+      <div class="tm" style="--c:#D9467E"><img src="r/h_paula-15bfef4e8f.jpg" alt="Paula"><div class="a">Paula</div><div class="b">Founder &amp; President</div></div>
+      <div class="tm" style="--c:#83AC61"><img src="r/h_dan-ade9a91651.jpg" alt="Dan"><div class="a">Dan</div><div class="b">Vice President</div></div>
+      <div class="tm" style="--c:#1E9C94"><img src="r/h_erin-fb943698d1.jpg" alt="Erin"><div class="a">Erin</div><div class="b">Head Blender</div></div>
+      <div class="tm" style="--c:#7A5BA6"><img src="r/h_yana-e51fd562ea.jpg" alt="Yana"><div class="a">Yana</div><div class="b">Production Lead</div></div>
+      <div class="tm" style="--c:#F2CF3D"><img src="r/h_jill-7e0a2d4790.jpg" alt="Jill"><div class="a">Jill</div><div class="b">Bookkeeper</div></div>
+    </div>
+  </div>
+
+  <div class="gifts" id="s-gifts">
+    <img class="fest" src="r/festive-6b48240222.jpg" alt="Storehouse Tea holiday boxes">
+    <div class="in">
+      <div class="kick" style="text-align:center">Gifts they made for you to give</div>
+      <h2>For everyone on your list.</h2>
+      <div class="gr">
+        <div class="gc"><div class="cb" style="background:#D9467E"></div><img src="r/g_cheer-b2ac913470.jpg" alt="Holiday Cheer Box"><div class="i"><div class="nm">Holiday Cheer Box</div><div class="ds">Nine organic, Fair Trade sachets, from Masala Chai to Chamomile.</div><div class="pr"><span class="p">$12.99</span><span class="s">SHOP →</span></div></div></div>
+        <div class="gc"><div class="cb" style="background:#F2CF3D"></div><img src="r/g_honey-18cfe1058e.jpg" alt="Holiday Cheer and Small Honey Gift"><div class="i"><div class="nm">Holiday Cheer + Honey</div><div class="ds">The Holiday Cheer box with local Geauga County honey. Made for teachers and hosts.</div><div class="pr"><span class="p">$19.99</span><span class="s">SHOP →</span></div></div></div>
+        <div class="gc"><div class="cb" style="background:#1E9C94"></div><img src="r/g_trio-105ce94cac.jpg" alt="Tea Lover's Trio Gift Set"><div class="i"><div class="nm">Tea Lover's Trio</div><div class="ds">Three loose-leaf teas and a Finum brewing basket in our signature gift box.</div><div class="pr"><span class="p">$67.99</span><span class="s">SHOP →</span></div></div></div>
+      </div>
+      <div class="byo"><img src="r/giftbox-d9a0aec2b6.jpg" alt="Signature gift box"><div class="t"><b>Or build your own</b>Add our Signature Gift Box for $7, then fill it with any teas, honey, candles or soaps you like.</div></div>
+      <div class="cta"><a class="btn" href="#">Shop holiday gifts</a></div>
+    </div>
+  </div>
+
+  <div class="tues" id="s-tuesday">
+    <img class="p" src="r/tuesday-9938a48fe5.jpg" alt="Blending tea in the kitchen">
+    <div class="box">
+      <div class="t"><h3>Come say hi on Tea Tuesday.</h3><p>Pick from over 50 fresh teas at our blending facility in the Screw Factory, 13000 Athens Ave, Suite 113, Lakewood. Tuesdays, 10am to 5pm.</p></div>
+      <div class="badge"><img src="r/clevemag-e341602f1a.jpg" alt="Cleveland Magazine"><div>BEST OF CLEVELAND<br>2023 READER PICK</div></div>
+    </div>
+  </div>
+
+  <div class="foot" id="s-foot">
+    <img src="r/logo-08db2b589e.jpg" alt="Storehouse Tea">
+    <div class="pr">Certified Organic · Fair Trade · Hand-blended in Ohio since 2007</div>
+    <div class="fine">Storehouse Tea · 13000 Athens Ave, Suite 113, Lakewood, OH 44107 · 216-406-9139 · info@storehousetea.com<br>You're getting this because you joined our list at storehousetea.com. <u>Unsubscribe</u></div>
+  </div>
+</div></body></html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Her name was Beryl – Ora Juice Skincare (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f1e8;--ink:#020912;--copper:#b98164;--sage:#8a9479;--white:#fcfcfc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e6ded2;font-family:'Jost',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;color:var(--copper);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #dcd2c4}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:30px;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px}
+.inbox .s{font-weight:600}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#5a4a40}
+
+.mail{width:600px;background:var(--cream);overflow:hidden}
+.k{font-size:11px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:var(--copper)}
+.hl{font-weight:300;text-transform:uppercase;letter-spacing:1.2px}
+
+/* ABOVE GROUND */
+.top{text-align:center;padding:16px 40px 0}
+.top .gift{font-size:10.5px;font-weight:500;letter-spacing:2.2px;text-transform:uppercase;color:var(--copper)}
+.top img.logo{width:132px;display:block;margin:22px auto 0}
+.top h1{font-size:44px;line-height:48px;margin-top:34px}
+.top p{font-size:16.5px;line-height:27px;max-width:420px;margin:16px auto 0;color:#2b2b2b}
+.arch{width:300px;height:400px;margin:30px auto 0;border-radius:150px 150px 0 0;overflow:hidden}
+.arch img{width:300px;height:400px;object-fit:cover;object-position:31% 50%;display:block}
+
+.stem{position:relative;padding:0 0 30px}
+.stem .line{position:absolute;left:299px;top:0;bottom:0;width:2px;background:var(--copper)}
+.stem .intro{position:relative;text-align:center;padding:26px 0 8px}
+.stem .intro .k{display:inline-block;background:var(--cream);padding:6px 12px}
+.row{position:relative;display:flex;align-items:center;height:236px}
+.row .side{width:300px;display:flex;align-items:center}
+.row .l{justify-content:flex-end;padding-right:34px}
+.row .r{justify-content:flex-start;padding-left:34px}
+.row .dot{position:absolute;left:293px;top:111px;width:14px;height:14px;border-radius:50%;background:var(--copper);border:3px solid var(--cream)}
+.bottle{width:150px;height:206px;border-radius:75px 75px 0 0;overflow:hidden;display:block}
+.bottle img{width:150px;height:206px;object-fit:cover;display:block}
+.txt .no{font-size:11px;font-weight:500;letter-spacing:2.4px;color:var(--copper)}
+.txt .v{font-size:30px;line-height:34px;margin-top:4px}
+.txt .n{font-size:14px;font-weight:500;margin-top:8px}
+.txt .d{font-size:14px;line-height:21px;color:#3a3a3a;margin-top:3px;max-width:210px}
+.l .txt{text-align:right}
+.l .txt .d{margin-left:auto}
+
+/* GROUND */
+.ground{position:relative;height:44px;background:var(--ink)}
+.ground .line{position:absolute;left:299px;top:0;bottom:0;width:2px;background:var(--copper)}
+.ground .lab{position:absolute;left:0;right:0;top:15px;text-align:center}
+.ground .lab span{font-size:10.5px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:var(--cream);background:var(--ink);padding:3px 12px}
+
+/* BELOW GROUND */
+.roots{background:var(--ink);color:var(--cream);position:relative;padding:0 0 10px}
+.roots .stemdown{position:absolute;left:299px;top:0;height:520px;width:2px;background:var(--copper)}
+.roots .branch{position:absolute;left:135px;width:330px;top:40px;height:46px;border:2px solid var(--copper);border-bottom:none;border-radius:24px 24px 0 0}
+.pair{position:relative;display:flex;justify-content:space-between;padding:86px 30px 0}
+.node{width:210px;text-align:center}
+.node .im{margin:0 auto;overflow:hidden;border:2px solid var(--copper)}
+.node .im img{display:block;object-fit:cover}
+.node .c1{width:150px;height:150px;border-radius:50%}
+.node .c1 img{width:146px;height:146px}
+.node .c2{width:200px;height:100px;border-radius:50px}
+.node .c2 img{width:196px;height:96px}
+.node .k{margin-top:16px}
+.node p{font-size:14.5px;line-height:22px;margin-top:6px;color:#e9e1d4}
+.deep{position:relative;text-align:center;padding:40px 44px 0}
+.deep .ph{width:190px;height:240px;margin:0 auto;border-radius:95px 95px 0 0;overflow:hidden;border:2px solid var(--copper);border-bottom:none;background:var(--ink)}
+.deep .ph img{width:186px;height:238px;object-fit:cover;object-position:50% 20%;display:block}
+.deep .tag{font-size:11px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:var(--copper);margin-top:22px}
+.deep h2{font-size:50px;line-height:54px;margin-top:10px;color:var(--cream)}
+.deep p{font-size:16.5px;line-height:28px;margin:18px auto 0;max-width:450px;color:#ece5d9}
+.deep .sig{font-size:15px;margin-top:18px;color:var(--cream)}
+.deep .sig span{display:block;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#bdb4a6;margin-top:3px}
+
+.pass{text-align:center;padding:52px 40px 44px;color:var(--cream)}
+.pass .rule{width:2px;height:40px;background:var(--copper);margin:0 auto 22px}
+.pass h3{font-size:34px;line-height:40px}
+.pass p{font-size:16.5px;line-height:27px;max-width:440px;margin:14px auto 0;color:#ece5d9}
+.pass .ph{margin:28px auto 0;width:520px;height:300px;overflow:hidden;border-radius:150px 150px 0 0}
+.pass .ph img{width:520px;height:300px;object-fit:cover;object-position:50% 60%;display:block}
+.pass .price{font-size:15px;line-height:24px;margin-top:24px}
+.pass .price b{font-weight:400;font-size:26px;margin-right:6px}
+.pass .price s{color:#a99f91}
+.pass .offer{font-size:14.5px;line-height:22px;margin-top:14px;color:var(--cream)}
+.pass .offer span{display:inline-block;background:var(--sage);color:#fff;font-size:10.5px;font-weight:500;letter-spacing:2px;text-transform:uppercase;padding:3px 9px 2px;margin-right:8px;vertical-align:1px}
+.pass a{display:inline-block;margin-top:24px;font-size:13px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;color:var(--cream);text-decoration:none;border-bottom:1.5px solid var(--copper);padding-bottom:5px}
+.pass .rev{font-weight:300;font-style:italic;font-size:19px;line-height:28px;margin-top:40px;color:var(--cream)}
+.pass .rev span{display:block;font-style:normal;font-size:11px;font-weight:500;letter-spacing:2.2px;text-transform:uppercase;color:var(--copper);margin-top:6px}
+
+.foot{text-align:center;padding:26px 40px 30px;border-top:1px solid rgba(246,241,232,.18);color:#d9d0c3}
+.foot img{width:110px;display:block;margin:0 auto}
+.foot .fine{font-size:12px;line-height:19px;margin-top:12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="top" id="e-top">
+ <div class="gift">Holiday gift: 25% off + a free Golden Beryl Toner · Free shipping</div>
+ <img class="logo" src="r/logo_full-21e5aae0fe.png" alt="Ora Juice Skincare">
+ <h1 class="hl">Bloom wherever<br>you are planted.</h1>
+ <p>Jamila Friedberg's grandmother gave her family the courage to do just that. Our first collection grew from there.</p>
+ <div class="arch"><img src="r/flower-479b792772.jpg" alt="A white flower in warm light"></div>
+</div>
+
+<div class="stem" id="e-stem">
+ <div class="line"></div>
+ <div class="intro"><span class="k">What grows from it · the Golden Beryl ritual</span></div>
+ <div class="row"><div class="side l"><div class="txt"><div class="no">01</div><div class="v hl">Cleanse</div><div class="n">Cream Cleanser · $39</div><div class="d">No foam, and never that tight, stripped feeling.</div></div></div><div class="dot"></div><div class="side r"><div class="bottle"><img src="r/p_cl-220055810a.jpg" alt="Golden Beryl Cream Cleanser"></div></div></div>
+ <div class="row"><div class="side l"><div class="bottle"><img src="r/p_to-c08f733954.jpg" alt="Golden Beryl Toner"></div></div><div class="dot"></div><div class="side r"><div class="txt"><div class="no">02</div><div class="v hl">Balance</div><div class="n">Toner · $37</div><div class="d">Willow bark, a gentle botanical source of salicylic acid.</div></div></div></div>
+ <div class="row"><div class="side l"><div class="txt"><div class="no">03</div><div class="v hl">Nourish</div><div class="n">Elixir · $65</div><div class="d">A silky face oil with CoQ10. Our customer favorite.</div></div></div><div class="dot"></div><div class="side r"><div class="bottle"><img src="r/p_el-15b53223d9.jpg" alt="Golden Beryl Elixir"></div></div></div>
+ <div class="row"><div class="side l"><div class="bottle"><img src="r/p_mo-e27691e595.jpg" alt="Golden Beryl Moisturizer"></div></div><div class="dot"></div><div class="side r"><div class="txt"><div class="no">04</div><div class="v hl">Hydrate</div><div class="n">Moisturizer · $63</div><div class="d">A milky, velvet-soft emulsion with hyaluronic acid.</div></div></div></div>
+</div>
+
+<div class="ground" id="e-ground"><div class="line"></div><div class="lab"><span>Below the surface</span></div></div>
+
+<div class="roots" id="e-roots">
+ <div class="stemdown"></div>
+ <div class="branch"></div>
+ <div class="pair">
+  <div class="node"><div class="im c1"><img src="r/c_roots-f8464431e7.jpg" alt="Papaya and oranges"></div><div class="k">The same roots</div><p>Turmeric root, ginger root and papaya leaf run through all four.</p></div>
+  <div class="node"><div class="im c2"><img src="r/c_beryl-915540afc8.jpg" alt="A golden beryl crystal"></div><div class="k">The stone</div><p>Golden beryl, radiant and known for its warm, healing energy.</p></div>
+ </div>
+ <div class="deep">
+  <div class="ph"><img src="r/jamila-a1eb4b1c3e.jpg" alt="Jamila Friedberg"></div>
+  <div class="tag">The deepest root</div>
+  <h2 class="hl">Her name<br>was Beryl.</h2>
+  <p>Golden Beryl is a tribute to my late grandmother, Beryl. Her strength, resilience and nurturing spirit inspire everything we do. I started Ora Juice so women would have clean, organic skincare they could trust, even when pregnant.</p>
+  <div class="sig">Jamila Friedberg<span>Founder, and Beryl's granddaughter</span></div>
+ </div>
+ <div class="pass" id="e-pass">
+  <div class="rule"></div>
+  <h3 class="hl">Pass it on.</h3>
+  <p>Give the whole ritual to the woman who taught you how to take care of yourself. Or to the friend who's expecting and wants skincare she can trust.</p>
+  <div class="ph"><img src="r/gift-28046da580.jpg" alt="A wrapped gift beside the Golden Beryl collection"></div>
+  <div class="price"><b>$173.40</b>the 4-Step Ritual · <s>$204</s> one by one</div>
+  <div class="offer"><span>Holiday gift</span>25% off + a free Golden Beryl Toner, with free shipping</div>
+  <a href="#">Give the 4-Step Ritual</a>
+  <div class="rev">"I literally want to bathe in this!"<span>Kristen A. Dennison, on the Elixir · Leaping Bunny certified</span></div>
+ </div>
+ <div class="foot" id="e-foot"><img src="r/logo_full_cream-321afe1a2e.png" alt="Ora Juice Skincare">
+  <div class="fine">Clean, hormone-conscious skincare · Columbia, Maryland<br>You're getting this because you signed up at orajuiceskincare.com. <u>Unsubscribe</u></div>
+ </div>
+</div>
+</div></body></html>

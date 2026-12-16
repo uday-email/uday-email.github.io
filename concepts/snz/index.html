@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>It's like a lime, but… – Sanzo (concept)</title>
+<style>
+@font-face{font-family:'Trump Gothic Pro';src:url(r/TrumpGothicPro-Bold-02b06f2dae.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Sharp Sans';src:url(r/SharpSans-Semibold-3117cc5816.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Sharp Sans';src:url(r/SharpSans-Bold-8bbef0f1cc.woff2) format('woff2');font-weight:700}
+:root{--pink:#d82061;--plum:#8d164e;--blush:#fff0f4;--cala:#027326;--lychee:#5a1729;--yuzu:#005e1e;--pomelo:#e14344;--mand:#d02336;--mango:#f26722}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Sharp Sans',Arial,sans-serif;font-weight:600;color:var(--plum);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--plum);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--blush);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:30px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;position:relative;overflow:hidden}
+.scene{position:relative;width:600px;height:3330px;
+ background:linear-gradient(180deg,#e7f5d6 0px,#e7f5d6 910px,#fde4ed 1130px,#fde4ed 1260px,#fbf3c6 1400px,#fbf3c6 1510px,#fde2da 1650px,#fde2da 1760px,#ffe6d2 1900px,#ffe6d2 2010px,#fff0c6 2150px,#fff0c6 2260px,#fff0f4 2420px,#fff0f4 3330px)}
+.scene>*{position:absolute}
+.tg{font-family:'Trump Gothic Pro',Arial Narrow,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.005em}
+
+.logo{left:0;right:0;top:34px;text-align:center}
+.logo img{width:160px;height:auto;display:block;margin:0 auto}
+.kicker{left:0;right:0;top:112px;text-align:center;font-weight:700;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink)}
+.h1{left:0;right:0;top:140px;text-align:center;font-size:132px;line-height:112px;color:var(--cala)}
+.cala7{left:-78px;top:470px;width:270px;transform:rotate(-14deg)}
+.cala8{right:-96px;top:452px;width:230px;transform:rotate(18deg)}
+.herocan{left:206px;top:392px;width:188px;transform:rotate(-7deg);filter:drop-shadow(0 18px 22px rgba(2,60,20,.22))}
+.answer{left:0;right:0;top:738px;text-align:center;font-size:76px;line-height:70px;color:var(--cala)}
+.tag{left:0;right:0;top:884px;text-align:center;font-weight:700;font-size:15px;letter-spacing:.16em;color:var(--cala)}
+.tag b{font-family:'Trump Gothic Pro';font-size:34px;letter-spacing:.02em;vertical-align:-4px;margin-right:6px}
+.intro{left:70px;width:460px;top:940px;text-align:center;font-size:16px;line-height:26px}
+
+.pb{left:0;right:0;top:1078px;text-align:center;font-size:30px;line-height:30px;color:var(--pink);letter-spacing:.04em}
+.row{width:330px}
+.row h2{font-size:104px;line-height:88px}
+.row .tr{margin-top:6px;font-weight:700;font-size:15px;letter-spacing:.16em;text-transform:uppercase}
+.row p{margin-top:10px;font-size:15.5px;line-height:24px;color:#5b2340}
+.can{width:150px;height:auto;filter:drop-shadow(0 14px 16px rgba(60,10,30,.18))}
+
+.who{left:56px;top:2430px;width:150px;height:150px;border-radius:50%;object-fit:cover}
+.whot{left:236px;top:2428px;width:316px}
+.whot h3{font-size:44px;line-height:42px;color:var(--plum)}
+.whot p{margin-top:10px;font-size:15.5px;line-height:24px}
+
+.vp{left:80px;top:2712px;width:440px;height:auto}
+.offer{left:50px;width:500px;top:2940px;text-align:center}
+.offer h3{font-size:70px;line-height:64px;color:var(--pink)}
+.offer p{margin-top:12px;font-size:16px;line-height:26px}
+.offer .cta{display:inline-block;margin-top:16px;font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.offer .ship{margin-top:12px;font-size:13px;color:#7a4560}
+.sign{left:0;right:0;top:3226px;text-align:center}
+.sign .tg{font-size:40px;line-height:40px;color:var(--plum)}
+.sign p{margin-top:6px;font-size:14px}
+
+.foot{background:var(--plum);color:#fff;text-align:center;padding:26px 40px 22px;font-size:13px;line-height:22px}
+.foot img{width:120px;height:auto;display:block;margin:0 auto 12px}
+.foot span{opacity:.8;font-size:12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="scene">
+  <div class="logo"><img src="r/logo-8cdb868d27.png" alt="Sanzo"></div>
+  <div class="kicker">For anyone who's ever had to explain a fruit</div>
+  <div class="h1 tg">It's like<br>a lime, but…</div>
+  <img class="cala7" src="r/cala_7-b32172e134.png" alt="">
+  <img class="cala8" src="r/cala_8-406a9ddf26.png" alt="">
+  <img class="herocan" src="r/can_calamansi-b048b726b7.png" alt="Sanzo Calamansi sparkling water">
+  <div class="answer tg">…with hints<br>of tangerine.</div>
+  <div class="tag"><b class="tg">Calamansi</b> (GOLDEN LIME)</div>
+  <div class="intro">If you grew up with calamansi, you've had that conversation more than once. So every can of Sanzo comes with a little translation in brackets. A taste of home for some of us, a first taste for everyone else.</div>
+
+  <div class="pb tg">Here's the whole phrasebook</div>
+
+  <div class="row" style="left:44px;top:1130px;color:var(--lychee)"><h2 class="tg">Lychee</h2><div class="tr">(Tropical berry)</div><p>Floral, fragrant, and just the right amount of sweet.</p></div>
+  <img class="can" style="left:398px;top:1112px;transform:rotate(8deg)" src="r/can_lychee-50446e084f.png" alt="Sanzo Lychee">
+
+  <img class="can" style="left:52px;top:1352px;transform:rotate(-8deg)" src="r/can_yuzu-10b046905b.png" alt="Sanzo Yuzu with Ginger">
+  <div class="row" style="left:236px;top:1370px;color:var(--yuzu)"><h2 class="tg">Yuzu</h2><div class="tr">(Japanese citrus)</div><p>Fragrant, lemony and invigorating, with ginger for a balanced punch.</p></div>
+
+  <div class="row" style="left:44px;top:1610px;color:var(--pomelo)"><h2 class="tg">Pomelo</h2><div class="tr">(Grapefruit)</div><p>Bright, juicy and zesty. Fragrant and bubbly, for a subtly sweet sip.</p></div>
+  <img class="can" style="left:398px;top:1592px;transform:rotate(8deg)" src="r/can_pomelo-04122465a5.png" alt="Sanzo Pomelo">
+
+  <img class="can" style="left:52px;top:1832px;transform:rotate(-8deg)" src="r/can_mandarin-1c095c3ab3.png" alt="Sanzo Mandarin">
+  <div class="row" style="left:236px;top:1850px;color:var(--mand)"><h2 class="tg">Mandarin</h2><div class="tr">(Orange)</div><p>Vibrant, sweet and tangy, for a burst of flavor.</p></div>
+
+  <div class="row" style="left:44px;top:2090px;color:var(--mango)"><h2 class="tg">Mango</h2><div class="tr">(Alphonso)</div><p>Bold and radiant, the Alphonso is considered the King of Mangoes. Refreshing and subtly sweet.</p></div>
+  <img class="can" style="left:398px;top:2072px;transform:rotate(8deg)" src="r/can_mango-174ac97482.png" alt="Sanzo Alphonso Mango">
+
+  <img class="who" src="r/sandro-c8eb64adc7.jpg" alt="Sandro Roco, founder of Sanzo">
+  <div class="whot"><h3 class="tg">Who's behind the brackets</h3><p>Sanzo was started by Sandro Roco, a Queens-born Filipino American. He watched Asian films, music and culture go global, and wanted a drink that bridged East and West. Every can is made with juice from iconic Asian fruits.</p></div>
+
+  <img class="vp" src="r/variety-1d83e60582.webp" alt="Sanzo Variety Pack">
+  <div class="offer"><h3 class="tg">Read all six</h3><p>The Variety Pack is 12 cans across Lychee, Yuzu, Mandarin, Calamansi, Pomelo and Mango. Start the year with a taste of home, or a first taste.</p><a class="cta">Get the Variety Pack</a><div class="ship">Free shipping on all orders $50+</div></div>
+  <div class="sign"><div class="tg">See you in the brackets</div><p>The Sanzo team</p></div>
+ </div>
+ <div class="foot"><img src="r/logo_white-e002e25e0f.png" alt="Sanzo">Sparkling · Variety Packs · Our Story · Find In Store<br><span>Sanzo · Unsubscribe</span></div>
+</div></body></html>

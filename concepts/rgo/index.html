@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>One bowl. That's all it took. – Rancho Gordo (concept)</title>
+<style>
+@font-face{font-family:'Garage Gothic';src:url(r/GarageGothic-Bold-3672025182.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Hepta Slab';src:url(r/HeptaSlab-500-99a308bdcf.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Hepta Slab';src:url(r/HeptaSlab-600-688e718bbd.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Yrsa';src:url(r/Yrsa-400-8a035d93f3.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Yrsa';src:url(r/Yrsa-500-b1cee355ea.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Yrsa';src:url(r/Yrsa-400i-f34c25dd39.woff2) format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'Yrsa';src:url(r/Yrsa-500i-3e1577a8bb.woff2) format('woff2');font-weight:500;font-style:italic}
+@font-face{font-family:'Metallophile';src:url(r/Metallophile-Medium-0f09fea75d.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Metallophile';src:url(r/Metallophile-Light-11ede5d6c7.woff2) format('woff2');font-weight:300}
+:root{--red:#973830;--cream:#faf3e8;--dark:#631e17;--ink:#212121;--light:#b6736d;--paper:#fffdfa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Yrsa',Georgia,serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:26px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--cream);position:relative;overflow:hidden}
+.poster{position:relative;padding:0 0 40px}
+.poster:before{content:"";position:absolute;left:14px;right:14px;top:14px;bottom:0;border:2px solid var(--red);border-bottom:0;pointer-events:none}
+.poster:after{content:"";position:absolute;left:20px;right:20px;top:20px;bottom:0;border:1px solid var(--red);border-bottom:0;pointer-events:none}
+.gg{font-family:'Garage Gothic',Impact,sans-serif;font-weight:700;text-transform:uppercase;color:var(--red);letter-spacing:.01em}
+.mt{font-family:'Metallophile',Arial,sans-serif;font-weight:500;text-transform:uppercase;letter-spacing:.14em;color:var(--red)}
+.y{font-family:'Yrsa',Georgia,serif}
+.in{padding:0 64px}
+
+.top{padding:46px 0 0;text-align:center}
+.top img{display:block;width:290px;height:auto;margin:0 auto}
+.now{margin:24px auto 0;display:flex;align-items:center;justify-content:center;gap:14px;font-size:12px}
+.now i{display:block;width:46px;height:1.5px;background:var(--red)}
+.title{margin-top:6px;text-align:center;font-size:178px;line-height:150px}
+.tag{text-align:center;font-family:'Hepta Slab',Georgia,serif;font-weight:600;font-size:27px;line-height:34px;color:var(--dark);margin-top:4px}
+.hero{display:block;width:520px;height:347px;margin:28px auto 0}
+.billing{margin:18px 40px 0;text-align:center;font-family:'Metallophile',Arial,sans-serif;font-weight:300;font-size:11.5px;line-height:18px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.billing b{font-weight:500}
+
+.ch{margin-top:58px}
+.ch h2{font-size:62px;line-height:56px}
+.ch p{margin-top:18px;font-size:21px;line-height:31px}
+.ch .red{color:var(--red);font-style:italic;font-weight:500;font-size:25px;line-height:32px;margin-top:14px}
+.bowl{display:block;width:520px;height:347px;margin:30px auto 0}
+.quote{margin:28px 64px 0;font-family:'Yrsa';font-style:italic;font-weight:500;font-size:29px;line-height:37px;color:var(--dark);text-indent:-14px}
+.quote span{color:var(--red)}
+.quote small{display:block;margin-top:10px;text-indent:0;font-family:'Metallophile';font-style:normal;font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+
+.beans{position:relative;margin-top:60px;z-index:2}
+.beans img{display:block;width:600px;height:398px}
+.beans h2{position:relative;margin-top:-50px;padding:0 64px;font-size:62px;line-height:56px}
+.twist p{margin-top:18px;font-size:21px;line-height:31px}
+
+.upset{position:relative;z-index:2;height:300px;margin-top:10px}
+.upset p{position:absolute;left:64px;top:62px;width:270px;font-style:italic;font-weight:500;font-size:31px;line-height:38px;color:var(--red)}
+.upset img{position:absolute;right:0;top:0;width:210px;height:300px}
+.stove h2{font-size:62px;line-height:56px}
+.stove .m{margin-top:20px;font-size:24px;line-height:35px}
+.stove .m em{font-style:italic;color:var(--red);font-weight:500}
+
+.offer{margin:66px 64px 0;text-align:center}
+.offer h2{font-size:58px;line-height:54px}
+.offer .pr{margin-top:20px;font-family:'Hepta Slab';font-weight:600;font-size:22px;line-height:30px;color:var(--dark)}
+.offer a,.island a{display:inline-block;margin-top:12px;font-family:'Metallophile';font-weight:500;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.island{margin:40px 64px 0;padding-top:34px;border-top:1.5px solid var(--red);display:flex;align-items:center;gap:18px}
+.island img{flex:none;width:210px;height:140px}
+.island p{font-size:19px;line-height:27px}
+.island p b{font-family:'Hepta Slab';font-weight:600;font-size:18px;color:var(--dark)}
+.ship{margin-top:26px;text-align:center;font-size:17px;line-height:24px;color:var(--dark)}
+
+.sign{margin-top:64px;text-align:center}
+.sign .star{display:block;width:56px;height:auto;margin:0 auto}
+.sign .h{margin-top:18px;font-style:italic;font-weight:500;font-size:30px;line-height:36px;color:var(--dark)}
+.sign .n{margin-top:10px;font-family:'Hepta Slab';font-weight:600;font-size:19px;color:var(--red)}
+.sign .r{font-size:17px;line-height:24px;color:var(--dark)}
+.foot{position:relative;z-index:3;background:var(--dark);color:var(--cream);text-align:center;padding:24px 40px 22px;font-size:16px;line-height:24px}
+.foot span{opacity:.75;font-size:14px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="poster">
+  <div class="top">
+   <img src="r/logo-f984eaea36.png" alt="Rancho Gordo, Napa, California">
+   <div class="now mt"><i></i>Now playing on a stove near you<i></i></div>
+  </div>
+  <div class="title gg">Rio Zape</div>
+  <div class="tag">The bean that started it all.</div>
+  <img class="hero" src="r/bag-0a30f232a0.jpg" alt="A bag of Rancho Gordo Rio Zape beans">
+  <div class="billing"><b>A Rancho Gordo picture</b> · featuring a hothouse tomato from Holland, a farmers market in Napa, a tomb in Durango and one very good pot of beans · <b>in kitchens this January</b></div>
+
+  <div class="ch in">
+   <h2 class="gg">It started with<br>a tomato.</h2>
+   <p>One August I went looking for ripe tomatoes in Napa, one of the most magnificent farming regions in the world. Every last one came from a hothouse in Holland. Hard, and pale pink. So I started growing my own, and the tomatoes eventually led to beans.</p>
+   <p class="red">You can blame it all on the Dutch.</p>
+  </div>
+
+  <div class="ch">
+   <div class="in"><h2 class="gg">Then came one bowl.</h2>
+   <p>My first heirloom harvest was Rio Zape. They were pretty and easy to grow, but I had no idea what to expect when I cooked them. So I made a simple pot.</p></div>
+   <img class="bowl" src="r/bowl-9181670120.jpg" alt="A bowl of cooked Rio Zape beans">
+   <div class="quote"><span>“</span>I could detect traces of coffee and chocolate and the velvety texture was like nothing else. I was sold on heirloom varieties after just one bite.<span>”</span></div>
+   <div class="in"><p>I started selling them at the farmers market and running the whole thing from my kitchen table. Soon there was a warehouse, then more markets, then mail order.</p></div>
+  </div>
+
+  <div class="beans">
+   <img src="r/beans-afb0926176.jpg" alt="Dried Rio Zape beans, purple and speckled">
+   <h2 class="gg">Turns out I wasn't the first to fall for it.</h2>
+  </div>
+  <div class="twist in">
+   <p>In 1935, Rio Zape beans turned up in the Ancestral Pueblo cliff dwellings of the Zuni Pueblo in New Mexico. Then, in the 1960s, archaeologists found them in a sealed tomb in Rio Zape, Durango, Mexico. It's believed they were put there around 600 AD.</p>
+   <p class="y" style="color:var(--red);font-style:italic;font-weight:500;font-size:25px;line-height:32px;margin-top:14px">People have been holding on to this bean for a very long time.</p>
+  </div>
+
+  <div class="ch in">
+   <h2 class="gg">Fresh is the whole trick.</h2>
+   <p>Beans are vegetables. They're planted in spring and harvested in autumn, and nearly all of ours are less than a year old. Fresh heirlooms don't need much fussing. You don't even have to soak them.</p>
+  </div>
+  <div class="upset">
+   <p class="y">We'd tell you the age of some commercial beans, but it might upset you.</p>
+   <img src="r/lady_red-d8c2798a4c.png" alt="">
+  </div>
+
+  <div class="ch stove in">
+   <h2 class="gg">This January, your stove.</h2>
+   <p class="m">Pick a cold Sunday. Rinse a pound of Rio Zape and soften an onion and a clove of garlic in olive oil. Add the beans, cover them by about two inches of water and <em>boil hard for ten to fifteen minutes, to let them know you're the boss.</em> Then turn it down to the gentlest simmer you can manage, lid ajar, for one to three hours. Salt when they start to soften.</p>
+   <p class="m">You'll know they're close when the kitchen stops smelling like onion and starts smelling like beans. Eat the first bowl plain, pot liquor and all. Whatever's left makes excellent refried beans.</p>
+  </div>
+
+  <div class="offer">
+   <h2 class="gg">Start your year with the bean that started ours.</h2>
+   <div class="pr">Rio Zape Bean · 1 lb bag · $7.50</div>
+   <a>Get your first pot going</a>
+  </div>
+  <div class="island">
+   <img src="r/sampler-41ccf11706.jpg" alt="The Desert Island Sampler gift box">
+   <p>Can't stop at one? <b>The Desert Island Sampler</b> is the six heirlooms I couldn't live without, for $39.95.<br><a>Pack for the island</a></p>
+  </div>
+  <div class="ship">Free shipping on orders of $50 and up.</div>
+
+  <div class="sign">
+   <img class="star" src="r/star-b2ef65c2d4.png" alt="">
+   <div class="h y">Happy New Year, and happy cooking.</div>
+   <div class="n">Steve Sando</div><div class="r y">Founder, Rancho Gordo</div>
+  </div>
+ </div>
+ <div class="foot">Shop beans · Recipes · Bean Club · Instagram<br><span>Rancho Gordo · 1350 Main Street, Napa, CA 94559 · Unsubscribe</span></div>
+</div></body></html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>¿Te salió el niño? – Masienda (concept)</title>
+<style>
+@font-face{font-family:'Grano';src:url(r/grano-regular-912f01f9e7.woff2) format('woff2')}
+@font-face{font-family:'Vandertak';src:url(r/vandertak-regular-c5695216be.woff2) format('woff2')}
+@font-face{font-family:'BN Gamma';src:url(r/bn-gamma-regular-c7a6f0215c.woff2) format('woff2')}
+@font-face{font-family:'Mencino';src:url(r/mencino-regular-a8c1796fb7.woff2) format('woff2')}
+@font-face{font-family:'Apercu Pro';src:url(r/apercu-regular-pro-c92bde3192.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Apercu Pro';src:url(r/apercu-medium-pro-6badb9bb25.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Apercu Pro';src:url(r/apercu-extrabold-pro-97997f5ac8.woff2) format('woff2');font-weight:800}
+@font-face{font-family:'Apercu Mono Pro';src:url(r/apercu-mono-regular-pro-39d47dca3f.woff2) format('woff2')}
+:root{--light:#faf5e9;--cream:#f5e5c7;--poppy:#ff3730;--poppyd:#c81008;--jamaica:#73003d;--bandera:#367036;--flor:#ffaa28;--cosmos:#ea8fc8;--azul:#498bfc;--ink:#000}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e8e8e8;font-family:'Apercu Pro',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Apercu Mono Pro',monospace;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#000;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #ccc}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--poppy);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Grano';font-size:19px}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:800}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#302c29}
+
+.mail{width:600px;background:var(--light);overflow:hidden}
+.gr{font-family:'Grano',Arial,sans-serif;font-weight:400}
+.vt{font-family:'Vandertak',Arial,sans-serif;font-weight:400}
+.gm{font-family:'BN Gamma',Arial,sans-serif;font-weight:400}
+.mc{font-family:'Mencino',cursive;font-weight:400}
+.mono{font-family:'Apercu Mono Pro',monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+
+.note{padding:16px 30px 0;text-align:center;color:var(--poppyd)}
+.logo{display:block;width:230px;height:auto;margin:18px auto 0}
+.open{text-align:center;padding:34px 40px 0}
+.open .mc{font-size:34px;line-height:38px;color:var(--jamaica)}
+.open .vt{margin-top:6px;font-size:50px;line-height:52px;color:var(--poppy)}
+.open .gr{margin-top:6px;font-size:58px;line-height:56px;color:#000}
+.open p{margin:20px auto 0;width:450px;font-size:17px;line-height:27px}
+.rule{margin:28px 60px 0;display:flex;gap:18px;align-items:center;text-align:left;border-top:2px solid #000;border-bottom:2px solid #000;padding:16px 4px}
+.rule .mono{flex:none;width:82px;color:var(--poppyd);line-height:17px}
+.rule div.t{font-size:14.5px;line-height:22px}
+.hero{display:block;width:600px;height:356px;margin-top:34px}
+
+.need{background:var(--cream);padding:42px 40px 44px;position:relative}
+.need .mono{color:var(--bandera);text-align:center}
+.need h2{margin-top:10px;text-align:center;font-size:44px;line-height:44px}
+.need h2 span{color:var(--bandera)}
+.duo{position:relative;height:350px;margin-top:22px}
+.duo .bag{position:absolute;left:18px;top:0;width:270px;height:auto;transform:rotate(-4deg)}
+.duo .husk{position:absolute;right:10px;top:40px;width:250px;height:auto;transform:rotate(6deg)}
+.caps{display:flex;gap:26px;margin-top:6px}
+.caps div{flex:1}
+.caps .h{font-family:'BN Gamma',Arial,sans-serif;font-size:15px;line-height:19px;color:var(--bandera)}
+.caps p{margin-top:6px;font-size:15px;line-height:23px}
+.buy{margin-top:26px;text-align:center}
+.buy .p{font-size:17px;line-height:26px}
+.buy .p b{font-weight:800}
+.link{display:inline-block;margin-top:10px;font-family:'Grano',Arial,sans-serif;font-size:24px;line-height:28px;color:var(--poppy);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+
+.how{display:flex;background:var(--light)}
+.how img{width:280px;height:646px;object-fit:cover;flex:none;display:block}
+.how .tx{padding:40px 34px 30px 30px}
+.how .gm{font-size:21px;line-height:25px;color:var(--poppy)}
+.how p{margin-top:14px;font-size:15.5px;line-height:24.5px}
+.how p .n{font-family:'Grano';color:var(--poppy);font-size:17px;margin-right:4px}
+.how .fill{margin-top:22px;padding-top:16px;border-top:2px solid #000;font-size:15px;line-height:23px}
+.how .fill a{color:#000;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.mush{display:block;width:600px;height:400px;object-fit:cover}
+
+.champ{background:var(--jamaica);color:var(--cream);text-align:center;padding:40px 44px 44px}
+.champ .mc{font-size:34px;line-height:36px;color:var(--cosmos)}
+.champ h2{margin-top:8px;font-size:44px;line-height:44px;color:var(--cream)}
+.champ p{margin:16px auto 0;width:450px;font-size:16px;line-height:25px}
+.champ img{display:block;width:400px;height:auto;margin:22px auto 0}
+.champ .p b{font-weight:800}
+.champ .link{color:var(--flor)}
+
+.dicho{text-align:center;padding:44px 50px 40px}
+.dicho img{display:block;width:52px;height:auto;margin:0 auto}
+.dicho .vt{margin-top:16px;font-size:40px;line-height:44px;color:var(--bandera)}
+.dicho p{margin:14px auto 0;width:430px;font-size:15.5px;line-height:24px}
+.dicho .ship{margin-top:20px;color:var(--poppyd)}
+
+.foot{background:#000;color:var(--cream);text-align:center;padding:26px 40px 28px}
+.foot img{display:block;width:34px;height:auto;margin:0 auto}
+.foot .n{margin-top:12px;font-size:13.5px;line-height:21px}
+.foot .fine{margin-top:6px;font-size:12px;line-height:19px;opacity:.7}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="note mono">Tamal season isn’t over</div>
+<img class="logo" src="r/logo-d894661bcf.png" alt="Masienda">
+
+<div class="open">
+ <div class="mc">Feliz Día de Reyes</div>
+ <div class="vt">¿Te salió el niño?</div>
+ <div class="gr">You’re on tamales.</div>
+ <p>Found the little figurine in your slice of rosca? Congratulations. You know what that means: on February 2, Día de la Candelaria, the tamales are on you. Don’t worry. We’ve got the masa.</p>
+</div>
+<div class="rule"><div class="mono">The rule</div><div class="t">New to this one? A tiny baby figurine is baked into the rosca de reyes on January 6. Whoever finds it in their slice hosts tamales for everyone on February 2.</div></div>
+<img class="hero" src="r/hero-77f280144e.jpg" alt="">
+
+<div class="need">
+ <div class="mono">Everything for the tamalada</div>
+ <h2 class="gr">50 tamales,<br><span>one bag.</span></h2>
+ <div class="duo"><img class="bag" src="r/bag-a767545038.webp" alt=""><img class="husk" src="r/husks-d70d78bb95.webp" alt=""></div>
+ <div class="caps">
+  <div><div class="h">Masa Tamalera</div><p>Two ingredients: non-GMO white corn and a trace of lime, ground coarser for that traditional texture. One bag makes 50 tamales.</p></div>
+  <div><div class="h">Corn husks</div><p>Non-GMO, and enough for the whole bag. Soak them in hot water for 10 minutes while you make the masa.</p></div>
+ </div>
+ <div class="buy"><div class="p">Both come together in the <b>Tamales Bundle, $26.</b></div><a class="link">Get the Tamales Bundle</a></div>
+</div>
+
+<div class="how">
+ <img src="r/tall-5fdd2bea65.jpg" alt="">
+ <div class="tx">
+  <div class="gm">How the tamalada goes</div>
+  <p><span class="n">1</span> Whip the lard until it looks like cake frosting. Beat in the masa and warm broth until it spreads like hummus.</p>
+  <p><span class="n">2</span> Smooth side of the husk up. A thin layer of masa, a spoonful of filling.</p>
+  <p><span class="n">3</span> Fold one side, then the other, then tuck the tail.</p>
+  <p><span class="n">4</span> Steam for 75 to 90 minutes. They’re ready when the husk pulls away from the masa.</p>
+  <p><span class="n">5</span> Let them rest 15 minutes. Nobody will.</p>
+  <div class="fill">Not sure what to fill them with? Try our <a>Quesabirria Tamales</a> or Nixta’s <a>Oyster Mushroom Tamales</a>.</div>
+ </div>
+</div>
+<img class="mush" src="r/mush-54c9da5002.jpg" alt="">
+
+<div class="champ">
+ <div class="mc">y un champurrado</div>
+ <h2 class="gr">No tamal goes alone.</h2>
+ <p>There’s no pairing quite like tamales and champurrado. Ours is made with Heirloom White Corn Masa Harina, single-origin 70% dark chocolate from Dandelion Chocolate, cane sugar, cinnamon and salt.</p>
+ <img src="r/champ-aa034891c0.png" alt="">
+ <p class="p">Get both in the <b>Tamales and Champurrado Bundle, $37</b>: masa and husks for 50 tamales, plus five packets of Champurrado Mix.</p>
+ <a class="link">Get the bundle</a>
+</div>
+
+<div class="dicho">
+ <img src="r/flor-746abc7736.png" alt="">
+ <div class="vt">Para todo mal, un tamal.<br>Para todo bien, también.</div>
+ <p>It’s printed on every bag of Masa Tamalera. For every bad day, a tamal. For every good one, too. And finding the niño counts as a good one.</p>
+ <div class="ship mono">Free shipping on orders $125 &amp; up</div>
+</div>
+
+<div class="foot">
+ <img src="r/flor_cream-e2b786e433.png" alt="">
+ <div class="n">Masienda · masa + tienda · since 2014<br>Collectively owned by our team, across the US and Mexico</div>
+ <div class="fine">Shop · Recipes · Find us<br>Unsubscribe · Update preferences</div>
+</div>
+</div></body></html>

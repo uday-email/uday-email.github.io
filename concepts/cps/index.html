@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Built like a perfume – CORPUS (concept)</title>
+<style>
+@font-face{font-family:'Benton XC';src:url(r/BentonSans-ExtraCondensedMedium-946f361084.ttf) format('woff2')}
+@font-face{font-family:'Benton C';src:url(r/BentonSans-CondensedMedium-New-074bc8eb15.woff2) format('woff2')}
+:root{--green:#154734;--mint:#f3f9f5;--sage1:#dce7e2;--sage2:#c6d6cf;--sage3:#a5bbb1;--sage4:#577c6e;--ink:#303030}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Benton C',Arial Narrow,sans-serif;color:var(--green);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Benton XC';font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--green);display:flex;align-items:center;justify-content:center;color:var(--mint);font-family:'Benton XC';font-size:20px}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--mint);overflow:hidden;position:relative}
+.xc{font-family:'Benton XC',sans-serif;font-weight:400;text-transform:uppercase}
+.k{font-family:'Benton XC';font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+
+.head{text-align:center;padding:26px 0 0}
+.head img{display:block;width:150px;height:auto;margin:0 auto}
+.head .k{margin-top:12px;color:var(--sage4)}
+.open{text-align:center;padding:30px 50px 0}
+.open h1{font-size:112px;line-height:94px;letter-spacing:.005em}
+.open p{margin:22px auto 0;width:440px;font-size:18px;line-height:26px;color:var(--ink)}
+
+.tier{position:relative}
+.tier .big{position:absolute;font-family:'Benton XC';text-transform:uppercase;line-height:.8;letter-spacing:-.01em;white-space:nowrap}
+.tier img{position:absolute;height:auto}
+.tier .tx{position:absolute;width:230px}
+.tier .k{color:var(--sage4)}
+.tier .nm{margin-top:6px;font-size:46px;line-height:42px}
+.tier .notes{margin-top:10px;font-family:'Benton XC';font-size:16px;line-height:21px;letter-spacing:.08em;text-transform:uppercase;color:var(--sage4)}
+.tier .d{margin-top:10px;font-size:17px;line-height:24px;color:var(--ink)}
+
+.t1{height:470px;margin-top:30px}
+.t1 .big{left:14px;top:40px;font-size:340px;color:var(--sage1)}
+.t1 img{width:228px;left:352px;top:30px;transform:rotate(-8deg)}
+.t1 .tx{left:40px;top:260px}
+
+.t2{height:600px}
+.t2 .big{right:18px;top:34px;font-size:262px;color:var(--sage2)}
+.t2 img{width:300px;left:6px;top:0;transform:rotate(14deg)}
+.t2 .tx{left:330px;top:300px}
+
+.t3{height:640px}
+.t3 .big{left:22px;top:30px;font-size:300px;color:var(--sage3)}
+.t3 img{width:300px;left:270px;top:20px}
+.t3 .tx{left:40px;top:290px}
+
+.box{text-align:center;padding:0 40px 46px;position:relative}
+.box img{display:block;width:380px;height:auto;margin:-40px auto 0}
+.box .k{margin-top:10px;color:var(--sage4)}
+.box h2{margin-top:6px;font-size:64px;line-height:58px}
+.box .price{margin-top:10px;font-family:'Benton XC';font-size:28px;letter-spacing:.04em}
+.box .price s{color:var(--sage3);margin-left:8px}
+.box p{margin:14px auto 0;width:440px;font-size:17px;line-height:25px;color:var(--ink)}
+.box .link{display:inline-block;margin-top:20px;font-family:'Benton XC';font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:var(--green);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.box .ship{margin-top:16px;font-family:'Benton XC';font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--sage4)}
+
+.awards{border-top:1px solid var(--sage2);margin:0 40px;padding:26px 0 34px;text-align:center}
+.awards .k{color:var(--sage4)}
+.aw{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:16px}
+.aw img{height:38px;width:auto}
+
+.foot{background:var(--green);color:var(--mint);text-align:center;padding:30px 40px 32px}
+.foot img{display:block;width:130px;height:auto;margin:0 auto}
+.foot .m1{margin-top:14px;font-family:'Benton XC';font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+.foot .m2{margin-top:8px;font-size:14px;line-height:21px;opacity:.85}
+.foot .m3{margin-top:10px;font-size:12.5px;line-height:19px;opacity:.65}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="head"><img src="r/logo_dark-a49df8781b.png" alt="CORPUS"><div class="k">The Deodorant Edit · New</div></div>
+
+<div class="open">
+ <h1 class="xc">Built like<br>a perfume.</h1>
+ <p>Every fine fragrance is built in three layers: a bright top, a heart, and a base that stays with you. Ours are built the same way, with zero synthetics, and each one took well over a year and hundreds of drafts. So we put one of each in a box.</p>
+</div>
+
+<div class="tier t1">
+ <div class="big">Top</div>
+ <img src="r/lime-d6d7710484.webp" alt="">
+ <div class="tx">
+  <div class="k">The bright one</div>
+  <div class="nm xc">Nº Green</div>
+  <div class="notes">Bergamot · pink lemon · orange blossom · cardamom</div>
+  <div class="d">Undeniably citrus, but mysteriously complex.</div>
+ </div>
+</div>
+
+<div class="tier t2">
+ <div class="big">Heart</div>
+ <img src="r/rose-281e292283.webp" alt="">
+ <div class="tx">
+  <div class="k">The soft one</div>
+  <div class="nm xc">Third Rose</div>
+  <div class="notes">Rose · Italian mandarin · violet · cedar root</div>
+  <div class="d">Like a greenhouse in bloom. A redefinition of traditional rose.</div>
+ </div>
+</div>
+
+<div class="tier t3">
+ <div class="big">Base</div>
+ <img src="r/wood-e2d47fbdfb.webp" alt="">
+ <div class="tx">
+  <div class="k">The warm one</div>
+  <div class="nm xc">Santalum</div>
+  <div class="notes">Sandalwood · sandalwood root · Texas cedarwood · amber</div>
+  <div class="d">Classic sandalwood, with earthy undertones and an amber base.</div>
+ </div>
+</div>
+
+<div class="box">
+ <img src="r/edit-1ee16b95fa.webp" alt="The Deodorant Edit">
+ <div class="k">All three, in one box</div>
+ <h2 class="xc">The Deodorant Edit</h2>
+ <div class="price">$42<s>$48</s></div>
+ <p>Three 1.2 oz sticks, each the same width as our full size. Aluminum-free, no baking soda, glides on clear. For gifting, or for finding your signature scent.</p>
+ <a class="link">Shop the Deodorant Edit</a>
+ <div class="ship">Free U.S. standard shipping over $50</div>
+</div>
+
+<div class="awards">
+ <div class="k">Award-winning fragrances</div>
+ <div class="aw"><img src="r/aw_GQ-76aaa2c8be.png" alt="GQ"><img src="r/aw_Esquire-3150977a2f.png" alt="Esquire"><img src="r/aw_Allure-ab5295773b.png" alt="Allure"><img src="r/aw_BYRDIE-8c2eda937b.png" alt="Byrdie"><img src="r/aw_MarieClaire-e534a566c2.png" alt="Marie Claire"></div>
+</div>
+
+<div class="foot">
+ <img src="r/logo_light-89da809037.png" alt="CORPUS">
+ <div class="m1">Clean by design</div>
+ <div class="m2">Vegan, cruelty-free, and made in California with renewable solar energy.</div>
+ <div class="m3">Shop all · Our fragrances · Sustainability<br>Unsubscribe · Update preferences</div>
+</div>
+</div></body></html>

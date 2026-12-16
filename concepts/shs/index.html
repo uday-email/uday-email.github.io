@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>She's going to turn it over – Shelter Skin (concept)</title>
+<style>
+@font-face{font-family:'bicyclette';src:url(r/bicyclette-400-1fa5368b16.woff2) format('woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'bicyclette';src:url(r/bicyclette-400i-78e700d34a.woff2) format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'bicyclette';src:url(r/bicyclette-700-02ca221a32.woff2) format('woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'lft-etica-mono';src:url(r/lft-etica-mono-400-b94c2800d4.woff2) format('woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'lft-etica-mono';src:url(r/lft-etica-mono-700-954f4267cc.woff2) format('woff2');font-weight:700;font-style:normal}
+:root{--umber:#703830;--ink:#28100e;--cream:#f2ede7;--clay:#ad806f;--blue:#b9d0ea;--white:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e4ddd5;font-family:'bicyclette',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'lft-etica-mono',monospace;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--umber);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9cfc4}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--umber);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:30px;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:var(--umber)}
+
+.mail{width:600px;background:var(--white);overflow:hidden}
+.mono{font-family:'lft-etica-mono',monospace;text-transform:uppercase;letter-spacing:1.6px}
+.k{font-family:'lft-etica-mono',monospace;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--umber)}
+.lnk{display:inline-block;font-family:'lft-etica-mono',monospace;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--umber);text-decoration:none;border-bottom:2px solid var(--umber);padding-bottom:4px}
+
+.bar{background:var(--umber);color:var(--cream);font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;text-align:center;padding:11px 10px}
+.head{padding:26px 0 22px;text-align:center;background:var(--white)}
+.head img{width:132px;display:block;margin:0 auto}
+
+.hero{background:var(--cream);padding:44px 40px 0;text-align:center}
+.hero h1{font-weight:400;color:var(--umber);font-size:50px;line-height:54px;letter-spacing:-.6px;margin-top:16px}
+.hero p{font-size:17px;line-height:28px;color:var(--ink);max-width:440px;margin:18px auto 0}
+.jarwrap{position:relative;width:520px;margin:24px auto 0;height:262px}
+.jarwrap img{position:absolute;left:66px;bottom:0;width:350px;display:block}
+.tag{position:absolute;font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--umber);border:1px solid var(--umber);border-radius:20px;padding:6px 12px 5px;background:var(--cream)}
+.tag.f{left:0;top:34px;transform:rotate(-6deg)}
+.pto{position:absolute;right:0;top:118px;width:92px;transform:rotate(4deg);text-align:left;font-family:'lft-etica-mono',monospace;font-size:10.5px;line-height:16px;letter-spacing:1.6px;text-transform:uppercase;color:var(--clay)}
+
+.back{background:var(--umber);padding:42px 40px 46px;color:var(--cream);text-align:center}
+.lab{border:1.5px solid var(--cream);border-radius:18px;padding:22px 26px 20px;text-align:left;transform:rotate(-1.2deg);background:var(--umber)}
+.lab .top{display:flex;justify-content:space-between;font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:2px;text-transform:uppercase}
+.lab .top b{background:var(--cream);color:var(--umber);border-radius:12px;padding:3px 10px 2px;font-weight:700}
+.lab h2{font-weight:400;font-size:28px;line-height:32px;margin-top:18px}
+.lab .ing{font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;margin-top:18px;padding-bottom:6px;border-bottom:1px solid rgba(242,237,231,.45)}
+.lab ol{list-style:none}
+.lab li{display:flex;align-items:baseline;gap:16px;font-size:23px;line-height:30px;padding:11px 0 10px;border-bottom:1px solid rgba(242,237,231,.45)}
+.lab li span{font-family:'lft-etica-mono',monospace;font-size:11px;letter-spacing:1px;width:18px;flex:none;color:var(--blue)}
+.lab .bot{display:flex;justify-content:space-between;font-family:'lft-etica-mono',monospace;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;margin-top:16px;opacity:.85}
+.back .that{font-style:italic;font-size:34px;line-height:40px;margin-top:34px}
+.back .sub{font-size:16.5px;line-height:27px;max-width:430px;margin:10px auto 0;color:var(--cream)}
+
+.fine{background:var(--white);padding:46px 40px 40px}
+.fine .hd{text-align:center}
+.fine h2{font-weight:400;font-size:32px;line-height:38px;color:var(--umber);margin-top:10px}
+.fine .ph{margin-top:24px}
+.fine .ph img{display:block;width:520px;height:auto}
+.fine .cap{font-family:'lft-etica-mono',monospace;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--clay);margin-top:9px}
+.notes{display:grid;grid-template-columns:1fr 1fr;column-gap:30px;row-gap:22px;margin-top:26px}
+.note{font-size:15px;line-height:24px;color:var(--ink)}
+.note b{display:block;font-family:'lft-etica-mono',monospace;font-weight:700;font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--umber);margin-bottom:5px}
+.note sup{font-family:'lft-etica-mono',monospace;font-size:10px;color:var(--clay);margin-right:4px}
+
+.why{background:var(--cream);padding:46px 40px 44px;display:flex;gap:28px;align-items:center}
+.why img{width:210px;height:263px;object-fit:cover;display:block;border-radius:110px 110px 6px 6px;flex:none}
+.why h2{font-weight:400;font-size:30px;line-height:35px;color:var(--umber);margin-top:10px}
+.why p{font-size:15.5px;line-height:25px;margin-top:12px}
+.why .sig{font-style:italic;font-size:19px;color:var(--umber);margin-top:14px}
+.why .sig span{display:block;font-style:normal;font-family:'lft-etica-mono',monospace;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--clay);margin-top:4px}
+
+.gift{background:var(--blue);padding:46px 40px 44px;text-align:center}
+.gift h2{font-weight:400;font-size:40px;line-height:44px;color:var(--umber);margin-top:12px}
+.gift .tr{display:block;width:420px;margin:26px auto 0}
+.scents{display:flex;margin-top:24px;border-top:1px solid var(--umber);border-bottom:1px solid var(--umber)}
+.scents div{flex:1;padding:14px 10px 13px;font-size:14px;line-height:20px;color:var(--ink)}
+.scents div+div{border-left:1px solid var(--umber)}
+.scents b{display:block;font-family:'lft-etica-mono',monospace;font-weight:700;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--umber);margin-bottom:5px}
+.gift p{font-size:16.5px;line-height:27px;max-width:450px;margin:22px auto 0}
+.gift .pr{font-family:'lft-etica-mono',monospace;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--umber);margin-top:18px}
+.gift .pr b{font-family:'bicyclette',Arial,sans-serif;font-size:30px;letter-spacing:0;font-weight:400;vertical-align:-3px;margin-right:6px}
+.gift .lnk{margin-top:18px}
+.gift .wrap{font-size:14px;line-height:22px;margin-top:16px;color:var(--ink)}
+
+.refill{background:var(--white);padding:46px 40px 44px;text-align:center}
+.refill h2{font-weight:400;font-size:34px;line-height:40px;color:var(--umber);margin-top:10px}
+.pair{display:flex;justify-content:center;align-items:flex-end;gap:26px;margin-top:28px}
+.pair .c{text-align:center}
+.pair img{display:block;margin:0 auto}
+.pair .j{width:190px}.pair .pch{width:132px}
+.pair .t{font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--umber);margin-top:12px;line-height:17px}
+.pair .t span{display:block;color:var(--clay)}
+.pair .eq{font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--clay);padding-bottom:84px;width:60px;line-height:17px}
+.refill p{font-size:16.5px;line-height:27px;max-width:440px;margin:22px auto 0}
+.refill .lnk{margin-top:18px}
+
+.rev{background:var(--umber);color:var(--cream);text-align:center;padding:42px 40px 40px}
+.rev q{display:block;font-style:italic;font-size:44px;line-height:48px;quotes:none}
+.rev .who{font-size:15px;line-height:23px;margin-top:14px}
+.rev .ct{font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);margin-top:10px}
+
+.foot{background:var(--cream);text-align:center;padding:32px 40px 30px}
+.foot img{width:96px;display:block;margin:0 auto}
+.foot .tl{font-family:'lft-etica-mono',monospace;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--umber);margin-top:14px}
+.foot .fine2{font-size:12.5px;line-height:20px;color:var(--ink);margin-top:12px;opacity:.8}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="bar" id="e-bar">The art of thoughtful gifting · Free U.S. shipping on $49+</div>
+<div class="head" id="e-head"><img src="r/logo-d4751f10c0.png" alt="Shelter Skin"></div>
+
+<div class="hero" id="e-hero">
+ <div class="k">For the friend who reads every ingredient</div>
+ <h1>She's going to<br>turn it over.</h1>
+ <p>A beautiful jar will catch her eye. Then she'll flip it and read the back before it earns a spot in her bathroom. So let's flip it for her.</p>
+ <div class="jarwrap">
+  <span class="tag f">Front</span>
+  <img src="r/jar-00fb6ba7f2.png" alt="No. 1 Vanilla Tallow Body Butter in its amber glass jar">
+  <div class="pto">Please turn over</div>
+ </div>
+</div>
+
+<div class="back" id="e-back">
+ <div class="lab">
+  <div class="top"><b>Back</b><span>6.76 fl oz | 200 ml</span></div>
+  <h2>No. 1 Vanilla Tallow Body Butter</h2>
+  <div class="ing">Ingredients:</div>
+  <ol>
+   <li><span>01</span>grass-fed and grass-finished beef tallow</li>
+   <li><span>02</span>organic jojoba oil</li>
+   <li><span>03</span>organic vanilla bean</li>
+   <li><span>04</span>organic vanilla planifolia fruit extract</li>
+   <li><span>05</span>vitamin E (non-GMO)</li>
+  </ol>
+  <div class="bot"><span>Handcrafted in Austin, Texas</span><span>Shelter for your skin</span></div>
+ </div>
+ <div class="that">That's the whole label.</div>
+ <div class="sub">No fillers, and nothing she'll need to look up. Just five things she can say out loud.</div>
+</div>
+
+<div class="fine" id="e-fine">
+ <div class="hd"><div class="k">The fine print</div><h2>She'll read this part too.</h2></div>
+ <div class="ph"><img src="r/still-da1915619f.jpg" alt="The jar and box beside whole vanilla bean pods and rendered tallow"><div class="cap">The jar, the box, the bean, the tallow</div></div>
+ <div class="notes">
+  <div class="note"><b><sup>01</sup>The tallow</b>Grass-fed and grass-finished, from small family farms in the USA. It's dry rendered and double filtered, so there's no beefy scent.</div>
+  <div class="note"><b><sup>02</sup>The jojoba</b>Organic golden jojoba, cold-pressed, and naturally rich in fatty acids and vitamin E.</div>
+  <div class="note"><b><sup>03</sup>The vanilla bean</b>Whole Grade A organic pods, ethically sourced. If she spots tiny dark flecks in the butter, that's the bean.</div>
+  <div class="note"><b><sup>05</sup>The vitamin E</b>Naturally sourced and used in a small amount to keep each jar fresh longer.</div>
+ </div>
+</div>
+
+<div class="why" id="e-why">
+ <img src="r/catherine-29f515ebd4.jpg" alt="Catherine Lockhart holding a jar of No. 1">
+ <div>
+  <div class="k">Why it's this short</div>
+  <h2>I started reading labels.</h2>
+  <p>I was a Product Consultant at Sephora in college and later made beauty content, so new products were everywhere. Then I looked closer at what was in them, and I turned to my kitchen instead.</p>
+  <p>It took two years and more than 30 formulas to get to this jar.</p>
+  <div class="sig">Catherine<span>Founder, Shelter Skin</span></div>
+ </div>
+</div>
+
+<div class="gift" id="e-gift">
+ <div class="k">The gift for her</div>
+ <h2>Three minis.<br>One silk bag.</h2>
+ <img class="tr" src="r/trio-aac316c1b7.png" alt="Mini Body Butter Trio with the brown silk bag">
+ <div class="scents">
+  <div><b>Vanilla</b>Real vanilla, soft and resinous</div>
+  <div><b>Solar</b>Sweet orange, bergamot and soft jasmine</div>
+  <div><b>Deep End</b>Coconut, ylang-ylang, tonka bean and sandalwood</div>
+ </div>
+ <p>The Mini Body Butter Trio puts all three No. 1 scents in a custom brown silk bag we made only for the holidays. She gets to read three labels and pick a favorite.</p>
+ <div class="pr"><b>$96</b>Limited edition</div>
+ <a class="lnk" href="#">Give her the trio</a>
+ <div class="wrap">Want it wrapped? Add a Shelter gift box, from $10.</div>
+</div>
+
+<div class="refill" id="e-refill">
+ <div class="k">And one for you</div>
+ <h2>Keep your jar. Refill it.</h2>
+ <div class="pair">
+  <div class="c"><img class="j" src="r/jar-00fb6ba7f2.png" alt="Glass jar"><div class="t">The jar you have<span>Keep it</span></div></div>
+  <div class="eq">Same<br>200 ml</div>
+  <div class="c"><img class="pch" src="r/pouch-111f8ba539.png" alt="Vanilla refill pouch"><div class="t">The refill pouch<span>$54</span></div></div>
+ </div>
+ <p>Already have No. 1 on your nightstand? The refill pouch holds the same 200 ml for $10 less than a new jar, with less packaging. Top up the jar you already love.</p>
+ <a class="lnk" href="#">Refill your jar</a>
+</div>
+
+<div class="rev" id="e-rev">
+ <q>Perfect. No notes.</q>
+ <div class="who">Alessandra R., on No. 1 Vanilla</div>
+ <div class="ct">207 reviews · every one five stars</div>
+</div>
+
+<div class="foot" id="e-foot"><img src="r/logo-d4751f10c0.png" alt="Shelter Skin">
+ <div class="tl">Shelter for your skin · 100% natural body care</div>
+ <div class="fine2">Handcrafted in Austin, Texas · Free standard shipping on U.S. orders $49+<br>You're getting this because you signed up at shelterskin.com. <u>Unsubscribe</u></div>
+</div>
+</div></body></html>

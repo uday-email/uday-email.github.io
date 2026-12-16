@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Indian. American. Brooklyn. – Brooklyn Delhi (concept)</title>
+<style>
+@font-face{font-family:'Windsor Elongated';src:url(r/WindsorElongated-7a6f7afffb.woff2) format('woff2')}
+@font-face{font-family:'Freestyle Script';src:url(r/FreestyleScriptBold-215fb4236f.woff2) format('woff2')}
+@font-face{font-family:'Rubik';src:url(r/Rubik-400-c2fb67c90a.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Rubik';src:url(r/Rubik-700-9ddb1ff19a.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Rubik';src:url(r/Rubik-400i-528fdfa8ad.woff2) format('woff2');font-weight:400;font-style:italic}
+:root{--cream:#fef4ea;--red:#eb4537;--mag:#961270;--yel:#ffc748;--pale:#ffed90;--teal:#008080;--ink:#121212}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Rubik',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;background:var(--red);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:36px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--cream);position:relative;overflow:hidden}
+.w{font-family:'Windsor Elongated',Georgia,serif;font-weight:400}
+.sc{font-family:'Freestyle Script',cursive}
+.pol{position:absolute;background:#fff;padding:9px 9px 34px;box-shadow:0 6px 16px rgba(18,18,18,.18)}
+.pol img{display:block}
+.pol .c{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-family:'Freestyle Script';font-size:21px;line-height:22px;color:var(--mag)}
+
+.top{padding:28px 0 0;text-align:center}
+.top img{display:block;width:190px;height:auto;margin:0 auto}
+
+.hero{position:relative;padding:34px 40px 0;text-align:center;height:350px}
+.hero .k{font-family:'Freestyle Script';font-size:30px;color:var(--mag)}
+.hero h1{margin-top:2px;font-family:'Windsor Elongated';font-size:66px;line-height:64px;color:var(--red)}
+.hero p{margin:16px 0 0 20px;width:330px;text-align:left;font-size:18px;line-height:28px}
+.hero .taxi{position:absolute;right:18px;top:196px;width:160px;height:auto;transform:rotate(-4deg)}
+
+.ch{position:relative;padding:0 44px}
+.ch .word{font-family:'Windsor Elongated';font-size:118px;line-height:110px;letter-spacing:.005em}
+.ch p{font-size:18px;line-height:29px}
+.ch p b{font-weight:700}
+
+.indian{height:570px;margin-top:20px}
+.indian .word{position:absolute;left:44px;top:0;color:var(--mag)}
+.indian .t{position:absolute;left:44px;top:128px;width:248px}
+.indian .p1{right:30px;top:20px;transform:rotate(3deg)}
+.indian .p2{right:44px;top:290px;transform:rotate(-4deg)}
+
+.american{height:470px;background:var(--red);color:var(--cream);margin-top:10px}
+.american .word{position:absolute;left:44px;top:40px;color:var(--pale)}
+.american .t{position:absolute;right:44px;top:190px;width:236px}
+.american .p1{left:34px;top:178px;transform:rotate(-3deg)}
+.american .sc2{position:absolute;right:44px;bottom:40px;width:236px;font-family:'Freestyle Script';font-size:28px;line-height:30px;color:var(--pale)}
+
+.brooklyn{height:900px;margin-top:0}
+.brooklyn .word{position:absolute;left:44px;top:46px;color:var(--teal)}
+.brooklyn .t{position:absolute;left:44px;top:176px;width:270px}
+.brooklyn .p1{right:30px;top:166px;transform:rotate(4deg)}
+.brooklyn .p2{right:44px;top:396px;transform:rotate(-5deg)}
+.brooklyn .p3{left:50px;top:650px;transform:rotate(-2deg)}
+.brooklyn .t2{position:absolute;right:40px;top:700px;width:220px}
+.brooklyn .t2 .big{font-family:'Windsor Elongated';font-size:34px;line-height:36px;color:var(--red)}
+
+.achaar{position:relative;background:var(--yel);padding:52px 44px 48px}
+.achaar .k{font-family:'Freestyle Script';font-size:30px;line-height:32px;color:var(--mag)}
+.achaar h2{font-family:'Windsor Elongated';font-size:54px;line-height:54px;color:var(--red);width:318px}
+.achaar p{margin-top:16px;font-size:18px;line-height:29px;width:330px}
+.achaar .jars{position:absolute;right:12px;top:46px;width:210px;height:300px}
+.achaar .jars img{position:absolute}
+.achaar .jars .j1{left:0;top:20px;width:130px;transform:rotate(-6deg)}
+.achaar .jars .j2{right:0;top:84px;width:130px;transform:rotate(5deg)}
+.achaar .uses{margin-top:26px;font-family:'Windsor Elongated';font-size:31px;line-height:40px;color:var(--ink)}
+.achaar .uses span{color:var(--red)}
+.achaar .q{margin-top:22px;font-size:16px;line-height:24px}
+.achaar .q i{font-style:italic}
+
+.offer{position:relative;padding:54px 44px 50px;text-align:center}
+.offer .k{font-family:'Freestyle Script';font-size:30px;color:var(--mag)}
+.offer h2{font-family:'Windsor Elongated';font-size:52px;line-height:52px;color:var(--red)}
+.offer img{display:block;width:380px;height:auto;margin:22px auto 0}
+.offer .pr{margin-top:12px;font-size:18px;line-height:28px}
+.offer .pr b{font-weight:700}
+.offer .pr s{opacity:.6}
+.offer a{display:inline-block;margin-top:14px;font-family:'Windsor Elongated';font-size:28px;color:var(--red);text-decoration:underline;text-decoration-color:var(--yel);text-decoration-thickness:4px;text-underline-offset:7px}
+
+.sign{position:relative;padding:10px 44px 54px;height:276px}
+.sign .p1{left:60px;top:0;transform:rotate(-3deg)}
+.sign .t{position:absolute;right:36px;top:50px;width:262px;text-align:left}
+.sign .t .h{font-family:'Windsor Elongated';font-size:28px;line-height:33px;color:var(--ink)}
+.sign .t .n{margin-top:14px;font-family:'Freestyle Script';font-size:40px;line-height:40px;color:var(--mag)}
+
+.foot{background:var(--red);color:var(--cream);text-align:center;padding:24px 40px 22px;font-size:14px;line-height:23px}
+.foot span{opacity:.85;font-size:12.5px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="top"><img src="r/logo-08a14d9674.png" alt="Brooklyn Delhi"></div>
+
+ <div class="hero">
+  <div class="k">pull up a chair, we found the family album</div>
+  <h1>Every jar has a family story. Ours begins in 1967.</h1>
+  <p>Three words have always described us. Here's the story behind each one.</p>
+  <img class="taxi" src="r/taxi-93022ad2e0.png" alt="">
+ </div>
+
+ <div class="ch indian">
+  <div class="word">Indian.</div>
+  <p class="t">Chitra's parents left India in <b>1967</b> to chase the American dream, and to give the next generation chances they never had. They kept going back, though, and took Chitra with them. That's her in the village, about to have coconut water straight from a tender coconut for the very first time.</p>
+  <div class="pol p1"><img src="r/p_parents-6bfd9cf157.jpg" alt="" style="width:240px;height:166px"><div class="c">1967</div></div>
+  <div class="pol p2"><img src="r/p_india-d002d7d1d4.jpg" alt="" style="width:210px;height:145px"><div class="c">first coconut water</div></div>
+ </div>
+
+ <div class="ch american">
+  <div class="pol p1"><img src="r/p_class-b0d4984bfb.jpg" alt="" style="width:240px;height:166px"><div class="c">find Chitra</div></div>
+  <div class="word">American.</div>
+  <p class="t">Growing up first-generation Indian American, Chitra lived in two worlds: one with her classmates at school, and one at home, deep in Indian culture.</p>
+  <div class="sc2">two worlds, one dinner table</div>
+ </div>
+
+ <div class="ch brooklyn">
+  <div class="word">Brooklyn.</div>
+  <p class="t">In 2009, in a small Brooklyn kitchen, Chitra started writing down her family's recipes on a blog. That led to cooking classes, pop-up dinners with local farmers and chefs, and eventually a cookbook. Then in <b>2014</b>, she and Ben, an artist, started making achaar by hand in small batches and selling it at markets across the city.</p>
+  <div class="pol p1"><img src="r/p_cooking-bc6f35601e.jpg" alt="" style="width:200px;height:138px"><div class="c">the blog years</div></div>
+  <div class="pol p2"><img src="r/p_farm-0a41fbc3d1.jpg" alt="" style="width:200px;height:138px"><div class="c">farmer friends</div></div>
+  <div class="pol p3"><img src="r/p_market-d932c43545.jpg" alt="" style="width:250px;height:173px"><div class="c">our first market table</div></div>
+  <div class="t2"><div class="big">People kept coming back for the achaar.</div></div>
+ </div>
+
+ <div class="achaar">
+  <div class="jars"><img class="j1" src="r/jar_tomato-efd23c0bf8.png" alt="Tomato Achaar"><img class="j2" src="r/jar_garlic-67af3a0a95.png" alt="Roasted Garlic Achaar"></div>
+  <div class="k">wait, what's achaar?</div>
+  <h2>The condiment you never knew you were missing.</h2>
+  <p>Achaar, or Indian pickle, sits on almost every Indian table. You spoon it over rice and curry like hot sauce, for a big blast of flavor. Ours has 75% less sodium than leading brands, so there's no need to go easy.</p>
+  <div class="uses">On your eggs. <span>On avocado toast.</span> Stirred into mayo for a sandwich. <span>Swirled into Greek yogurt for a dip.</span></div>
+  <p class="q">Roasted Garlic Achaar: <i>“hot, sweet, sour, bafflingly complex”</i>, says New York Magazine.</p>
+ </div>
+
+ <div class="offer">
+  <div class="k">new year, same eggs?</div>
+  <h2>Start with the Starter Pack.</h2>
+  <img src="r/starter-232c0efd02.webp" alt="The Starter Pack">
+  <p class="pr"><b>Tikka Masala, Coconut Cashew Korma, Tomato Achaar and Roasted Garlic Achaar.</b><br>Everything for a real Indian dinner at home. <b>$42</b> <s>$46</s></p>
+  <a>Get saucy</a>
+ </div>
+
+ <div class="sign">
+  <div class="pol p1"><img src="r/p_family-b1c97510ac.jpg" alt="" style="width:230px;height:159px"><div class="c">the family keeps growing</div></div>
+  <div class="t"><div class="h">Chitra still develops every recipe. Ben still designs every jar.</div><div class="n">Chitra &amp; Ben</div></div>
+ </div>
+
+ <div class="foot">Shop · Recipes · Our story · Find us in stores<br><span>Brooklyn Delhi · Handmade Indian condiments · Brooklyn, NY · Unsubscribe</span></div>
+</div></body></html>

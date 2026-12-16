@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Six jars. Six places. – Mitchem Bee Company (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--black:#000000;--ink:#121212;--cream:#f4f1e8;--card:#f9f9f9;--gray:#666666;--gray2:#7b7b7b;--line:rgba(0,0,0,0.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f2f2f2;font-family:'Montserrat',Arial,sans-serif;color:#000;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-size:11px;font-weight:600;letter-spacing:2.6px;text-transform:uppercase;color:#121212;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid var(--line)}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#000;color:#fff;font-weight:600;font-size:18px;display:flex;align-items:center;justify-content:center}
+.inbox .m{flex:1;font-size:14px;line-height:20px}
+.inbox .s{font-weight:600}.inbox .pv{color:var(--gray);font-size:13px}.inbox .dt{color:var(--gray);font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#121212}
+.mail{width:600px;background:#fff;overflow:hidden}
+
+.bar{background:#000;color:#fff;font-size:12px;font-weight:600;letter-spacing:1.4px;text-align:center;padding:12px 10px}
+.head{padding:22px 0 20px;text-align:center;border-bottom:1px solid var(--line)}
+.head img{width:150px;display:block;margin:0 auto}
+
+.hero{background:var(--cream);padding:42px 44px 6px;text-align:center}
+.k{font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-weight:500;font-size:46px;line-height:52px;margin-top:14px;letter-spacing:-.5px}
+.hero p{font-size:16px;line-height:27px;margin-top:16px;color:var(--ink)}
+.hero .art{display:block;width:600px;height:605px;margin:14px -44px 0}
+.offer{background:var(--cream);padding:6px 44px 44px;text-align:center}
+.price{display:flex;align-items:center;justify-content:center;gap:16px}
+.price i{display:block;width:70px;height:1px;background:#000}
+.price b{font-size:48px;font-weight:300;line-height:56px}
+.pd{font-size:14px;font-weight:500;letter-spacing:.3px;margin-top:2px}
+.lnk{display:inline-block;margin-top:20px;font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#000;text-decoration:none;border-bottom:2px solid #000;padding-bottom:5px}
+.nc{font-size:12.5px;line-height:20px;color:var(--gray);margin-top:16px}
+
+.taste{padding:50px 40px 54px;background:#fff}
+.taste .k{text-align:center}
+.taste h2{text-align:center;font-weight:500;font-size:36px;line-height:42px;margin-top:12px}
+.taste .lede{text-align:center;font-size:15.5px;line-height:26px;margin:14px auto 0;max-width:470px;color:var(--ink)}
+.card{margin:32px 8px 0 0;border:2px solid #000;background:#fff;box-shadow:8px 8px 0 #000;padding:22px 24px 20px}
+.ch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #000;padding-bottom:12px}
+.ch b{font-size:16px;font-weight:700;letter-spacing:3px}
+.ch span{font-size:10px;font-weight:600;letter-spacing:2px;color:var(--gray)}
+.steps{display:flex;gap:12px;margin-top:14px}
+.steps div{flex:1;font-size:11.5px;line-height:16px;color:var(--ink)}
+.steps em{display:block;font-style:normal;font-weight:700;font-size:20px;line-height:22px;margin-bottom:3px}
+.tb{margin-top:16px}
+.tr{display:flex;align-items:flex-end;gap:14px;height:40px}
+.tr.th{height:22px;font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--gray);align-items:center}
+.tr .n{width:28px;flex:none;display:flex;justify-content:center}
+.tr .n span{width:26px;height:26px;border:1.5px solid #000;border-radius:50%;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:2px}
+.tr .c1{width:120px;flex:none;border-bottom:1px dashed var(--gray2);height:28px}
+.tr .c2{flex:1;border-bottom:1px dashed var(--gray2);height:28px}
+.tr .c3{width:42px;flex:none;display:flex;justify-content:center}
+.tr .c3 span{width:18px;height:18px;border:1.5px solid #000;border-radius:50%;margin-bottom:4px}
+.th .c1,.th .c2{border:0;height:auto}
+.tear{margin-top:20px;border-top:1.5px dashed #000;position:relative;height:1px}
+.ans{transform:rotate(180deg);padding:16px 4px 2px;margin-top:6px}
+.ans b{display:block;font-size:11px;font-weight:700;letter-spacing:2.4px}
+.ans p{font-size:12.5px;line-height:21px;margin-top:6px;color:var(--ink)}
+.flip{font-size:11px;color:var(--gray);text-align:center;margin-top:12px;letter-spacing:.3px}
+
+.board{background:#000;color:#fff;padding:46px 44px 44px}
+.board .k{text-align:center;color:#fff}
+.board h2{text-align:center;font-weight:500;font-size:30px;line-height:36px;margin-top:10px}
+.items{margin-top:26px}
+.it{display:flex;align-items:flex-end;gap:10px;padding:14px 0}
+.it .nm{font-size:16px;font-weight:600;line-height:22px}
+.it .nm small{display:block;font-size:12.5px;font-weight:400;color:#bfbfbf;margin-top:2px;letter-spacing:.2px}
+.it .dots{flex:1;border-bottom:2px dotted #808080;margin-bottom:6px;min-width:30px}
+.it .pr{font-size:20px;font-weight:600;line-height:22px;white-space:nowrap}
+.it .pr small{display:block;font-size:11px;font-weight:600;letter-spacing:1.5px;text-align:right;margin-top:3px}
+.board .fn{text-align:center;font-size:12.5px;color:#bfbfbf;margin-top:20px}
+.board .lnk{color:#fff;border-bottom-color:#fff}
+.board .cta{text-align:center}
+
+.note{display:flex;gap:28px;align-items:flex-start;padding:48px 40px 46px;background:var(--cream)}
+.note .ph{flex:none;width:220px}
+.note .ph img{display:block;width:220px;height:251px;object-fit:cover}
+.note .cap{font-size:10.5px;font-weight:600;letter-spacing:1.8px;color:var(--gray);margin-top:9px}
+.note h2{font-weight:500;font-size:27px;line-height:33px;margin-top:10px}
+.note p{font-size:14.5px;line-height:24px;margin-top:12px;color:var(--ink)}
+.note .sig{font-size:14px;font-weight:600;margin-top:16px}
+.note .sig span{display:block;font-weight:400;font-size:12.5px;color:var(--gray)}
+
+.fin{text-align:center;padding:50px 44px 48px;background:#fff}
+.fin h2{font-weight:500;font-size:32px;line-height:38px}
+.fin p{font-size:15px;line-height:25px;margin-top:10px;color:var(--ink)}
+.fin .mow{font-size:11px;font-weight:600;letter-spacing:2.4px;margin-top:26px;color:var(--gray)}
+.foot{padding:26px 40px 30px;text-align:center;border-top:1px solid var(--line)}
+.foot img{width:104px;display:block;margin:0 auto}
+.foot .fine{font-size:11.5px;line-height:19px;color:var(--gray);margin-top:14px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="bar" id="e-bar">UNLOCK FREE SHIPPING ON ORDERS OVER $88!</div>
+<div class="head" id="e-head"><img src="r/logo-861b5143ec.png" alt="Mitchem Bee Company"></div>
+
+<div id="e-hero">
+ <div class="hero">
+  <div class="k">For the one who's hard to shop for</div>
+  <h1>Six jars.<br>Six places.</h1>
+  <p>Every jar in our Varietal Sampler is raw honey from one kind of flower in one part of the South. We never blend it and we never heat it. Taste them side by side and you'll see how much honey changes with where the bees were working.</p>
+  <img class="art" src="r/hero-4889a025fe.jpg" alt="The Varietal Sampler box, with each jar linked to where its honey comes from">
+ </div>
+ <div class="offer">
+  <div class="price"><i></i><b>$35</b><i></i></div>
+  <div class="pd">Six 2 oz. glass jars, hand-poured to order</div>
+  <a class="lnk" href="#">Get the Varietal Sampler →</a>
+  <div class="nc">Same price for everyone, every day. You won't find a coupon code from us.</div>
+ </div>
+</div>
+
+<div class="taste" id="e-taste">
+ <div class="k">How to taste them</div>
+ <h2>Do it blind.</h2>
+ <p class="lede">One person sets out a spoonful from each jar and keeps the lids hidden. Everybody else tastes. There's no right answer, just finding a favorite.</p>
+ <div class="card">
+  <div class="ch"><b>TASTING CARD</b><span>MITCHEM BEE COMPANY</span></div>
+  <div class="steps">
+   <div><em>1</em>Taste each one plain first.</div>
+   <div><em>2</em>Then with bread, mild cheese or apple slices.</div>
+   <div><em>3</em>Write down what you notice.</div>
+   <div><em>4</em>Turn this card upside down.</div>
+  </div>
+  <div class="tb">
+   <div class="tr th"><div class="n">#</div><div class="c1">COLOR</div><div class="c2">TASTES LIKE</div><div class="c3">FAVE</div></div>
+   <div class="tr"><div class="n"><span>1</span></div><div class="c1"></div><div class="c2"></div><div class="c3"><span></span></div></div>
+   <div class="tr"><div class="n"><span>2</span></div><div class="c1"></div><div class="c2"></div><div class="c3"><span></span></div></div>
+   <div class="tr"><div class="n"><span>3</span></div><div class="c1"></div><div class="c2"></div><div class="c3"><span></span></div></div>
+   <div class="tr"><div class="n"><span>4</span></div><div class="c1"></div><div class="c2"></div><div class="c3"><span></span></div></div>
+   <div class="tr"><div class="n"><span>5</span></div><div class="c1"></div><div class="c2"></div><div class="c3"><span></span></div></div>
+   <div class="tr"><div class="n"><span>6</span></div><div class="c1"></div><div class="c2"></div><div class="c3"><span></span></div></div>
+  </div>
+  <div class="tear"></div>
+  <div class="ans">
+   <b>ANSWER KEY</b>
+   <p>Lightest and citrusy: Orange Blossom<br>Buttery and smooth, never crystallizes: Tupelo<br>Dark and bold: Saw Palmetto<br>Bright and fruity, but not flavored: Blackberry<br>Light and sweet with a peppery finish: Brazilian Pepper<br>Warm, sweet and floral: Wildflower</p>
+  </div>
+ </div>
+ <div class="flip">Answers are upside down, so nobody peeks by accident.</div>
+</div>
+
+<div class="board" id="e-board">
+ <div class="k">Buying for more than one?</div>
+ <h2>Pick your box.</h2>
+ <div class="items">
+  <div class="it"><div class="nm">Varietal Raw Honey Sampler<small>Six 2 oz. jars, the six above</small></div><div class="dots"></div><div class="pr">$35</div></div>
+  <div class="it"><div class="nm">Infused Raw Honey Sampler<small>Six 2 oz. jars, Lavender to Thai Chili</small></div><div class="dots"></div><div class="pr">$40</div></div>
+  <div class="it"><div class="nm">8 oz. Raw Honey Trio<small>Wildflower, Orange Blossom, Tupelo</small></div><div class="dots"></div><div class="pr">$39</div></div>
+  <div class="it"><div class="nm">Three Varietal Samplers<small>For the whole list</small></div><div class="dots"></div><div class="pr">$105<small>SHIPS FREE</small></div></div>
+ </div>
+ <div class="fn">Free shipping on every order over $88.</div>
+ <div class="cta"><a class="lnk" href="#">Shop samplers &amp; gifts →</a></div>
+</div>
+
+<div class="note" id="e-note">
+ <div class="ph"><img src="r/family-63ee51aa65.jpg" alt="Jake, Megan and Gator Mitchem"><div class="cap">JAKE, MEGAN &amp; GATOR</div></div>
+ <div>
+  <div class="k">A note from Jake</div>
+  <h2>Poured by me. Packed by Megan.</h2>
+  <p>We're a small family business, so every sampler gets filled to order. Give us a little time, especially this month.</p>
+  <p>If it has to arrive by a certain date, call us at 352-348-2276 before you order and we'll tell you honestly what we can do. Sending it straight to them? Put your gift message in the order notes and we'll handwrite it on a card, free.</p>
+  <div class="sig">Jake Mitchem<span>Owner &amp; Beekeeper</span></div>
+ </div>
+</div>
+
+<div class="fin" id="e-final">
+ <h2>Pure honey. Happy bees.</h2>
+ <p>Six jars from six places, in one box, for $35.</p>
+ <a class="lnk" href="#">Get the Varietal Sampler →</a>
+ <div class="mow">MOW LESS · PLANT MORE · DON'T SPRAY</div>
+</div>
+
+<div class="foot" id="e-foot"><img src="r/logo-861b5143ec.png" alt="Mitchem Bee Company">
+ <div class="fine">Mitchem Bee Company · 761 Carpenter Ave., Leesburg, FL 34748<br>Shop open Tue, Wed &amp; Fri, 9:30 to 5 · Saturdays at Brownwood Hometown Market, 9 to 1<br>You're getting this because you joined our email list at mitchembeecompany.com. <u>Unsubscribe</u></div>
+</div>
+</div></body></html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>25 minutes to Christmas morning – Wildgrain (concept)</title>
+<style>
+@font-face{font-family:'Wildgrain Chunky';src:url(r/wg-brand-WildgrainChunky-Regular-024d7ee4a9.woff2) format('woff2')}
+@font-face{font-family:'Wildgrain Pill';src:url(r/wg-brand-WildgrainPill-Regular-41107fd445.woff2) format('woff2')}
+@font-face{font-family:'Apercu';src:url(r/wg-brand-Apercu-Regular-3651767515.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Apercu';src:url(r/wg-brand-Apercu-Medium-33d778024c.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Apercu';src:url(r/wg-brand-Apercu-Bold-c6f04b4275.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Apercu';src:url(r/wg-brand-Apercu-Italic-fe1f90516a.woff2) format('woff2');font-weight:400;font-style:italic}
+:root{--coral:#ff6247;--slate:#466773;--pink:#ffb9ad;--cream:#fdf3eb;--cream2:#fffdf8;--ink:#353030;--gold:#f5c85c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e9e1d8;font-family:'Apercu',Helvetica,Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Apercu';font-weight:700;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--slate);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d7d3cc}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--coral);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Wildgrain Chunky';font-size:20px}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#7e7c7a;font-size:13px}.inbox .dt{color:#7e7c7a;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#464240}
+
+.mail{width:600px;background:var(--cream);overflow:hidden}
+.ch{font-family:'Wildgrain Chunky',Impact,sans-serif;font-weight:400}
+
+.top{padding:26px 0 0;text-align:center;color:var(--coral)}
+.top svg{display:block;margin:0 auto}
+.hero{text-align:center;padding:30px 44px 0}
+.pill{display:inline-block;background:var(--coral);color:#fff;font-family:'Wildgrain Pill',Impact,sans-serif;font-size:17px;line-height:20px;padding:9px 20px 8px;border-radius:30px;letter-spacing:.3px}
+.hero h1{margin-top:18px;font-size:46px;line-height:50px;color:var(--ink)}
+.hero h1 span{color:var(--coral)}
+.hero p{margin:16px auto 0;width:450px;font-size:17px;line-height:27px;color:var(--ink)}
+
+.step{display:flex;gap:26px;align-items:center;padding:44px 40px 0}
+.step.r{flex-direction:row-reverse}
+.step .ph{width:262px;height:318px;border-radius:28px;overflow:hidden;flex:none}
+.step .ph img{width:262px;height:318px;object-fit:cover;display:block}
+.step .t{flex:1}
+.time{font-size:98px;line-height:90px;color:var(--coral);letter-spacing:-1px}
+.bar{margin-top:14px;height:12px;border-radius:8px;background:var(--pink);overflow:hidden}
+.bar i{display:block;height:12px;border-radius:8px;background:var(--coral)}
+.step .cap{margin-top:16px;font-size:24px;line-height:28px;color:var(--ink)}
+.step p{margin-top:8px;font-size:16px;line-height:25px}
+
+.ding{position:relative;margin-top:48px;padding-bottom:40px}
+.ding img{display:block;width:600px;height:398px}
+.ding .over{position:relative;margin:-64px 40px 0;background:var(--cream2);border-radius:28px;padding:22px 28px 24px;box-shadow:0 10px 26px rgba(53,48,48,.10)}
+.ding .row{display:flex;align-items:flex-end;gap:18px}
+.ding .time{font-size:98px;line-height:84px}
+.ding .bar{margin-top:16px}
+.ding .cap{font-size:30px;line-height:32px;color:var(--ink);padding-bottom:6px}
+.ding p{margin-top:10px;font-size:16px;line-height:25px}
+
+.wave{display:block;width:600px;height:46px}
+.host{background:var(--slate);color:var(--cream2);padding:16px 44px 44px;text-align:center}
+.host .pill{background:var(--gold);color:var(--ink)}
+.host h2{margin-top:16px;font-size:40px;line-height:44px;color:var(--cream2)}
+.host img{display:block;width:520px;height:390px;border-radius:28px;margin:24px auto 0}
+.host p{margin:20px auto 0;width:470px;font-size:16px;line-height:26px}
+.host p b{font-weight:700;color:var(--gold)}
+.link{display:inline-block;margin-top:18px;font-family:'Wildgrain Chunky',Impact,sans-serif;font-size:24px;line-height:28px;text-decoration:underline;text-decoration-thickness:2.5px;text-underline-offset:6px}
+.host .link{color:var(--gold)}
+.host .alt{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,253,248,.25);font-size:15px;line-height:24px}
+.host .alt b{font-weight:700}
+
+.club{text-align:center;padding:18px 44px 40px}
+.club h2{font-size:40px;line-height:44px;color:var(--ink)}
+.club h2 span{color:var(--coral)}
+.club p{margin:16px auto 0;width:470px;font-size:16.5px;line-height:27px}
+.club .free{margin:24px auto 0;width:470px;display:flex;gap:16px;align-items:center;text-align:left;background:#fff;border-radius:24px;padding:16px 20px}
+.club .free .e{font-size:40px;line-height:40px}
+.club .free div.t{font-size:15.5px;line-height:23px}
+.club .free b{font-weight:700;color:var(--coral)}
+.club .link{color:var(--coral)}
+
+.proof{border-top:2px dashed var(--pink);margin:0 44px;padding:30px 0 34px;text-align:center}
+.proof .stars{font-size:22px;letter-spacing:4px;color:var(--gold)}
+.proof .n{margin-top:6px;font-size:34px;line-height:38px;color:var(--ink)}
+.proof .q{margin:14px auto 0;width:430px;font-style:italic;font-size:16px;line-height:26px}
+.proof .w{margin-top:6px;font-size:14px;color:var(--slate)}
+.proof .give{margin:22px auto 0;width:430px;font-size:14.5px;line-height:23px;color:var(--slate)}
+
+.foot{background:var(--coral);color:#fff;padding:26px 40px 26px;text-align:center}
+.foot .ch{font-size:24px;line-height:28px}
+.foot .fine{margin-top:10px;font-size:12px;line-height:19px;color:#fff4ef}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="top"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180" height="26" viewBox="0 0 1564.98 222.26">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 1324 0 L 1562.375 0 L 1562.375 221.523438 L 1324 221.523438 Z M 1324 0 "></path>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 2.585938 29 L 223 29 L 223 215 L 2.585938 215 Z M 2.585938 29 "></path>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 1496.152344 25.164062 C 1475.113281 27.628906 1454.574219 35.128906 1433.371094 48.089844 L 1410.140625 65.042969 L 1394.78125 80.675781 C 1387.335938 88.285156 1383.25 95.910156 1381.933594 104.667969 L 1368.269531 195.492188 L 1372.464844 197.105469 L 1380.847656 184.457031 C 1397.601562 153.632812 1413.089844 128.160156 1429.714844 104.117188 C 1447.105469 78.957031 1468.15625 55.84375 1497.957031 29.167969 L 1503.378906 24.316406 Z M 1484.929688 60.605469 C 1460.75 89.605469 1443.121094 112.902344 1427.660156 136.292969 L 1385.523438 200.011719 L 1390.554688 199.328125 C 1409.421875 196.753906 1424.582031 188.335938 1436.929688 180.441406 L 1450.21875 170.855469 L 1468.4375 153.046875 C 1480.597656 138.410156 1489.855469 123.578125 1496.871094 107.527344 C 1508.683594 80.523438 1515.738281 56.414062 1519.078125 31.664062 L 1520.003906 24.78125 Z M 1386.339844 221.523438 C 1382.28125 221.523438 1378.226562 221.3125 1374.308594 220.902344 C 1359.378906 219.335938 1348.335938 213.609375 1339.585938 202.871094 C 1322.421875 181.824219 1315.855469 138.597656 1342.007812 93.425781 L 1359.757812 62.761719 C 1370.023438 45.019531 1375.992188 25.355469 1378.007812 2.640625 C 1378.105469 2 1379.371094 0.308594 1380 -0.00390625 L 1380.011719 -0.00390625 C 1383.480469 -0.00390625 1389.371094 14.003906 1389.519531 27.789062 L 1386.191406 62.148438 L 1404.109375 45.328125 C 1422.371094 28.175781 1446.648438 15.636719 1474.328125 9.066406 C 1482.398438 7.148438 1490.652344 6.179688 1498.875 6.179688 C 1508.621094 6.179688 1518.441406 7.476562 1528.863281 10.152344 C 1532.621094 11.113281 1537.167969 13.566406 1537.535156 19.792969 C 1539.597656 54.746094 1527.308594 89.085938 1513.714844 120.988281 L 1511.332031 126.582031 L 1533.230469 116.183594 C 1538.664062 114.300781 1546.039062 113.074219 1552.265625 113.074219 C 1557.976562 113.074219 1561.058594 114.125 1562.035156 115.109375 C 1562.3125 115.386719 1562.375 115.59375 1562.375 115.820312 C 1562.285156 116.46875 1561.128906 118.234375 1560.550781 118.558594 C 1545.070312 125.757812 1532.105469 134.378906 1520.910156 144.902344 L 1509.976562 158.953125 C 1480.972656 196.378906 1431.289062 221.523438 1386.347656 221.523438 C 1386.339844 221.523438 1386.347656 221.523438 1386.339844 221.523438 "></path>
+</g>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 1305.21875 60.398438 C 1292.542969 60.222656 1282.414062 49.816406 1282.59375 37.15625 C 1282.765625 24.496094 1293.179688 14.371094 1305.847656 14.546875 C 1318.515625 14.71875 1328.652344 25.125 1328.472656 37.789062 C 1328.304688 50.449219 1317.886719 60.570312 1305.21875 60.398438 Z M 1336.175781 37.726562 C 1336.40625 20.957031 1322.992188 7.175781 1306.207031 6.945312 C 1289.421875 6.710938 1275.628906 20.121094 1275.398438 36.890625 C 1275.167969 53.664062 1288.585938 67.445312 1305.367188 67.675781 C 1322.152344 67.90625 1335.9375 54.5 1336.175781 37.726562 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 1302.4375 36.199219 L 1302.070312 28.828125 C 1304.503906 27.214844 1309.683594 27.996094 1310.023438 31.644531 C 1310.390625 35.65625 1305.835938 37.222656 1302.4375 36.199219 Z M 1318.535156 29.5 C 1317.996094 26.128906 1314.6875 20.640625 1309.835938 20.753906 L 1294.367188 21.121094 L 1294.304688 54.347656 C 1297.246094 54.65625 1300.007812 54.574219 1301.921875 54.15625 L 1303.015625 43.089844 L 1310.390625 54.179688 L 1318.636719 53.671875 L 1312.855469 41.410156 C 1317.179688 39.03125 1319.351562 34.664062 1318.535156 29.5 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 1254.757812 23.746094 L 1213.855469 26.078125 C 1208.332031 26.390625 1206.089844 30.125 1206.058594 35.355469 L 1205.878906 66.578125 L 1205.980469 92.035156 L 1198.765625 76.230469 L 1180.078125 31.242188 C 1179.269531 29.316406 1174.953125 26.832031 1172.78125 27.011719 L 1126.195312 30.835938 C 1121.0625 31.253906 1119.140625 36.171875 1119.089844 40.847656 L 1117.59375 208.617188 C 1117.5625 211.535156 1120.605469 215.023438 1123.40625 214.835938 L 1168.386719 211.8125 C 1170.828125 211.007812 1173.816406 208.203125 1173.886719 205.496094 L 1175.144531 154.476562 L 1204.265625 207.289062 C 1206.179688 210.765625 1209.945312 211.765625 1213.632812 211.671875 L 1254.746094 210.601562 C 1258.714844 210.5 1262.78125 208.960938 1262.789062 204.011719 L 1263.210938 33.34375 C 1263.21875 30.609375 1262.789062 27.539062 1261.394531 26.160156 C 1260.179688 24.960938 1256.742188 23.632812 1254.757812 23.746094 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 817.34375 91.898438 C 815.476562 101.777344 807.402344 107.375 797.957031 108.554688 L 798.253906 76.886719 C 803.871094 75.644531 809.109375 76.351562 813.652344 80.023438 C 816.433594 82.269531 818.167969 87.539062 817.34375 91.898438 Z M 849.289062 164.855469 L 838.027344 141.703125 C 845.542969 136.980469 853.628906 132.597656 859.75 126.507812 C 872.511719 113.804688 878.378906 97.300781 878.171875 79.621094 C 877.660156 35.449219 831.058594 21.75 791.382812 26.746094 L 752.304688 31.664062 C 745.0625 32.578125 741.78125 37.941406 741.726562 45.148438 L 740.753906 178.421875 L 740.117188 208.8125 C 740.074219 210.828125 740.898438 214.253906 742.191406 215.304688 C 743.324219 216.226562 746.476562 216.902344 748.171875 216.804688 L 784.636719 214.722656 C 790.003906 214.417969 792.585938 211.078125 792.8125 205.894531 L 794.351562 170.761719 L 812.246094 207.96875 C 813.683594 210.960938 816.117188 213.792969 819.652344 213.609375 L 864.257812 211.289062 C 867.988281 211.097656 868.753906 204.347656 867.414062 201.632812 L 849.289062 164.855469 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 666.609375 217.65625 C 687.222656 216.195312 705.351562 207.207031 717.324219 190.75 C 722.414062 183.753906 725.480469 175.628906 725.539062 166.707031 L 725.839844 119.386719 C 725.882812 112.851562 721.050781 109.410156 714.84375 109.433594 L 657.730469 109.664062 C 654.371094 109.679688 651.085938 112.574219 651.046875 115.957031 L 650.714844 145.425781 C 650.6875 147.761719 654.816406 149.351562 656.453125 149.316406 L 672.730469 148.96875 C 673.394531 152.941406 673.179688 156.804688 671.015625 158.773438 C 669.34375 160.292969 665.007812 161.488281 662.101562 161.171875 C 649.140625 159.769531 640.542969 148.625 638.523438 136.265625 C 635.492188 117.730469 642.320312 99.769531 657.824219 89.253906 C 667.285156 82.835938 678.742188 84.507812 686.136719 93.382812 C 688.0625 95.691406 693.753906 94.90625 695.914062 92.894531 L 722.179688 68.390625 C 725.910156 64.910156 724.9375 59.007812 722.4375 54.652344 C 700.679688 16.742188 646.773438 17.800781 613.054688 47.859375 C 601.175781 58.453125 591.8125 71.09375 585.84375 86.203125 C 573.570312 117.28125 575.644531 152.878906 593.800781 180.984375 C 609.828125 205.804688 637.757812 219.699219 666.609375 217.65625 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 495.816406 98.96875 C 503.800781 99.371094 510.222656 103.789062 513.589844 110.789062 C 518.363281 120.71875 518.578125 133.667969 512.539062 143.660156 C 508.484375 150.367188 501.457031 153.710938 494.390625 154.601562 Z M 440.257812 214.949219 C 454.769531 216.066406 468.460938 216.734375 483.691406 215.644531 C 508.816406 213.84375 532.371094 203.488281 549.207031 185.476562 C 578.675781 153.957031 581.554688 105.839844 557.464844 69.808594 C 542.804688 47.878906 519.820312 32.003906 492.917969 29.394531 C 477.621094 27.910156 462.726562 29.285156 447.714844 31.03125 C 442.601562 31.625 439.519531 35.863281 439.378906 40.984375 L 434.867188 206.429688 C 434.761719 210.203125 436.386719 214.648438 440.257812 214.949219 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 944.757812 141.457031 L 954.433594 113.070312 L 961.671875 141.535156 Z M 1004.820312 106.375 L 987.847656 33.710938 C 986.816406 29.292969 983.945312 25.589844 978.601562 26.003906 L 937.90625 29.171875 C 933.214844 29.535156 929.773438 31.871094 928.179688 36.339844 L 915.78125 71.171875 L 901.273438 114.875 L 882.664062 172.597656 L 872.117188 207.707031 C 871.183594 210.816406 874.140625 214.53125 877.277344 214.515625 L 905.527344 214.363281 L 920.925781 214.035156 C 923.414062 213.984375 926.652344 211.648438 927.53125 208.816406 L 934.121094 187.53125 L 968.355469 186.691406 L 972.222656 206.710938 C 973.304688 212.316406 976.390625 214.378906 982.097656 214.082031 L 1022.011719 212.023438 C 1025.09375 211.863281 1028.96875 209.171875 1028.082031 205.40625 L 1004.820312 106.375 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 324.730469 214.175781 L 356.53125 213.355469 L 410.773438 212.582031 C 414.878906 212.523438 417.457031 209.246094 417.527344 205.027344 L 418.230469 162.46875 C 418.292969 158.640625 415.554688 156.484375 411.875 156.523438 L 377.308594 156.890625 L 377.632812 34.328125 C 377.636719 31.898438 376.800781 28.503906 375.367188 27.570312 C 374.109375 26.753906 370.605469 25.699219 369.070312 25.832031 L 325.484375 29.660156 C 320.679688 30.082031 316.726562 33.894531 316.726562 38.945312 L 316.765625 208.1875 C 316.769531 211.699219 321.804688 214.25 324.730469 214.175781 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 238.824219 215.050781 L 289.316406 214.613281 C 292.667969 214.582031 295.9375 210.3125 295.957031 207.714844 L 296.175781 177.46875 L 296.238281 122.988281 L 297.195312 35.367188 C 297.226562 32.566406 296.105469 29.121094 294.28125 27.738281 C 292.886719 26.679688 289.371094 25.957031 287.277344 26.140625 L 243.894531 29.890625 C 240.484375 30.1875 234.304688 32.027344 234.226562 36.441406 L 233.089844 101.09375 L 232.757812 207.570312 C 232.746094 211.453125 234.066406 215.09375 238.824219 215.050781 "></path>
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 1091.988281 29.125 L 1047.089844 31.535156 C 1044.179688 31.691406 1041.269531 35.746094 1041.21875 38.503906 L 1039.941406 110.546875 L 1039.515625 210.710938 C 1039.503906 212.550781 1043.3125 215.730469 1045.144531 215.6875 L 1093.074219 214.535156 C 1097.09375 214.4375 1099.335938 209.695312 1099.363281 206.65625 L 1099.824219 168.007812 L 1099.921875 129.074219 L 1100.082031 34.722656 C 1100.09375 31.703125 1094.511719 28.988281 1091.988281 29.125 "></path>
+<g clip-path="url(#clip-1)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 49.144531 213.039062 L 83.488281 212.960938 C 88.050781 212.984375 90.441406 210.246094 91.925781 206.398438 L 110.03125 159.410156 L 123.246094 207.902344 C 123.71875 209.828125 126.644531 213.761719 128.859375 213.777344 L 160.128906 214.003906 C 163.335938 214.027344 168.589844 213.601562 169.804688 209.792969 L 201.835938 109.203125 L 221.78125 42.128906 C 223.011719 37.996094 222.339844 30.527344 216.8125 30.492188 L 167.554688 30.160156 C 162.929688 30.128906 159.914062 33.0625 158.730469 37.359375 L 147.535156 78.054688 L 137.496094 35.109375 C 136.964844 32.832031 134.367188 30.539062 132.167969 29.65625 L 98.347656 30.617188 C 95.226562 31.050781 91.648438 32.902344 90.671875 36.007812 C 86.144531 50.4375 82.582031 63.589844 76.984375 78.632812 L 66.339844 36.179688 C 65.453125 32.636719 62.875 28.917969 58.617188 29.273438 L 8.246094 33.5 C 5.265625 33.75 1.890625 37.417969 2.710938 40.914062 L 41.148438 204.800781 C 42.371094 210.015625 42.84375 213.054688 49.144531 213.039062 "></path>
+</g>
+</svg></div>
+
+<div class="hero">
+ <span class="pill">Christmas morning</span>
+ <h1 class="ch">Breakfast is<br><span>25 minutes</span> away.</h1>
+ <p>No 5 a.m. alarm, no flour on the ceiling. Most Wildgrain breads and pastries bake straight from frozen in 25 minutes or less, with no thawing. Here’s how the morning goes.</p>
+</div>
+
+<div class="step">
+ <div class="ph"><img src="r/box-3d69b7728b.jpg" alt="A Wildgrain box full of breads and pastries"></div>
+ <div class="t">
+  <div class="time ch">25:00</div>
+  <div class="bar"><i style="width:4%"></i></div>
+  <div class="cap ch">Freezer to tray.</div>
+  <p>Grab what you want from the box, put it on a tray, slide it in. That’s the whole recipe.</p>
+ </div>
+</div>
+
+<div class="step r">
+ <div class="ph"><img src="r/rolls-74bceee71a.jpg" alt="Cinnamon rolls baking in a tray"></div>
+ <div class="t">
+  <div class="time ch">12:00</div>
+  <div class="bar"><i style="width:52%"></i></div>
+  <div class="cap ch">Halfway there.</div>
+  <p>The cinnamon rolls start doing their thing, and the whole house smells like a bakery. Someone wanders in asking “what’s that?”</p>
+ </div>
+</div>
+
+<div class="ding">
+ <img src="r/morning-55ac6db426.jpg" alt="Warm chocolate croissants in a basket, a small hand reaching for one">
+ <div class="over">
+  <div class="row"><div class="time ch">00:00</div><div class="cap ch">Ding.</div></div>
+  <div class="bar"><i style="width:100%"></i></div>
+  <p>Warm, flaky, bakery-good croissants, and every little hand in the house already reaching for one.</p>
+ </div>
+</div>
+
+<svg class="wave" viewBox="0 0 600 46" preserveAspectRatio="none"><path d="M0,26 C120,2 230,2 330,20 C430,38 520,40 600,18 L600,46 L0,46 Z" fill="#466773"></path></svg>
+<div class="host" id="e-host">
+ <span class="pill">Hosting this year?</span>
+ <h2 class="ch">The whole spread,<br>still 25 minutes.</h2>
+ <img src="r/host-8d31f5b170.jpg" alt="The Holiday Host Box spread on a festive table">
+ <p>The <b>Holiday Host Box</b> brings Giant Ginger Molasses Cookies, Giant Snickerdoodle Cookies, Tear &amp; Share Cranberry Pecan Rolls, Maine Blueberry Biscuits and Sourdough Harvest Bread. Bakery-quality treats in 25 minutes or less, for <b>$99</b>.</p>
+ <a class="link">Get the Holiday Host Box</a>
+ <div class="alt">Giving instead of hosting? Send the <b>Holiday Favorites Gift Box</b> ($99), or an <b>e-gift card</b> that lands in their inbox instantly.</div>
+</div>
+<svg class="wave" viewBox="0 0 600 46" preserveAspectRatio="none" style="background:#fdf3eb"><path d="M0,0 L600,0 L600,22 C520,44 430,42 330,26 C230,8 120,8 0,30 Z" fill="#466773"></path></svg>
+
+<div class="club" id="e-club">
+ <h2 class="ch">Then make it <span>every</span> morning.</h2>
+ <p>Pick any 6 artisan breads, pastries and pastas from small independent bakeries. One price, delivered monthly, free shipping always. Pause or cancel anytime.</p>
+ <div class="free"><div class="e">🥐</div><div class="t"><b>Free croissants for life</b> when you sign up: 4 sourdough croissants in every delivery, a $144 yearly value.</div></div>
+ <a class="link">Build your box</a>
+</div>
+
+<div class="proof">
+ <div class="stars">★★★★★</div>
+ <div class="n ch">40,000+ five-star reviews</div>
+ <div class="q">“We love Wildgrain! Our family has been subscribing for a few years now and each and every box is amazing.”</div>
+ <div class="w">Amy C.</div>
+ <div class="give">And for every order, 2 meals are donated to a food security nonprofit of your choice, at no extra cost.</div>
+</div>
+
+<div class="foot">
+ <div class="ch">Delivered frozen, served warm.</div>
+ <div class="fine">Wildgrain · Bread, pasta, pastry<br>Unsubscribe · Update preferences</div>
+</div>
+</div></body></html>

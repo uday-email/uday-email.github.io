@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Your winter day, on Ayurveda's clock – Elemental Wellness Shop (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Fahkwang:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111111;--black:#000000;--cream:#fff9ee;--green:#487836;--border:#e8e8e1;--dim:#f5f5f5;--dim2:#fafafa;--price:#1c1d1d;--btn2:#2b2b2b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f2f2f2;font-family:'Fahkwang',Georgia,serif;color:#000;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-size:11px;font-weight:600;letter-spacing:2.6px;text-transform:uppercase;color:#111;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid var(--border)}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--green);color:#fff;font-weight:600;font-size:18px;display:flex;align-items:center;justify-content:center}
+.inbox .m{flex:1;font-size:14px;line-height:20px}
+.inbox .s{font-weight:600}.inbox .pv{color:#2b2b2b;font-size:13px}.inbox .dt{color:#2b2b2b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#111}
+.mail{width:600px;background:#fff;overflow:hidden}
+.bar{background:var(--green);color:#fff;font-size:13px;letter-spacing:.5px;text-align:center;padding:11px 10px}
+.head{padding:26px 0 22px;text-align:center;border-bottom:1px solid var(--border)}
+.head img{width:190px;display:block;margin:0 auto}
+.hero{background:var(--cream);padding:40px 44px 10px;text-align:center}
+.k{font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-weight:400;font-size:40px;line-height:48px;margin-top:14px}
+.hero p{font-size:16.5px;line-height:28px;margin-top:16px;color:#111}
+.hero img{display:block;width:600px;height:620px;margin:16px -44px 0}
+.offer{background:var(--cream);padding:4px 44px 40px;text-align:center}
+.offer .o{font-size:15px;line-height:24px}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:17px 30px;text-decoration:none;margin-top:16px}
+.btn.w{background:#fff;color:var(--ink)}
+.g{font-size:13px;color:#2b2b2b;margin-top:12px}
+
+.stop{position:relative;padding:40px 36px 40px 104px}
+.stop .rail{position:absolute;left:0;top:0;bottom:0;width:104px}
+.stop .rail:before{content:"";position:absolute;left:52px;top:0;bottom:0;width:1px;background:currentColor;opacity:.35}
+.stop .dot{position:absolute;left:45px;top:52px;width:15px;height:15px;border-radius:50%;background:currentColor}
+.stop .tm{position:absolute;left:0;width:104px;top:78px;text-align:center;font-weight:600;font-size:21px;line-height:24px;background:inherit;padding:6px 0}
+.morning{background:var(--cream)} .noon{background:#fff} .after{background:var(--dim)} .night{background:var(--ink);color:#fff}
+.row{display:flex;gap:22px;align-items:flex-start}
+.ph img{display:block;width:196px;height:245px;object-fit:cover}
+.tx{flex:1}
+.dz{font-size:11px;font-weight:600;letter-spacing:2.4px}
+.ld{font-size:18px;line-height:27px;margin-top:10px}
+.nm{font-size:22px;font-weight:600;margin-top:18px;padding-top:14px;border-top:1px solid var(--border)}
+.night .nm{border-top-color:var(--btn2)}
+.ds{font-size:14.5px;line-height:23px;margin-top:6px}
+.add{display:inline-block;margin-top:12px;font-weight:600;font-size:14px;color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+
+.bed{background:var(--ink);color:#fff;padding:0 36px 44px 104px;position:relative}
+.bed .rail{position:absolute;left:0;top:0;bottom:0;width:104px}
+.bed .rail:before{content:"";position:absolute;left:52px;top:0;height:40px;width:1px;background:#fff;opacity:.35}
+.bed .dot{position:absolute;left:45px;top:40px;width:15px;height:15px;border-radius:50%;border:2px solid #fff}
+.bed .tm{position:absolute;left:0;width:104px;top:64px;text-align:center;font-weight:600;font-size:21px;line-height:24px}
+.bedrow{display:flex;gap:20px;align-items:center;border-top:1px solid var(--btn2);padding-top:34px}
+.bedrow img{width:180px;height:135px;object-fit:cover;display:block}
+.bedrow .t{font-size:14.5px;line-height:23px}
+.bedrow .t b{display:block;font-size:19px;font-weight:600;margin-bottom:4px}
+
+.why{display:flex;gap:26px;align-items:center;padding:44px 40px;background:#fff}
+.why img{width:220px;height:271px;object-fit:cover;display:block;flex:none}
+.why h2{font-weight:400;font-size:30px;line-height:36px;margin-top:10px}
+.why p{font-size:15px;line-height:25px;margin-top:12px}
+.why .stars{font-size:13px;font-weight:600;letter-spacing:1px;margin-top:14px}
+.why .cap{font-size:11px;letter-spacing:1.6px;color:#2b2b2b;margin-top:8px}
+
+.fin{background:var(--ink);color:#fff;text-align:center;padding:46px 44px 46px}
+.fin h2{font-weight:400;font-size:32px;line-height:40px}
+.fin p{font-size:15px;line-height:24px;margin-top:10px}
+.fin .g{color:#f5f5f5}
+.foot{padding:28px 40px 30px;text-align:center}
+.foot img{width:150px;display:block;margin:0 auto}
+.foot .fine{font-size:12px;line-height:19px;color:#2b2b2b;margin-top:14px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="bar" id="e-bar">Free shipping on all orders over $50 (USA ONLY)</div>
+<div class="head" id="e-head"><img src="r/logo-e87f1ce8cd.png" alt="Elemental Wellness Shop"></div>
+
+<div id="e-hero">
+ <div class="hero"><div class="k">Ayurveda's clock, for winter</div>
+  <h1>Your day already<br>has a rhythm.</h1>
+  <p>Ayurveda splits the day into kapha, pitta and vata hours, and each one asks for something different. Here's a winter day built on that, with one small ritual for each part.</p>
+  <img src="r/dial-8d98c33e8a.jpg" alt="A 24-hour Ayurvedic clock with Vital Chai at 7 AM, Agni Digest at noon, Chill Out tea at 3 PM and Golden Nectar at 8 PM"></div>
+ <div class="offer"><div class="o">The whole day is four jars, $81, and it ships free.</div>
+  <a class="btn" href="#">Build your winter day</a>
+  <div class="g">Free shipping on orders over $50 (USA) · 30-day money-back guarantee</div></div>
+</div>
+
+<div id="e-day"><div class="stop morning"><div class="rail"><div class="dot"></div><div class="tm">7 AM</div></div><div class="row"><div class="ph"><img src="r/s_chai-726abc899d.jpg" alt="Vital Chai"></div><div class="tx"><div class="dz">KAPHA HOURS · 6 TO 10</div><p class="ld">Ayurveda says mornings run heavy and slow. Start with something warm and spiced.</p><div class="nm">Vital Chai</div><p class="ds">Cacao, chai spices, cordyceps and reishi. Energy without the jitters or the crash of coffee. About 42 servings a jar.</p><a class="add" href="#">Add to your day · $24</a></div></div></div><div class="stop noon"><div class="rail"><div class="dot"></div><div class="tm">NOON</div></div><div class="row flip"><div class="tx"><div class="dz">PITTA HOURS · 10 TO 2</div><p class="ld">Your digestive fire, agni, is strongest now. Make lunch the big meal of the day, then follow it with a cup.</p><div class="nm">Agni Digest Tea</div><p class="ds">Fennel, cumin, coriander, ginger, cinnamon, licorice root and cardamom, for after meals.</p><a class="add" href="#">Add to your day · $16.50</a></div><div class="ph"><img src="r/s_agni-16c79067ec.jpg" alt="Agni Digest Tea"></div></div></div><div class="stop after"><div class="rail"><div class="dot"></div><div class="tm">3 PM</div></div><div class="row"><div class="ph"><img src="r/s_chill-687a90c956.jpg" alt="Chill Out Tea"></div><div class="tx"><div class="dz">VATA HOURS · 2 TO 6</div><p class="ld">Late afternoon gets airy and scattered. It's when the mind races. Slow it down.</p><div class="nm">Chill Out Tea</div><p class="ds">Our calming loose leaf blend, made for stressful days and winding down.</p><a class="add" href="#">Add to your day · $16.50</a></div></div></div><div class="stop night"><div class="rail"><div class="dot"></div><div class="tm">8 PM</div></div><div class="row flip"><div class="tx"><div class="dz">KAPHA HOURS · 6 TO 10</div><p class="ld">The evening slows back down. Go with it.</p><div class="nm">Golden Nectar</div><p class="ds">Turmeric, ashwagandha, mushrooms and warming spices. Caffeine-free. Add milk, stir, and exhale.</p><a class="add" href="#">Add to your day · $24</a></div><div class="ph"><img src="r/s_golden-bccb69401a.jpg" alt="Golden Nectar"></div></div></div></div>
+
+<div class="bed" id="e-bed"><div class="rail"><div class="dot"></div><div class="tm">9:30</div></div>
+ <div class="bedrow"><img src="r/s_tallow-f6e913de22.jpg" alt="Whipped Tallow Balm"><div class="t"><b>Before bed: Whipped Tallow Balm</b>Winter air dries everything out. Head-to-toe moisture, rich in vitamins A, D, E and K. From $11.99.<br><a class="add" href="#">Add to your night</a></div></div>
+</div>
+
+<div class="why" id="e-why">
+ <div><img src="r/rebecca-1a1d90e399.jpg" alt="Rebecca Paisley, founder"><div class="cap">REBECCA PAISLEY, FOUNDER</div></div>
+ <div><div class="k">Every ingredient earns its place</div>
+  <h2>Made by an Ayurvedic practitioner.</h2>
+  <p>Rebecca holds a Master's in Ayurveda and Integrative Medicine. She formulates every product in small batches, and every jar is hand-poured and labeled in Colorado.</p>
+  <div class="stars">★★★★★ 4.85 FROM 1,071 REVIEWS</div></div>
+</div>
+
+<div class="fin" id="e-final">
+ <h2>Pick one hour<br>and start there.</h2>
+ <p>Or take the whole day: Vital Chai, Agni Digest, Chill Out and Golden Nectar, $81, shipped free.</p>
+ <a class="btn w" href="#">Build your winter day</a>
+ <div class="g">30-day money-back guarantee. Love it or it's on us.</div>
+</div>
+
+<div class="foot" id="e-foot"><img src="r/logo-e87f1ce8cd.png" alt="Elemental Wellness Shop">
+ <div class="fine">Elemental Wellness Shop · Hand-poured in Rifle, Colorado · hello@elementalwellnessshop.com<br>You're getting this because you joined our list at elementalwellnessshop.com. <u>Unsubscribe</u></div>
+</div>
+</div></body></html>

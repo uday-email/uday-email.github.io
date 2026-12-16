@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Tired all day, wired all night – Loose Leaf Tea Market (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Nexa';src:url(r/Nexa-Heavy-6cbf4773aa.woff2) format('woff2');font-weight:800;font-style:normal}
+:root{--green:#78b800;--ink:#1a1b18;--text:#212326;--cream:#f0efe4;--lime:#eaffc2;--lime2:#cfe89c;--white:#ffffff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#dcdbcf;font-family:'Lato',Arial,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Nexa';font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#4d5a1f;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #cfcdbf}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;background:#fff;border:1px solid #ddd}
+.inbox .av img{width:40px;height:40px;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#4b4b44}
+
+.mail{width:600px;background:var(--white);overflow:hidden}
+.nx{font-family:'Nexa';font-weight:800}
+
+/* HERO: the email split in two */
+.hero{position:relative;height:700px;overflow:hidden}
+.hero .day{position:absolute;left:0;top:0;width:300px;height:700px;background:var(--lime)}
+.hero .night{position:absolute;left:300px;top:0;width:300px;height:700px;background:var(--ink)}
+.hero .logo{position:absolute;left:262px;top:22px;width:76px;height:76px;display:block}
+.hero .ban{position:absolute;top:34px;font-family:'Nexa';font-size:10px;letter-spacing:1.6px;text-transform:uppercase}
+.hero .ban.l{left:26px;color:var(--ink)}
+.hero .ban.r{right:26px;color:var(--lime2);text-align:right}
+.hero h1{position:absolute;top:124px;font-size:42px;line-height:46px;text-transform:uppercase}
+.hero h1.l{left:26px;color:var(--ink)}
+.hero h1.r{right:24px;color:var(--white);text-align:right}
+.hero h1 span{color:var(--green)}
+.hero .sub{position:absolute;top:236px;font-size:15px;line-height:22px;width:230px}
+.hero .sub.l{left:26px;color:var(--text)}
+.hero .sub.r{right:24px;color:#e7e6dc;text-align:right}
+.hero img.am{position:absolute;left:84px;top:326px;width:214px;transform:rotate(-7deg);filter:drop-shadow(0 18px 18px rgba(26,27,24,.28))}
+.hero img.pm{position:absolute;left:292px;top:316px;width:214px;transform:rotate(6deg);filter:drop-shadow(0 18px 22px rgba(0,0,0,.55))}
+
+/* LANES */
+.lanes{display:flex}
+.lane{width:300px;padding:6px 26px 34px;display:flex;flex-direction:column}
+.lane.d{background:var(--lime);color:var(--text)}
+.lane.n{background:var(--ink);color:#e7e6dc;text-align:right}
+.tag{font-family:'Nexa';font-size:22px;line-height:26px;letter-spacing:1.6px}
+.d .tag{color:var(--green)}
+.n .tag{color:var(--lime2)}
+.when{font-size:14px;margin-top:4px}
+.lane .ph{margin-top:18px;width:248px;height:280px;overflow:hidden}
+.lane .ph img{width:248px;height:280px;object-fit:cover;display:block}
+.d .ph{border-radius:0 124px 0 0}
+.n .ph{border-radius:124px 0 0 0}
+.taste{font-style:italic;font-size:24px;line-height:31px;margin-top:20px}
+.d .taste{color:var(--ink)}
+.n .taste{color:var(--white)}
+.lane p{font-size:15.5px;line-height:25px;margin-top:10px}
+.herbs{margin-top:16px;font-size:13.5px;line-height:21px}
+.herbs b{display:block;font-family:'Nexa';font-weight:800;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;margin-bottom:4px}
+.d .herbs b{color:var(--green)}
+.n .herbs b{color:var(--lime2)}
+.cups{margin-top:auto;padding-top:22px;font-family:'Nexa';font-size:64px;line-height:60px}
+.d .cups{color:var(--ink)}
+.n .cups{color:var(--white)}
+.cups span{display:block;font-size:14px;line-height:18px;letter-spacing:2px;text-transform:uppercase;margin-top:6px}
+.d .cups span{color:var(--green)}
+.n .cups span{color:var(--lime2)}
+
+/* the two halves meet */
+.meet{position:relative;background:var(--white);text-align:center;padding:0 40px 40px}
+.meet .seam{position:absolute;left:0;top:0;width:600px;height:56px;display:flex}
+.meet .seam div{flex:1}
+.meet .plus{position:relative;width:76px;height:76px;margin:0 auto;top:-38px;border-radius:50%;background:var(--green);color:#fff;font-family:'Nexa';font-size:40px;line-height:78px}
+.meet h2{font-size:34px;line-height:40px;color:var(--ink);text-transform:uppercase;margin-top:-14px}
+.meet p{font-size:16.5px;line-height:27px;max-width:430px;margin:12px auto 0}
+.meet p b{font-weight:700;color:var(--ink)}
+
+.lock{position:relative}
+.lock{background:var(--ink);padding:40px 40px 30px}
+.lock img{display:block;width:520px;height:330px;object-fit:cover;object-position:50% 55%;border-radius:260px 260px 0 0}
+.lock .t{color:#e7e6dc;text-align:center;padding:28px 10px 34px;border-bottom:1px solid #3a3b37}
+.lock .k{font-family:'Nexa';font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--lime2)}
+.lock h3{font-family:'Nexa';font-size:32px;line-height:38px;color:var(--white);text-transform:uppercase;margin-top:8px}
+.lock p{font-size:16px;line-height:26px;margin-top:12px}
+.lock .pr{display:flex;justify-content:center;gap:34px;margin-top:20px}
+.lock .pr div{font-size:13px;line-height:19px;color:#cfcec3}
+.lock .pr b{display:block;font-family:'Nexa';font-weight:800;font-size:34px;line-height:38px;color:var(--white)}
+.lock .pr .s b{color:var(--green)}
+.lock a{display:inline-block;margin-top:22px;font-family:'Nexa';font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--white);text-decoration:none;border-bottom:3px solid var(--green);padding-bottom:4px}
+
+.kita{display:flex;align-items:center;justify-content:center;gap:18px;padding:0 44px 34px;background:var(--ink)}
+.kita img.p{width:76px;height:76px;border-radius:50%;display:block;flex:none}
+.kita .q{font-size:17px;line-height:26px;color:var(--white)}
+.kita .s{display:flex;align-items:center;gap:10px;margin-top:4px}
+.kita .s img{width:74px;display:block}
+.kita .s span{font-size:13px;color:var(--lime2)}
+
+.foot{background:var(--ink);color:#cfcec3;text-align:center;padding:22px 44px 22px;border-top:1px solid #3a3b37}
+.foot .tl{font-family:'Nexa';font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--green)}
+.foot p{font-size:11.5px;line-height:18px;margin-top:9px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="hero" id="e-hero">
+ <div class="day"></div><div class="night"></div>
+ <div class="ban l">Prices go up Jan 1</div>
+ <div class="ban r">Lock in 2026 prices</div>
+ <img class="logo" src="r/logo-ad344758d3.png" alt="Loose Leaf Tea Market">
+ <h1 class="nx l">Tired<br>all <span>day,</span></h1>
+ <h1 class="nx r">Wired<br>all night?</h1>
+ <div class="sub l">Dragging through the day.</div>
+ <div class="sub r">Tossing and turning at night.</div>
+ <img class="am" src="r/day-4062b4fced.webp" alt="Cortisol Daytime Tea">
+ <img class="pm" src="r/eve-683ab8be93.webp" alt="Cortisol Evening Tea">
+</div>
+
+<div class="lanes" id="e-lanes">
+ <div class="lane d">
+  <div class="tag">CORTISOL AM</div>
+  <div class="when">Morning &amp; afternoon</div>
+  <div class="ph"><img src="r/day_photo-f765f80f2e.jpg" alt="Cortisol Daytime Tea over ice"></div>
+  <div class="taste">Light, refreshing and lemony.</div>
+  <p>Takes the edge off without knocking you out. Caffeine-free, and good hot or over ice.</p>
+  <div class="herbs"><b>In the pouch</b>Rooibos, tulsi, lemon verbena, calendula, rose petals, lavender, hibiscus, rosehips, elderberries</div>
+  <div class="cups">30<span>cups</span></div>
+ </div>
+ <div class="lane n">
+  <div class="tag">CORTISOL PM</div>
+  <div class="when">End of the day</div>
+  <div class="ph"><img src="r/night_photo-551ce3e656.jpg" alt="Cortisol Evening Tea in a glass teapot"></div>
+  <div class="taste">Fresh, green and grassy.</div>
+  <p>A cozy mug to help you relax, unwind and get ready for sleep.</p>
+  <div class="herbs"><b>In the pouch</b>Nettle leaf, ashwagandha, oatstraw, dandelion root, skullcap leaf</div>
+  <div class="cups">30<span>cups</span></div>
+ </div>
+</div>
+
+<div class="meet" id="e-meet">
+ <div class="seam"><div style="background:#eaffc2"></div><div style="background:#1a1b18"></div></div>
+ <div class="plus">+</div>
+ <h2 class="nx">One bundle. Both halves.</h2>
+ <p>Put them together and you've got the <b>Cortisol Tea Bundle</b>: 60 cups of organic, caffeine-free tea for <b>$43.99</b>, shipped free. That's a cup for every day and a cup for every night, for a month.</p>
+</div>
+
+<div class="lock" id="e-lock">
+ <img src="r/santa-38006e54b4.jpg" alt="Cortisol Daytime Tea in a Santa hat">
+ <div class="t">
+  <div class="k">Prices go up January 1</div>
+  <h3>Lock in 2026 prices</h3>
+  <p>Order before the new year at today's price. Subscribe, and it stays locked in.</p>
+  <div class="pr"><div><b>$43.99</b>one bundle</div><div class="s"><b>$37.39</b>subscribe &amp; save 15%</div></div>
+  <a href="#">Lock in my price</a>
+ </div>
+</div>
+
+<div class="kita" id="e-kita">
+ <img class="p" src="r/kita-a062058c1a.jpg" alt="Kita Centella">
+ <div><div class="q">"Have faith and drink your tea. It works."</div><div class="s"><img src="r/sig_white-fc7bca9f6e.png" alt="Kita"><span>Kita Centella, herbalist &amp; founder</span></div></div>
+</div>
+
+<div class="foot" id="e-foot">
+ <div class="tl">Small batches, packed fresh in Phoenix, Arizona</div>
+ <p>This product has not been evaluated by the FDA and is not intended to diagnose or cure a medical issue. If you're pregnant, nursing, on medication or under a doctor's care, talk to your health care provider before using.<br>You're getting this because you signed up at looseleafteamarket.com. <u>Unsubscribe</u></p>
+</div>
+</div></body></html>

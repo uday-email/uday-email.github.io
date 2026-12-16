@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Hey, soup weather! – Heyday Canning Co. (concept)</title>
+<style>
+@font-face{font-family:'HeydaySans';src:url(r/HeydaySans-Regular-3da5a54197.otf) format('opentype')}
+@font-face{font-family:'GT America Compressed';src:url(r/GT-America-Compressed-Black-8fe1909458.woff2) format('woff2');font-weight:900}
+@font-face{font-family:'GT America Expanded';src:url(r/GT-America-Expanded-Black-4cc6ec9f81.woff2) format('woff2');font-weight:900}
+@font-face{font-family:'GT Alpina';src:url(r/GT-Alpina-Standard-Regular-fc17350e19.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'GT Alpina';src:url(r/GT-Alpina-Standard-Bold-dd31bc4716.woff2) format('woff2');font-weight:700}
+:root{--olive:#47510b;--cream:#fdf9da;--yellow:#fff24d;--orange:#ff5b03;--red:#b20305}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'GT Alpina',Georgia,serif;color:var(--olive);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--olive);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:28px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;position:relative;overflow:hidden;background:var(--cream)}
+.scene{position:relative;width:600px;height:3780px}
+.scene>*{position:absolute}
+.hs{font-family:'HeydaySans',Arial Black,sans-serif;color:var(--olive);text-transform:uppercase}
+.bar{display:inline;background:var(--yellow);padding:6px 12px 0;line-height:1.08;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ap{font-family:'GT America Compressed';font-weight:900}
+.cx{font-family:'GT America Expanded';font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+.cc{font-family:'GT America Compressed';font-weight:900;text-transform:uppercase}
+
+.logo{left:0;right:0;top:30px;text-align:center}
+.logo img{width:150px;height:auto;display:block;margin:0 auto}
+.hero{left:30px;top:128px;font-size:96px}
+.hero{line-height:1.04}
+.can1{left:386px;top:116px;width:150px;transform:rotate(9deg);filter:drop-shadow(0 16px 14px rgba(71,81,11,.25))}
+.can2{left:458px;top:200px;width:142px;transform:rotate(-6deg);filter:drop-shadow(0 16px 14px rgba(71,81,11,.25))}
+.intro{left:34px;width:520px;top:468px;font-size:18px;line-height:28px}
+
+.ph{left:0;width:600px;height:auto;display:block}
+.tag{width:262px}
+.tag .hs{font-size:33px;line-height:1.12;transform:rotate(-3deg);transform-origin:left bottom;margin-left:-6px}
+.tag .bar{padding:6px 10px 1px}
+.badge{margin-top:6px;background:var(--cream);border:3px solid var(--olive);border-radius:22px;padding:14px 16px 15px;box-shadow:0 0 0 5px var(--cream),0 10px 22px rgba(40,30,0,.28)}
+.badge .cx{font-size:9.5px;color:var(--orange)}
+.badge .cc{font-size:40px;line-height:38px;margin-top:4px;color:var(--olive)}
+.badge p{margin-top:6px;font-size:14px;line-height:19px}
+
+.bean{width:70px}
+.offer{left:0;right:0;top:2808px;text-align:center;font-size:60px}
+.offer .bar{margin:0 4px 8px}
+.pack{left:40px;top:2962px;width:520px;height:auto;border-radius:24px}
+.otext{left:50px;width:500px;top:3368px;text-align:center}
+.otext h3{font-size:38px;line-height:38px}
+.otext p{margin-top:8px;font-size:17px;line-height:26px}
+.otext .cta{display:inline-block;margin-top:14px;font-size:13px;color:var(--orange);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.otext .alt{margin-top:22px;font-size:15.5px;line-height:24px}
+.otext .alt a{color:var(--orange);font-family:'GT America Expanded';font-weight:900;font-size:11px;letter-spacing:.08em;text-transform:uppercase;text-decoration:underline;text-underline-offset:5px}
+.otext .where{margin-top:14px;font-size:14px;font-style:italic}
+.sign{left:0;right:0;top:3660px;text-align:center;font-size:46px}
+.sign p{margin-top:8px;font-size:15px}
+
+.foot{background:var(--olive);color:var(--cream);text-align:center;padding:26px 40px 22px;font-size:13px;line-height:22px}
+.foot img{width:112px;height:auto;display:block;margin:0 auto 12px}
+.foot span{opacity:.85;font-size:12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="scene">
+  <div class="logo"><img src="r/logo-f7dace5100.png" alt="Heyday Canning Co."></div>
+  <img class="can1" src="r/can_lentil-stew-6470aab9a4.webp" alt="Golden Butternut Lentil Stew">
+  <img class="can2" src="r/can_sweet-potato-chili-3070c47a07.webp" alt="Fire-Roasted Sweet Potato Chili">
+  <div class="hero hs"><span class="bar">Hey,</span><br><span class="bar">soup</span><br><span class="bar">weather!</span></div>
+  <div class="intro">It's dark by five and cold enough to see your breath. Nobody wants a big cooking project tonight. So here are four bowls that only need a pot and a spoon.</div>
+
+  <img class="ph" style="top:560px" src="r/lasagna-4488d51eb8.jpg" alt="Tomato Ricotta Lasagna Soup in a yellow bowl">
+  <img class="ph" style="top:1120px" src="r/pozole-772558f7ce.jpg" alt="Cilantro Lime Pozole Verde">
+  <img class="ph" style="top:1680px" src="r/lentil-149a13007b.jpg" alt="Golden Butternut Lentil Stew">
+  <img class="ph" style="top:2222px" src="r/chili-d4b600c245.jpg" alt="Fire-Roasted Sweet Potato Chili">
+
+  <div class="tag" style="left:318px;top:858px"><div class="hs"><span class="bar">Hey, lasagna night!</span></div><div class="badge"><div class="cx">New · Tomato Ricotta</div><div class="cc">Lasagna Soup</div><p>All the saucy, cheesy goodness of baked lasagna. No assembly required.</p></div></div>
+
+  <div class="tag" style="left:322px;top:1236px"><div class="hs"><span class="bar">Hey, something<br>green!</span></div><div class="badge"><div class="cx">New · Cilantro Lime</div><div class="cc">Pozole Verde</div><p>Hominy, tomatillos, fire-roasted poblanos, fresh cilantro and a bright squeeze of lime.</p></div></div>
+
+  <div class="tag" style="left:318px;top:1936px"><div class="hs"><span class="bar">Hey, hug in a bowl!</span></div><div class="badge"><div class="cx">Golden Butternut</div><div class="cc">Lentil Stew</div><p>Tender lentils, Diaspora Co. spices, sweet coconut milk and golden butternut squash.</p></div></div>
+
+  <div class="tag" style="left:20px;top:2482px"><div class="hs"><span class="bar">Hey, campfire night!</span></div><div class="badge"><div class="cx">Fire-Roasted</div><div class="cc">Sweet Potato Chili</div><p>A roasty toasty veggie chili that tastes like it was cooked over a campfire.</p></div></div>
+
+  <div class="offer hs"><span class="bar">Hey, dinner<span class="ap">’</span>s</span><br><span class="bar">almost ready!</span></div>
+  <img class="pack" src="r/pack-9b3c59d459.jpg" alt="Soup, Stew and Chili Best Sellers pack">
+  <div class="otext"><h3 class="cc">Soup, Stew &amp; Chili Best Sellers</h3><p>One can of each of the four bowls above, $24. Stock the pantry for the next cold night.</p><a class="cta cx">Get the soup pack</a>
+   <div class="alt">More of a bean person? The Saucy Beans Best Sellers pack is four cans for $20. <a>Shop saucy beans</a></div>
+   <div class="where">Also at Target and Whole Foods nationwide.</div></div>
+  <div class="sign hs"><span class="bar">Hey you, thanks!</span><p style="font-family:'GT Alpina';text-transform:none;font-size:15px;margin-top:10px">The Heyday crew</p></div>
+ </div>
+ <div class="foot"><img src="r/logo_cream-3d4cb46101.png" alt="Heyday Canning Co.">Saucy Beans · Soups · Beans · Store Locator<br><span>Heyday Canning Co. · Unsubscribe</span></div>
+</div></body></html>

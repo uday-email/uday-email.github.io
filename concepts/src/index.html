@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Christmas Day, bite by bite – Saint Rocco's Treats (concept)</title>
+<style>
+@font-face{font-family:'Inter';src:url(r/inter_n6-771af0474a.woff2) format('woff2');font-weight:600}
+:root{--navy:#1b3544;--cream:#fdfdf5;--red:#a32a1a;--maroon:#510505;--blush:#faf4f0;--tan:#f1e4d3;--sky:#7ccdf3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#dbdbd0;font-family:Helvetica,Arial,sans-serif;color:var(--navy);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Inter';font-weight:600;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--navy);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #c8cac2}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--navy);display:flex;align-items:center;justify-content:center;color:var(--cream);font-family:'Inter';font-weight:600;font-size:17px}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#3a3a36}
+
+.mail{width:600px;background:var(--cream);overflow:hidden}
+.in{font-family:'Inter';font-weight:600;letter-spacing:-.02em}
+
+.note{padding:16px 30px 0;text-align:center;font-family:'Inter';font-weight:600;font-size:12.5px;line-height:18px;color:var(--red)}
+.logo{display:block;width:176px;height:auto;margin:16px auto 0}
+.open{text-align:center;padding:26px 46px 30px}
+.open h1{font-size:48px;line-height:50px;color:var(--navy)}
+.open h1 span{color:var(--red)}
+.open p{margin:18px auto 0;width:430px;font-size:17.5px;line-height:27px}
+.hero{display:block;width:600px;height:383px}
+
+.back{position:relative;padding:0 40px 42px}
+.back .strips{position:absolute;right:-26px;top:-70px;width:300px;height:auto}
+.back .tag{padding-top:30px;font-family:'Inter';font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.back h2{margin-top:10px;width:290px;font-size:32px;line-height:35px}
+.back p{margin-top:16px;font-size:16.5px;line-height:26px;width:500px}
+.back .list{margin-top:14px;font-family:'Inter';font-weight:600;font-size:19px;line-height:27px;letter-spacing:-.01em;color:var(--navy);width:500px}
+.back .list span{color:var(--red)}
+.link{display:inline-block;margin-top:20px;font-family:'Inter';font-weight:600;font-size:18px;line-height:24px;letter-spacing:-.01em;color:var(--red);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+.bites{background:var(--blush);padding:44px 0 0}
+.bites h2{text-align:center;font-size:44px;line-height:46px}
+.bites h2 span{color:var(--red)}
+.bites .serv{display:block;width:540px;height:auto;margin:26px auto 0}
+.bites .lead{margin:24px auto 0;width:460px;text-align:center;font-size:16.5px;line-height:26px}
+.bites .day{margin:36px 40px 0;position:relative}
+.bites .day img.ph{display:block;width:520px;height:223px;object-fit:cover}
+.bites .day .h{position:absolute;left:22px;bottom:18px;background:var(--cream);padding:10px 16px 11px;font-family:'Inter';font-weight:600;font-size:21px;line-height:24px;letter-spacing:-.01em}
+.trail{padding:20px 40px 10px}
+.b{display:flex;align-items:center;gap:14px;padding:4px 0}
+.b img{width:54px;height:54px;flex:none}
+.b .t{font-family:'Inter';font-weight:600;font-size:11.5px;line-height:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.b .x{margin-top:3px;font-size:16.5px;line-height:23px}
+.last{margin:8px 40px 0;position:relative}
+.last img.ph{display:block;width:520px;height:330px;object-fit:cover;object-position:50% 62%}
+.last .cap{position:relative;margin:-58px 26px 0;background:var(--cream);padding:18px 22px 20px;display:flex;gap:14px;align-items:center}
+.last .cap img{width:56px;height:56px;flex:none}
+.last .cap .x{font-size:17px;line-height:25px}
+.turn{padding:40px 50px 46px;text-align:center}
+.turn .in{font-size:30px;line-height:34px}
+.turn .in span{color:var(--red)}
+
+.plaid{display:block;width:600px;height:20px}
+.offer{background:var(--navy);color:var(--cream);padding:40px 44px 0;text-align:center}
+.offer .tag{font-family:'Inter';font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.offer h2{margin:12px auto 0;width:480px;font-size:34px;line-height:38px;color:var(--cream)}
+.offer .sub{margin:14px auto 0;width:440px;font-size:16px;line-height:25px;color:var(--cream)}
+.offer .stock{display:block;width:330px;height:auto;margin:28px auto 0}
+.offer .p{margin:20px auto 0;width:470px;font-size:16.5px;line-height:26px}
+.offer .p b{font-family:'Inter';font-weight:600;letter-spacing:-.01em}
+.offer .p s{opacity:.7}
+.offer .link{color:var(--cream)}
+.sprk{display:flex;gap:22px;align-items:center;text-align:left;margin:38px 0 0;padding:28px 0 40px;border-top:1px solid rgba(253,253,245,.22)}
+.sprk img{width:210px;height:210px;flex:none;object-fit:cover}
+.sprk .h{font-family:'Inter';font-weight:600;font-size:22px;line-height:26px;letter-spacing:-.01em}
+.sprk p{margin-top:10px;font-size:15.5px;line-height:24px}
+.sprk .link{margin-top:14px;font-size:16px}
+.ship{padding:0 0 30px;font-size:13px;line-height:20px;color:var(--sky)}
+.bros{display:block;width:600px;height:311px;object-fit:cover}
+.story{padding:34px 50px 40px;text-align:center}
+.story h2{font-size:32px;line-height:36px}
+.story p{margin:16px auto 0;width:470px;font-size:16.5px;line-height:26px}
+.story .sign{margin-top:26px;font-family:'Inter';font-weight:600;font-size:40px;line-height:42px;letter-spacing:-.02em;color:var(--red)}
+.story .by{margin-top:8px;font-size:15px;line-height:22px}
+.foot{background:var(--navy);color:var(--cream);text-align:center;padding:24px 40px 26px}
+.foot .n{font-family:'Inter';font-weight:600;font-size:15px;letter-spacing:-.01em}
+.foot .fine{margin-top:8px;font-size:12px;line-height:19px;opacity:.75}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="note">Free 8oz Turkey &amp; Cranberry on every order, through Dec 18</div>
+<img class="logo" src="r/logo-77e5a97915.png" alt="Saint Rocco's Treats">
+
+<div class="open">
+ <h1 class="in">Not leftovers.<br><span>A seat at the table.</span></h1>
+ <p>All year, they’ve waited under the table for something to fall. This Christmas, they get a plate that’s actually theirs.</p>
+</div>
+<img class="hero" src="r/hero-afe7087622.jpg" alt="">
+
+<div class="back">
+ <img class="strips" src="r/strips-d0b5dc46d5.webp" alt="">
+ <div class="tag">Limited edition</div>
+ <h2 class="in">Turkey &amp; Cranberry is back.</h2>
+ <p>Real turkey and a touch of tart cranberry, made through our 48-hour artisan process in Bucks County, PA, then gently air-dried so it stays soft. The ingredient list is short enough to read out loud:</p>
+ <div class="list">Turkey, cranberry, potato flour, coconut glycerin, turmeric, sea salt, paprika. <span>That’s it.</span></div>
+ <p>No preservatives, no fillers, no by-products. 8oz, $14.99.</p>
+ <a class="link">Get Turkey &amp; Cranberry</a>
+</div>
+
+<div class="bites">
+ <h2 class="in">One strip.<br><span>Fifteen bites.</span></h2>
+ <img class="serv" src="r/serving-e9cea3f80e.webp" alt="">
+ <p class="lead">Every strip is soft, crumb-free and made to break. Tear it into training-size bites and one strip goes a long way. Here’s Christmas Day, bite by bite.</p>
+ <div class="day"><img class="ph" src="r/morning-3b808b22bf.jpg" alt=""><div class="h">Christmas Day</div></div>
+ <div class="trail">
+  <div class="b" style="margin-left:0"><img src="r/bb1-f525383d04.png" alt=""><div><div class="t">Bite 1 · 7:10 am</div><div class="x">Stays on the bed while the kids race downstairs.</div></div></div>
+  <div class="b" style="margin-left:22px"><img src="r/bb2-05e2f2023c.png" alt=""><div><div class="t">Bite 2 · 7:45 am</div><div class="x">Leaves the wrapping paper alone. Mostly.</div></div></div>
+  <div class="b" style="margin-left:38px"><img src="r/bb3-5c62fb2b16.png" alt=""><div><div class="t">Bite 3 · 8:30 am</div><div class="x">Sits for the family photo. Looks at the camera, once.</div></div></div>
+  <div class="b" style="margin-left:44px"><img src="r/bb4-01cec4985a.png" alt=""><div><div class="t">Bite 4 · 11:58 am</div><div class="x">Doorbell. Sit.</div></div></div>
+  <div class="b" style="margin-left:38px"><img src="r/bb5-52d314d13d.png" alt=""><div><div class="t">Bite 5 · 11:59 am</div><div class="x">Doorbell again. Still sitting.</div></div></div>
+  <div class="b" style="margin-left:22px"><img src="r/bb6-9f870a1642.png" alt=""><div><div class="t">Bite 6 · 12:05 pm</div><div class="x">Four paws on the floor for Grandma.</div></div></div>
+  <div class="b" style="margin-left:0"><img src="r/bb7-7fbf77c047.png" alt=""><div><div class="t">Bite 7 · 12:40 pm</div><div class="x">Ignores the cheese board at exactly nose height.</div></div></div>
+  <div class="b" style="margin-left:22px"><img src="r/bb8-21ab71af6b.png" alt=""><div><div class="t">Bite 8 · 1:15 pm</div><div class="x">Gentle with the cousin who’s a little nervous around dogs.</div></div></div>
+  <div class="b" style="margin-left:38px"><img src="r/bb9-319bdcd6a7.png" alt=""><div><div class="t">Bite 9 · 2:30 pm</div><div class="x">Stays out of the kitchen while the turkey comes out.</div></div></div>
+  <div class="b" style="margin-left:44px"><img src="r/bb10-2bfbb78d9c.png" alt=""><div><div class="t">Bite 10 · 3:00 pm</div><div class="x">Goes to their spot when everyone sits down.</div></div></div>
+  <div class="b" style="margin-left:38px"><img src="r/bb11-e852cf8d28.png" alt=""><div><div class="t">Bite 11 · 3:02 pm</div><div class="x">Doesn’t beg. (The eyes are begging. That still counts.)</div></div></div>
+  <div class="b" style="margin-left:22px"><img src="r/bb12-3d3ad5f9be.png" alt=""><div><div class="t">Bite 12 · 4:45 pm</div><div class="x">A loop around the block when the house gets loud.</div></div></div>
+  <div class="b" style="margin-left:0"><img src="r/bb13-69bff6a229.png" alt=""><div><div class="t">Bite 13 · 5:10 pm</div><div class="x">Comes right back when called, cold paws and all.</div></div></div>
+  <div class="b" style="margin-left:22px"><img src="r/bb14-3767049f2e.png" alt=""><div><div class="t">Bite 14 · 7:30 pm</div><div class="x">Lets the in-laws have the couch.</div></div></div>
+ </div>
+ <div class="last">
+  <img class="ph" src="r/together-d2311b093a.jpg" alt="">
+  <div class="cap"><img src="r/bb15-3ec14a053d.png" alt=""><div><div class="b" style="padding:0"><div><div class="t">Bite 15 · 10:20 pm</div><div class="x">Nothing, really. Everyone’s gone home and it’s just the two of you. This one’s just because.</div></div></div></div></div>
+ </div>
+ <div class="turn"><div class="in">One strip covers Christmas Day.<br><span>The free bag covers<br>the rest of the week.</span></div></div>
+</div>
+
+<img class="plaid" src="r/plaid-65bc9f7ec4.jpg" alt="">
+<div class="offer">
+ <div class="tag">Through Friday, Dec 18</div>
+ <h2 class="in">A free 8oz bag of Turkey &amp; Cranberry with every order.</h2>
+ <p class="sub">No code needed. It’s added to every order automatically.</p>
+ <img class="stock" src="r/stocking-741fb8b096.webp" alt="">
+ <p class="p">Start with the <b>Stocking Stuffer</b>: an 8oz bag of Turkey &amp; Cranberry and a 6oz bottle of Turkey Sprinkles, <b>$25.99</b> <s>$29.98</s>. With the free bag, that’s two bags of treats and the Sprinkles in one stocking.</p>
+ <a class="link">Get the Stocking Stuffer</a>
+ <div class="sprk">
+  <img src="r/basset-1176ea7958.jpg" alt="">
+  <div>
+   <div class="h">For the quiet moments in between.</div>
+   <p>Turkey Sprinkles are real pieces of turkey, small enough to scatter. A handful on a snuffle mat or lick mat keeps them happily busy while everyone else opens gifts.</p>
+   <a class="link">Shop the Holiday Shop</a>
+  </div>
+ </div>
+ <div class="ship">Free shipping on orders over $59.99.</div>
+</div>
+<img class="bros" src="r/brothers-7c089a1923.jpg" alt="">
+<div class="story">
+ <h2 class="in">Baked by hand by two brothers.</h2>
+ <p>Kolby and Kaleb Rush started Saint Rocco’s in their mama’s kitchen in Bucks County in 2020, with a 48-hour baking process when everyone else did it in a fraction of the time.</p>
+ <p>They named it after Saint Rocco, the patron saint of dogs. When he fell ill, a dog brought him bread every day until he was well again. Every bag is our way of returning the favor.</p>
+ <div class="sign">For the Dogs.</div>
+ <div class="by">Merry Christmas from Kolby, Kaleb and everyone in our kitchen.</div>
+</div>
+<img class="plaid" src="r/plaid-65bc9f7ec4.jpg" alt="">
+<div class="foot">
+ <div class="n">Saint Rocco’s Treats · Made fresh by hand in Bucks County, PA</div>
+ <div class="fine">Shop · Holiday Shop · Our Story · Find a Store<br>Unsubscribe · Update preferences</div>
+</div>
+</div></body></html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>This cinnamon has a hometown – Burlap &amp; Barrel (concept)</title>
+<style>
+@font-face{font-family:'Monthoers Vintage';src:url(r/Monthoers_Vintage_2-0-b5d2f6baa2.woff2) format('woff2')}
+@font-face{font-family:'Monthoers Clean';src:url(r/Monthoers_2-0_Clean-734509c37f.woff2) format('woff2')}
+@font-face{font-family:'Barlow';src:url(r/seasonal-hero-barlow-medium-italic-7e26749252.woff2) format('woff2');font-weight:500;font-style:italic}
+@font-face{font-family:'Poppins';src:url(r/poppins_n4-0ba78fa5af9b0e1a374041b3ceaad-0ba78fa5af.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Poppins';src:url(r/poppins_n6-aa29d4918bc243723d56b59572e18-aa29d4918b.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Poppins';src:url(r/poppins_i4-846ad1e22474f856bd6b81ba4585a-846ad1e224.woff2) format('woff2');font-weight:400;font-style:italic}
+:root{--cream:#fff2e5;--gold:#f6a430;--red:#a2252a;--wine:#7f2629;--ink:#2b2b2b;--rust:#993d00}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#eec7a1;font-family:'Poppins',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Poppins';font-weight:600;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--wine);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #daa8aa}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:20px;height:25px;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1c1c1c}
+.inbox .s{font-weight:600}.inbox .pv{color:#6c757d;font-size:13px}.inbox .dt{color:#6c757d;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#5a2a1c}
+
+.mail{width:600px;background:var(--cream);overflow:hidden}
+.mv{font-family:'Monthoers Vintage',Impact,sans-serif;font-weight:400;font-feature-settings:'calt' 0,'liga' 0,'dlig' 0,'swsh' 0}
+.mc{font-family:'Monthoers Clean',Impact,sans-serif;font-weight:400;font-feature-settings:'calt' 0,'liga' 0,'dlig' 0,'swsh' 0}
+.bi{font-family:'Barlow',Arial,sans-serif;font-style:italic;font-weight:500}
+
+.top{background:var(--cream);padding:22px 0 20px;text-align:center}
+.top img{width:236px;height:49px;display:block;margin:0 auto}
+
+.dust{background:#993d00;color:var(--cream)}
+.hero{position:relative;text-align:center;padding:40px 30px 0}
+.hero .eye{font-size:18px;line-height:24px;color:var(--gold)}
+.hero h1{margin-top:12px;font-size:76px;line-height:70px;letter-spacing:1px;color:var(--cream)}
+.hero img{display:block;width:500px;height:552px;margin:-10px auto 0}
+.hero .under{margin:-30px auto 0;width:420px;font-size:17px;line-height:27px}
+.hero .under b{font-weight:600;color:var(--gold)}
+
+.grove{margin-top:44px;line-height:0}
+.grove img{display:block;width:600px;height:375px}
+.cap{font-size:15px;line-height:20px;color:var(--gold);padding:12px 30px 0;text-align:right}
+.meet{display:flex;gap:26px;padding:30px 30px 0;align-items:flex-start}
+.meet img{width:228px;height:228px;flex:none;display:block;border-radius:114px}
+.meet h2{font-size:40px;line-height:40px;color:var(--gold);letter-spacing:.5px}
+.meet p{margin-top:12px;font-size:16px;line-height:26px}
+.fair{margin:30px 30px 0;padding:22px 0;border-top:1px solid rgba(255,242,229,.35);border-bottom:1px solid rgba(255,242,229,.35);text-align:center}
+.fair .n{font-size:64px;line-height:60px;color:var(--cream)}
+.fair .t{margin-top:6px;font-size:16px;line-height:25px}
+
+.notes{text-align:center;padding:46px 30px 0}
+.notes .bi{font-size:18px;line-height:24px;color:var(--gold)}
+.notes .w{margin-top:10px;font-size:84px;line-height:76px;color:var(--cream);letter-spacing:1px}
+.notes .w span{display:block}
+.notes .w span.g{color:var(--gold)}
+.notes p{margin:18px auto 0;width:470px;font-size:16px;line-height:26px}
+
+.dec{display:flex;gap:20px;padding:44px 30px 0}
+.dec .c{width:260px}
+.dec img{display:block;width:260px;height:300px;object-fit:cover}
+
+.dec .bi{margin-top:12px;font-size:21px;line-height:26px;color:var(--gold)}
+.dec p{margin-top:6px;font-size:14.5px;line-height:23px}
+
+.gift{text-align:center;padding:50px 30px 44px}
+.gift h2{font-size:56px;line-height:54px;color:var(--cream);letter-spacing:.5px}
+.gift img.trio{display:block;width:550px;height:407px;margin:0 auto}
+.gift p.b{margin:0 auto;width:470px;font-size:16.5px;line-height:27px}
+.gift p.b b{font-weight:600;color:var(--gold)}
+.link{display:inline-block;margin-top:18px;font-family:'Monthoers Clean',Impact,sans-serif;font-feature-settings:'calt' 0,'liga' 0;font-size:26px;line-height:30px;letter-spacing:1px;color:var(--gold);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.free{margin-top:40px;padding-top:30px;border-top:1px solid rgba(255,242,229,.35)}
+.free .bi{font-size:21px;line-height:27px;color:var(--cream)}
+.free .jars{display:flex;justify-content:center;gap:22px;margin-top:20px}
+.free .jars div{width:130px}
+.free .jars img{width:130px;height:130px;display:block}
+.free .jars span{display:block;margin-top:8px;font-family:'Monthoers Clean',Impact,sans-serif;font-feature-settings:'calt' 0,'liga' 0;font-size:15px;line-height:17px;letter-spacing:.5px;color:var(--cream)}
+.free p{margin:20px auto 0;width:470px;font-size:14.5px;line-height:23px}
+
+.foot{background:var(--cream);padding:34px 40px 30px;text-align:center;color:var(--ink)}
+.foot img{width:30px;height:38px;display:block;margin:0 auto}
+.foot .mv{margin-top:12px;font-size:34px;line-height:34px;color:var(--wine)}
+.foot p{margin:12px auto 0;width:440px;font-size:13.5px;line-height:22px;color:var(--ink)}
+.foot .fine{margin-top:16px;font-size:11.5px;line-height:18px;color:#6c757d}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="top" id="e-top"><img src="r/logo-083f1f3d9a.png" alt="Burlap &amp; Barrel"></div>
+
+<div class="dust" id="e-dust">
+ <div class="hero">
+  <div class="eye bi">Before you bake anything this December</div>
+  <h1 class="mv">this cinnamon<br>has a hometown.</h1>
+  <img src="r/jar_feather-dedbab7cac.webp" alt="Royal Cinnamon jar on ground cinnamon">
+  <div class="under">It’s printed right there on the label: <b>Quang Nam Mountains, Vietnam.</b> Most cinnamon can’t tell you where it grew. This one can.</div>
+ </div>
+
+ <div class="grove"><img src="r/grove-3e29f055f3.jpg" alt="A farmer harvesting cinnamon bark"></div>
+ <div class="cap bi">Harvest time, in the mountains outside Huế</div>
+
+ <div class="meet">
+  <img src="r/bark-6e140cdd61.jpg" alt="Freshly peeled cinnamon bark">
+  <div>
+   <h2 class="mc">an heirloom tree, a long family history</h2>
+   <p>Royal Cinnamon has been harvested in the mountains around Huế, Vietnam’s ancient capital, for centuries, and families there have tended these groves for generations. It had never been exported to the U.S. before we started bringing it in.</p>
+  </div>
+ </div>
+
+ <div class="fair">
+  <div class="n mv">2-10x</div>
+  <div class="t">what we often pay our partner farmers compared to the commodity price. We buy straight from them, with no brokers in between.</div>
+ </div>
+
+ <div class="notes">
+  <div class="bi">Turn the jar and you’ll find the tasting notes</div>
+  <div class="w mv"><span>brown butter</span><span class="g">buckwheat</span><span>orange peel</span></div>
+  <p>That’s the intense sweetness and spiciness Vietnamese cinnamon is prized for, and why more than 1,000 people have given it five stars.</p>
+ </div>
+
+ <div class="dec">
+  <div class="c"><img src="r/pie-8c46f40615.jpg" alt="Crumble pie with Royal Cinnamon"><div class="bi">In the pie.</div><p>From pastries and baked goods to rich, savory dishes, it outshines ordinary Saigon cinnamon. $9.99 a jar.</p></div>
+  <div class="c"><img src="r/cocoa-6a27163dc7.jpg" alt="Royal Cinnamon Hot Chocolate"><div class="bi">In the mug.</div><p>Royal Cinnamon Hot Chocolate: cacao from Peru, panela, sea salt, Nyanza vanilla and Royal Cinnamon. $23.99.</p></div>
+ </div>
+
+ <div class="gift">
+  <h2 class="mv">three ways to gift<br>the same tree.</h2>
+  <img class="trio" src="r/trio_feather-f473bffdd3.webp" alt="Cinnamon Extract, Royal Cinnamon Hot Chocolate and Royal Cinnamon">
+  <p class="b">The Royal Cinnamon Trio puts a jar of Royal Cinnamon with our Cinnamon Extract and Royal Cinnamon Hot Chocolate. <b>$41.99</b>, down from $45.97.</p>
+  <a class="link">gift the royal cinnamon trio</a>
+  <div class="free">
+   <div class="bi">Spend $70 by December 20 and pick a free jar</div>
+   <div class="jars">
+    <div><img src="r/free_Smoked_Pimenton_Paprika-fa46a192d3.png" alt=""><span>smoked pimentón paprika</span></div>
+    <div><img src="r/free_SaffronGoldenMilk-8507b389f4.png" alt=""><span>saffron golden milk</span></div>
+    <div><img src="r/free_HerbesdeProvence-746543cc0b.png" alt=""><span>herbes de provence</span></div>
+   </div>
+   <p>US shipping is free on orders over $55.</p>
+  </div>
+ </div>
+</div>
+
+<div class="foot" id="e-foot">
+ <img src="r/mark-990d3eca69.png" alt="">
+ <div class="mv">small farms, big flavor.</div>
+ <p>Burlap &amp; Barrel is a Public Benefit Corporation. We source directly from small farms and cooperatives in more than 20 countries.</p>
+ <div class="fine">Unsubscribe · Update preferences</div>
+</div>
+</div></body></html>

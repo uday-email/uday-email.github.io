@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>This is the year you try a sardine – Fishwife (concept)</title>
+<style>
+@font-face{font-family:'Petrona';src:url(r/Petrona-400-ba8a3238de.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Petrona';src:url(r/Petrona-400i-6cfb1298dc.woff2) format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'Petrona';src:url(r/Petrona-700-8f0b6938e4.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Petrona';src:url(r/Petrona-700i-675a611e19.woff2) format('woff2');font-weight:700;font-style:italic}
+@font-face{font-family:'Petrona';src:url(r/Petrona-900-45dc7c900b.woff2) format('woff2');font-weight:900}
+@font-face{font-family:'Albert Sans';src:url(r/AlbertSans-400-c691a17079.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Albert Sans';src:url(r/AlbertSans-500-6d1489fd44.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Albert Sans';src:url(r/AlbertSans-700-73404a94ae.woff2) format('woff2');font-weight:700}
+:root{--sky:#73c3f5;--cream:#fffcf3;--yel:#fecd59;--blue:#387cc0;--red:#f04a49;--sage:#c7e0c3;--ink:#010101}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Albert Sans',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Albert Sans';font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden}
+.inbox .av img{width:40px;height:40px;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--cream);overflow:hidden;position:relative}
+.p{font-family:'Petrona',Georgia,serif}
+.k{font-family:'Albert Sans';font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+
+.top{background:var(--sky);text-align:center;padding:22px 0 18px}
+.top img{display:block;width:210px;height:auto;margin:0 auto}
+.top .k{margin-top:10px}
+
+.hero{padding:44px 44px 0;text-align:center}
+.hero h1{font-family:'Petrona';font-weight:900;font-size:66px;line-height:64px;letter-spacing:-.015em}
+.hero h1 em{font-style:italic;color:var(--blue)}
+.hero img{display:block;width:540px;height:auto;margin:26px auto 0}
+.hero .hm{margin-top:6px;font-family:'Petrona';font-style:italic;font-size:24px;line-height:30px;color:var(--blue)}
+
+.know{padding:50px 56px 54px}
+.know h2{font-family:'Petrona';font-weight:700;font-style:italic;font-size:44px;line-height:48px}
+.know p{margin-top:18px;font-size:19px;line-height:30px}
+
+.spain{background:var(--blue);color:var(--cream);padding:48px 0 0}
+.spain .in{padding:0 56px}
+.spain .k{color:var(--yel)}
+.spain h2{margin-top:10px;font-family:'Petrona';font-weight:900;font-size:46px;line-height:48px}
+.spain p{margin-top:16px;font-size:19px;line-height:30px}
+.spain img{display:block;width:600px;height:auto;margin-top:36px}
+
+.meet{padding:52px 0 0;position:relative}
+.meet .row{display:flex;align-items:center;gap:6px;padding:0 30px 0 0}
+.meet .row img{flex:none;width:290px;height:auto}
+.meet .k{color:var(--red)}
+.meet h2{margin-top:8px;font-family:'Petrona';font-weight:900;font-size:40px;line-height:42px}
+.meet p{margin-top:12px;font-size:17px;line-height:26px}
+.meet .plate{display:block;width:600px;height:600px;margin-top:30px}
+.meet .cap{position:absolute;left:30px;bottom:26px;background:var(--cream);padding:10px 16px;font-family:'Petrona';font-style:italic;font-size:20px;line-height:26px;border-radius:6px}
+
+.nerv{background:var(--sky);padding:46px 44px 40px;display:flex;gap:20px;align-items:center}
+.nerv img{flex:none;width:250px;height:auto;border-radius:10px}
+.nerv h2{font-family:'Petrona';font-weight:900;font-size:36px;line-height:38px}
+.nerv p{margin-top:10px;font-size:16px;line-height:24px}
+.nerv .pr{margin-top:10px;font-family:'Petrona';font-weight:700;font-size:22px}
+.nerv a{font-family:'Albert Sans';font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;margin-left:10px}
+
+.ways{padding:50px 56px 0}
+.ways h2{font-family:'Petrona';font-weight:700;font-style:italic;font-size:38px;line-height:42px}
+.ways .flow{margin-top:18px;font-family:'Petrona';font-size:27px;line-height:40px}
+.ways .flow em{font-style:italic;color:var(--red)}
+.ways li{font-family:'Petrona';font-weight:400;font-size:24px;line-height:34px;padding:8px 0;border-bottom:1.5px solid rgba(1,1,1,.12)}
+.ways li span{font-family:'Albert Sans';font-weight:700;font-size:13px;letter-spacing:.12em;color:var(--red);margin-right:12px;vertical-align:3px}
+.ways img{display:block;width:600px;height:338px;margin-top:34px;margin-left:-56px}
+
+.promise{background:var(--yel);padding:50px 56px 46px;text-align:center}
+.promise .k{color:var(--blue)}
+.promise h2{margin-top:10px;font-family:'Petrona';font-weight:900;font-size:44px;line-height:46px}
+.promise q{display:block;margin-top:20px;font-family:'Petrona';font-style:italic;font-size:22px;line-height:30px;quotes:"“" "”"}
+.promise .fine{margin-top:14px;font-size:13px;line-height:20px;opacity:.8}
+
+
+.promise .buy{margin-top:30px;border-top:2px solid var(--ink);padding-top:24px}
+.promise .buy b{display:block;font-family:'Petrona';font-weight:900;font-size:30px;line-height:34px}
+.promise .buy span{display:block;margin-top:4px;font-size:17px}
+.promise .buy a{display:inline-block;margin-top:14px;font-family:'Albert Sans';font-weight:700;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+.sign{padding:46px 56px 44px;text-align:center}
+.sign img{display:block;width:120px;height:120px;margin:0 auto}
+.sign .p{margin-top:16px;font-weight:700;font-style:italic;font-size:26px;line-height:32px}
+.sign p{margin-top:6px;font-size:16px;line-height:24px}
+
+.foot{background:var(--ink);color:var(--cream);text-align:center;padding:24px 40px 22px;font-size:13px;line-height:21px}
+.foot span{opacity:.75}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="top"><img src="r/logo-d0ef3bd0b7.png" alt="Fishwife"><div class="k">A New Year's dare</div></div>
+
+ <div class="hero">
+  <h1>This is the year you try a <em>sardine.</em></h1>
+  <img src="r/tin_open-93822cf5e1.jpg" alt="An open tin of Fishwife sardines">
+  <div class="hm">Hear us out.</div>
+ </div>
+
+ <div class="know">
+  <h2>You don't like sardines. We know.</h2>
+  <p>Maybe it was a grey one, fished out of a dusty can at the back of somebody's cupboard. Soft, salty, a little sad. You said never again. Honestly, fair.</p>
+  <p>But that sardine isn't this sardine.</p>
+ </div>
+
+ <div class="spain">
+  <div class="in">
+   <div class="k">How we got here</div>
+   <h2>It started in Spain, in 2015.</h2>
+   <p>Our co-founder Becca was living there, surrounded by Spanish and Portuguese conservas, the kind of tinned fish people get genuinely excited about. She came home sure that American cupboards deserved tins that good.</p>
+   <p>Five years later, she and Caroline started Fishwife. And Danny, our illustrator, has been drawing for Fishwife since day one.</p>
+  </div>
+  <img src="r/label-451733c7ac.jpg" alt="Sardines with Preserved Lemon label, illustrated by Danny Miller">
+ </div>
+
+ <div class="meet">
+  <div class="row">
+   <img src="r/stack-82630b559c.jpg" alt="Sardines with Preserved Lemon, 3-pack">
+   <div>
+    <div class="k">Meet the sardine</div>
+    <h2>Sardines with Preserved Lemon</h2>
+    <p>Certified-sustainable, caught off Cornwall and the Iberian Peninsula, and hand-packed in a micro cannery in Galicia, Spain, with single-origin extra virgin olive oil.</p>
+   </div>
+  </div>
+  <img class="plate" src="r/plate-de3eed07d0.jpg" alt="">
+  <div class="cap">Not the one you remember.</div>
+ </div>
+
+ <div class="nerv">
+  <img src="r/little-3e84addac7.jpg" alt="Little Sardines">
+  <div>
+   <h2>Still nervous? Start little.</h2>
+   <p>We call these beginner sardines: Spanish olive oil, a bit of lemon peel, garlic and sea salt. If you don't like sardines, these are the sardines for you.</p>
+   <div class="pr">Little Sardines · $10 <a>Try one</a></div>
+  </div>
+ </div>
+
+ <div class="ways">
+  <h2>Then put them on something you already love.</h2>
+  <p class="flow">On a good piece of sourdough. Over a steaming bowl of white rice. Tossed through a pot of pasta. On top of a simple salad. <em>That's the whole recipe.</em></p>
+  <img src="r/pasta-52a2c3a141.jpg" alt="Sardine pasta with lemon zest and pine nuts">
+ </div>
+
+ <div class="promise">
+  <div class="k">The Sardine Guarantee</div>
+  <h2>And if you still don't like them, we'll give you your money back.</h2>
+  <q>We'd rather you try them than wonder about them.</q>
+  <div class="fine">Covers your first order of Sardines with Preserved Lemon or Hot Pepper<br>on eatfishwife.com. Just ask within 30 days of delivery.</div>
+  <div class="buy"><b>Sardines with Preserved Lemon</b><span>3-pack · $32</span><a>Take the dare</a></div>
+ </div>
+
+ <div class="sign">
+  <img src="r/lady-533395b290.png" alt="">
+  <div class="p">Happy New Year. Go on, open one.</div>
+  <p>Becca, Caroline and everyone at Fishwife</p>
+ </div>
+
+ <div class="foot">Shop · Recipes · Store locator · Instagram · TikTok<br><span>Fishwife Tinned Seafood Co. · Unsubscribe</span></div>
+</div></body></html>

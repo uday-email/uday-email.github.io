@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600">
+<meta charset="utf-8">
+<title>The longest night – Herbal Revolution (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Federo&amp;family=Kalam:wght@400;700&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;family=Outfit:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{--night:#1E1C27;--night2:#24222F;--slate:#423F54;--amber:#E8A33D;--ember:#C8572C;--red:#8E1B1E;
+    --snow:#F4EEDF;--ink:#2B2A30;--soft:#5D5A66;--sage:#6E8B5B}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0F0E14;font-family:'Lora',Georgia,serif;-webkit-font-smoothing:antialiased}
+  .frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+  .mail{width:600px;position:relative;overflow:hidden;
+    background:url(r/stars-4c48096636.png) 0 0/600px auto repeat,linear-gradient(180deg,#1B1A23 0%,#24222F 40%,#211F2B 75%,#1A1922 100%)}
+  .fed{font-family:'Federo',sans-serif}
+  .hand{font-family:'Kalam',cursive}
+
+  .topbar{background:#15141C;color:var(--amber);font-family:'Federo';font-size:12px;letter-spacing:2px;text-align:center;padding:11px 8px;white-space:nowrap}
+  .topbar i{font-style:normal;color:#E25C3C;margin:0 8px}
+
+  /* hero */
+  .hero{position:relative;height:620px;background:url(r/hero-17d166b442.png) center/600px 620px no-repeat}
+  .hero .logo{position:absolute;left:150px;top:34px;width:300px}
+  .hero .kick{position:absolute;left:0;right:0;top:104px;text-align:center;font-family:'Federo';font-size:12px;letter-spacing:3.5px;color:var(--amber)}
+  .hero h1{position:absolute;left:24px;right:24px;top:136px;text-align:center;font-family:'Federo';font-weight:400;font-size:37px;line-height:46px;letter-spacing:1px;color:var(--snow)}
+  .hero .then{position:absolute;left:60px;right:60px;top:240px;text-align:center;font-family:'Kalam';font-size:25px;line-height:30px;color:var(--amber)}
+
+  /* letter: field journal page */
+  .journal{position:relative;margin:-36px 24px 0;padding:46px 44px 40px 74px;color:var(--ink);
+    background:repeating-linear-gradient(180deg,transparent 0 27px,rgba(110,139,170,.22) 27px 28px) 0 14px,url(r/journal-7cb1a43a7d.jpg) 0 0/400px auto,#F4EEDF;
+    box-shadow:0 18px 36px rgba(0,0,0,.45);border-radius:2px}
+  .journal:before{content:"";position:absolute;left:54px;top:0;bottom:0;width:2px;background:rgba(142,27,30,.45)}
+  .journal .holes{position:absolute;left:18px;top:60px;bottom:60px;width:16px;
+    background:radial-gradient(circle at 8px 8px,#1E1C27 6px,transparent 6.5px) 0 0/16px 84px repeat-y}
+  .journal .date{font-family:'Kalam';font-size:18px;color:var(--soft);text-align:right;margin-bottom:6px}
+  .journal .hi{font-family:'Kalam';font-weight:700;font-size:30px;line-height:42px;color:var(--ink)}
+  .journal p{font-size:16px;line-height:28px;margin:0 0 28px}
+  .journal .won{font-family:'Kalam';font-weight:700;font-size:27px;line-height:32px;color:var(--red);margin:-6px 0 24px}
+  .journal .won span{display:block;font-weight:400;font-size:23px;color:var(--ink)}
+  .journal mark{background:linear-gradient(transparent 55%,rgba(232,163,61,.45) 55%,rgba(232,163,61,.45) 92%,transparent 92%);color:inherit;padding:0 2px}
+  .journal .dand{position:absolute;right:16px;top:26px;width:118px;transform:rotate(8deg)}
+  .journal .dandnote{position:absolute;right:20px;top:262px;width:118px;font-family:'Kalam';font-size:15px;line-height:17px;color:var(--soft);text-align:center;transform:rotate(-4deg)}
+  .journal .body{padding-right:96px}
+  .journal .body.wide{padding-right:0}
+  .ptape{position:absolute;width:74px;height:24px;background:rgba(232,220,190,.88);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+
+  /* map */
+  .mapwrap{position:relative;margin:56px 22px 0;transform:rotate(-1.2deg)}
+  .map{position:relative;background:url(r/kraft-6b32f6e1fa.jpg) 0 0/360px auto,#C6A06A;padding:24px 22px 18px;box-shadow:0 18px 34px rgba(0,0,0,.5);border-radius:2px}
+  .map .t{font-family:'Federo';font-size:21px;letter-spacing:2px;color:#2A2016;text-align:center}
+  .map .st{font-family:'Kalam';font-size:17px;color:#4A3721;text-align:center;margin-top:2px}
+  .map svg{display:block;margin:10px auto 0}
+
+  /* almanac ritual card */
+  .alm{position:relative;margin:44px 34px 0;transform:rotate(1deg);background:url(r/card-208b56fbf5.jpg) 0 0/300px auto,#FBF7EE;
+    padding:26px 30px 24px;box-shadow:0 18px 34px rgba(0,0,0,.5);outline:2px solid var(--red);outline-offset:-12px}
+  .alm:after{content:"";position:absolute;inset:16px;border:1px solid rgba(142,27,30,.5);pointer-events:none}
+  .alm .d{font-family:'Federo';font-size:13px;letter-spacing:3px;color:var(--red);text-align:center}
+  .alm .day{font-family:'Lora';font-style:italic;font-size:14px;color:var(--soft);text-align:center;margin-top:4px}
+  .alm h3{font-family:'Kalam';font-weight:700;font-size:28px;line-height:32px;color:var(--ink);text-align:center;margin:12px 0 14px}
+  .alm ol{list-style:none}
+  .alm li{display:flex;gap:14px;align-items:flex-start;padding:9px 6px;border-top:1px dashed rgba(142,27,30,.35);font-size:15px;line-height:23px;color:#3A3840}
+  .alm li svg{flex:none;margin-top:1px}
+  .alm li b{font-weight:600}
+
+  .btnrow{text-align:center;margin:34px 0 0}
+  .btn{display:inline-block;background:var(--amber);color:#1E1C27;font-family:'Outfit',Arial,sans-serif;font-weight:600;font-size:16px;letter-spacing:.3px;
+    padding:15px 30px;border-radius:40px;text-decoration:none;box-shadow:0 6px 0 #B97A1E}
+
+  /* seed packets */
+  .gifts{padding:60px 0 0;text-align:center;color:var(--snow)}
+  .gifts .k{font-family:'Federo';font-size:12px;letter-spacing:3.5px;color:var(--amber)}
+  .gifts h2{font-family:'Kalam';font-weight:700;font-size:38px;line-height:42px;margin-top:8px}
+  .gifts p{font-size:15px;line-height:23px;color:#CFCAD8;margin-top:6px}
+  .packets{position:relative;height:850px;margin-top:20px}
+  .pk{position:absolute;width:250px;height:398px;background:url(r/kraft-6b32f6e1fa.jpg) 0 0/300px auto,#C6A06A;
+    box-shadow:0 16px 28px rgba(0,0,0,.5),0 2px 4px rgba(0,0,0,.3);padding:46px 18px 16px;color:#2A2016;text-align:left}
+  .pk:before{content:"";position:absolute;left:0;right:0;top:0;height:30px;background:rgba(80,55,25,.18);
+    clip-path:polygon(0 0,100% 0,100% 70%,96% 100%,92% 70%,88% 100%,84% 70%,80% 100%,76% 70%,72% 100%,68% 70%,64% 100%,60% 70%,56% 100%,52% 70%,48% 100%,44% 70%,40% 100%,36% 70%,32% 100%,28% 70%,24% 100%,20% 70%,16% 100%,12% 70%,8% 100%,4% 70%,0 100%)}
+  .pk .top{position:absolute;left:18px;right:18px;top:7px;display:flex;justify-content:space-between;align-items:center;font-family:'Federo';font-size:10px;letter-spacing:2px;color:#3A2A18}
+  .pk .win{width:214px;height:176px;border:2px solid #3A2A18;padding:4px;background:#F4EEDF}
+  .pk .win img{width:202px;height:164px;object-fit:cover;display:block}
+  .pk .name{font-family:'Federo';font-size:17px;letter-spacing:1px;margin-top:12px;line-height:21px}
+  .pk .for{font-family:'Kalam';font-size:19px;line-height:21px;margin-top:6px;color:#3A2A18}
+  .pk .row{position:absolute;left:18px;right:18px;bottom:14px;display:flex;justify-content:space-between;align-items:center;
+    font-family:'Federo';font-size:10px;letter-spacing:2px;border-top:1px solid rgba(58,42,24,.5);padding-top:7px}
+  .pk .price{position:absolute;right:-12px;top:150px;width:62px;height:62px;border-radius:50%;background:var(--red);color:var(--snow);
+    font-family:'Federo';font-size:17px;line-height:62px;text-align:center;box-shadow:0 4px 8px rgba(0,0,0,.35);transform:rotate(-10deg)}
+  .k1{left:36px;top:10px;transform:rotate(-2.5deg)}
+  .k2{left:314px;top:40px;transform:rotate(2deg)}
+  .k3{left:40px;top:432px;transform:rotate(1.5deg)}
+  .k4{left:310px;top:452px;transform:rotate(-2deg)}
+
+  /* packing note + gift card */
+  .late{position:relative;height:330px;margin-top:20px}
+  .note{position:absolute;left:30px;top:24px;width:300px;background:url(r/card-208b56fbf5.jpg) 0 0/300px auto,#FBF7EE;padding:26px 24px 22px;
+    transform:rotate(-2.5deg);box-shadow:0 14px 26px rgba(0,0,0,.45);color:var(--ink)}
+  .note .h{font-family:'Federo';font-size:12px;letter-spacing:2.5px;color:var(--red)}
+  .note .tx{font-family:'Kalam';font-size:19px;line-height:25px;margin-top:8px}
+  .note .clip{position:absolute;left:30px;top:-18px}
+  .gc{position:absolute;left:344px;top:70px;width:226px;background:var(--red);color:var(--snow);border-radius:10px;padding:22px 20px 18px;
+    transform:rotate(4deg);box-shadow:0 14px 26px rgba(0,0,0,.45);overflow:hidden}
+  .gc .k{font-family:'Federo';font-size:11px;letter-spacing:2.5px;color:#F5C9B8}
+  .gc .t{font-family:'Kalam';font-weight:700;font-size:27px;line-height:29px;margin-top:6px;position:relative;z-index:1}
+  .gc .d{font-family:'Outfit',Arial,sans-serif;font-size:13px;line-height:19px;color:#F3DCD2;margin-top:8px;position:relative;z-index:1}
+  .gc .go{display:inline-block;margin-top:12px;font-family:'Outfit',Arial,sans-serif;font-weight:600;font-size:14px;color:#1E1C27;background:var(--amber);padding:8px 14px;border-radius:20px;position:relative;z-index:1}
+  .gc .sun{position:absolute;right:-26px;top:-26px;opacity:.28}
+
+  /* sign-off */
+  .bye{position:relative;text-align:center;color:var(--snow);padding:24px 56px 0}
+  .bye .th{font-family:'Kalam';font-size:30px;line-height:34px}
+  .bye .love{font-family:'Kalam';font-weight:700;font-size:42px;line-height:44px;color:var(--amber);margin-top:8px}
+  .bye .seeds{display:block;margin:14px auto 0}
+  .bye .ps{font-size:14px;line-height:23px;color:#CFCAD8;margin:10px auto 0;width:430px}
+  .bye .ps b{font-family:'Kalam';font-size:20px;color:var(--amber);font-weight:700}
+  .foot{margin-top:36px;padding:26px 40px 30px;text-align:center;border-top:1px solid rgba(244,238,223,.14);background:#17161E}
+  .foot img{width:190px;display:block;margin:0 auto 12px;opacity:.9}
+  .foot p{font-family:'Outfit',Arial,sans-serif;font-size:12px;line-height:19px;color:#A29DAE}
+  .foot p.b{color:#D7D2DF;font-size:13px}
+  .foot u{color:#D7D2DF}
+
+  /* concept frame */
+  .label{font-family:'Outfit',Arial,sans-serif;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--amber);font-weight:600;margin-bottom:12px}
+  .inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;font-family:'Outfit',Arial,sans-serif}
+  .inbox .av{width:40px;height:40px;border-radius:50%;background:#1E1C27;flex:none;display:flex;align-items:center;justify-content:center}
+  .inbox .m{flex:1;font-size:14px;line-height:20px;color:#2B2A30}
+  .inbox .s{font-weight:600}.inbox .pv{color:#77737A;font-size:13px}.inbox .dt{color:#9A969C;font-size:12px;float:right}
+  .credit{width:600px;margin-top:18px;font-family:'Outfit',Arial,sans-serif;font-size:12px;line-height:19px;color:#9C97A8}
+  .credit b{color:#ECE8F2;font-weight:600}
+</style>
+<style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+  <div class="topbar" id="s-bar">PACKED BY HAND IN MAINE<i>⊕</i>ORDER EARLY FOR THE HOLIDAYS</div>
+
+  <div class="hero" id="s-hero">
+    <img class="logo" src="r/logo_cream-b4305cb264.png" alt="Herbal Revolution">
+    <div class="kick">A NOTE FROM THE FARM · UNION, MAINE</div>
+    <h1>THE LONGEST NIGHT<br>OF THE YEAR IS MONDAY.</h1>
+    <div class="then">…and then the light comes back,<br>a few minutes at a time.</div>
+  </div>
+
+  <div class="journal" id="s-letter">
+    <div class="holes"></div>
+    <div class="ptape" style="right:52px;top:20px;transform:rotate(-8deg)"></div>
+    <svg class="dand" viewBox="0 0 120 240" width="118" height="236">
+      <g stroke="#7C7568" stroke-width="1.1" fill="none" stroke-linecap="round">
+        <g id="rays">
+          <path d="M60 58 L60 22 M60 22 l-4 -6 M60 22 l0 -7 M60 22 l4 -6"></path>
+          <path d="M60 58 L85 33 M85 33 l2 -7 M85 33 l5 -5 M85 33 l7 -2"></path>
+          <path d="M60 58 L96 58 M96 58 l6 -4 M96 58 l7 0 M96 58 l6 4"></path>
+          <path d="M60 58 L85 83 M85 83 l7 2 M85 83 l5 5 M85 83 l2 7"></path>
+          <path d="M60 58 L35 83 M35 83 l-2 7 M35 83 l-5 5 M35 83 l-7 2"></path>
+          <path d="M60 58 L24 58 M24 58 l-6 4 M24 58 l-7 0 M24 58 l-6 -4"></path>
+          <path d="M60 58 L35 33 M35 33 l-7 -2 M35 33 l-5 -5 M35 33 l-2 -7"></path>
+          <path d="M60 58 L74 25 M74 25 l0 -7 M74 25 l4 -5 M74 25 l6 -3"></path>
+          <path d="M60 58 L93 44 M93 44 l5 -4 M93 44 l7 -1 M93 44 l6 2"></path>
+          <path d="M60 58 L93 72 M93 72 l6 -2 M93 72 l7 1 M93 72 l5 4"></path>
+          <path d="M60 58 L74 91 M74 91 l6 3 M74 91 l4 5 M74 91 l0 7"></path>
+          <path d="M60 58 L46 91 M46 91 l0 7 M46 91 l-4 5 M46 91 l-6 3"></path>
+          <path d="M60 58 L27 72 M27 72 l-5 4 M27 72 l-7 1 M27 72 l-6 -2"></path>
+          <path d="M60 58 L27 44 M27 44 l-6 2 M27 44 l-7 -1 M27 44 l-5 -4"></path>
+          <path d="M60 58 L46 25 M46 25 l-6 -3 M46 25 l-4 -5 M46 25 l0 -7"></path>
+        </g>
+      </g>
+      <circle cx="60" cy="58" r="5" fill="#9A8F6E"></circle>
+      <path d="M60 62 C 62 110, 54 150, 64 232" stroke="#6E8B5B" stroke-width="3" fill="none" stroke-linecap="round"></path>
+      <path d="M62 232 C 50 220, 40 214, 30 196 L 40 198 C 30 186, 24 178, 18 162 L 30 168 C 26 156, 26 148, 24 136 C 40 156, 54 186, 62 220" fill="#6E8B5B" opacity=".9"></path>
+      <path d="M64 230 C 76 214, 86 206, 92 188 L 84 192 C 92 178, 96 170, 100 156 L 90 162 C 94 150, 92 142, 96 130 C 80 150, 70 184, 64 220" fill="#7E9A69" opacity=".9"></path>
+    </svg>
+    <div class="dandnote">a dandelion through the asphalt: the heart of it all</div>
+
+    <div class="date">December, from the farm</div>
+    <div class="hi">Hi friend,</div>
+    <div class="body">
+      <p>The sun is down by a little after four up here now. On Monday, Union gets less than nine hours of daylight, and the farm is put to bed for winter: more than 60 herbs and vegetables resting in four no-till acres, the bees tucked in tight, the cashmere goats in their winter coats.</p>
+      <p>On my evening walks I can hear the coyotes. The red-tailed hawk still keeps watch over the North field. It doesn't look like much is happening. But underneath, the roots are doing their quiet work.</p>
+    </div>
+    <div class="body wide">
+      <p>I think a lot about long nights this time of year. We spent five years in federal court so that <i>fire cider</i> would stay a word that belongs to all of us, not to a corporation. Five years.</p>
+      <div class="won">We won.<span>That's the thing about long nights. They end.</span></div>
+      <p>The heart of Herbal Revolution has always been a dandelion pushing up through the sidewalk. Sixteen years in, it's still the same stubborn idea, and <mark>you're the reason it keeps growing.</mark></p>
+      <p style="margin-bottom:0;font-family:'Kalam';font-size:21px;color:#8E1B1E">So here's how we'll mark Monday on the farm ↓</p>
+    </div>
+  </div>
+
+  <div class="alm" id="s-ritual">
+    <div class="d">DECEMBER 21 · THE WINTER SOLSTICE</div>
+    <div class="day">In Union, Maine: less than nine hours of daylight</div>
+    <h3>4 small ways to mark the longest night</h3>
+    <ol>
+      <li><svg width="30" height="30" viewBox="0 0 30 30"><path d="M15 3 V27 M15 8 l-7 5 M15 8 l7 5 M15 14 l-9 6 M15 14 l9 6 M15 20 l-10 6 M15 20 l10 6" stroke="#4A6B3C" stroke-width="2" stroke-linecap="round" fill="none"></path></svg>
+        <span><b>Simmer evergreen needles and citrus peel</b> on the stove, and let the whole house smell like the woods.</span></li>
+      <li><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#8E1B1E" stroke-width="2" stroke-linecap="round"><path d="M5 13 h16 v6 a8 8 0 0 1 -16 0z"></path><path d="M21 15 h3 a3 3 0 0 1 0 6 h-4"></path><path d="M10 9 q-2 -3 0 -6 M15 9 q-2 -3 0 -6"></path></svg>
+        <span><b>Sip something restorative.</b> Ours is Restore + Relax: lemon balm, milky oats, tulsi and rose.</span></li>
+      <li><svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#B97A1E" stroke-width="2" stroke-linecap="round"><path d="M10 14 h10 v13 h-10z"></path><path d="M15 14 v-3"></path><path d="M15 2 c4 4 3 8 0 9 c-3 -1 -4 -5 0 -9z" fill="#E8A33D" stroke="#E8A33D"></path></svg>
+        <span><b>Light a candle,</b> or burn an herb wand, and sit with the dark for a minute.</span></li>
+      <li><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="10" fill="none" stroke="#E25C3C" stroke-width="2.4"></circle><path d="M15 5 v20 M5 15 h20" stroke="#E25C3C" stroke-width="2.4"></path></svg>
+        <span><b>Then do what I do every morning:</b> one shot of Fire Cider to wake up warm and greet the light.</span></li>
+    </ol>
+  </div>
+  <div class="btnrow" id="s-btn1"><a class="btn" href="https://www.herbalrev.com/products/fire-cider">Shop Fire Cider · from $22</a></div>
+
+  <div class="mapwrap" id="s-map">
+    <div class="map">
+      <div class="t">WHERE YOUR MEDICINE COMES FROM</div>
+      <div class="st">our farm in December (not to scale)</div>
+      <svg width="510" height="400" viewBox="0 0 510 400" font-family="Kalam" fill="none">
+        <!-- woods along the upper field -->
+        <g fill="#3E4A35">
+          <path d="M300 40 l12 -30 l12 30z M322 44 l10 -26 l10 26z M342 40 l13 -32 l13 32z M364 44 l10 -24 l10 24z M384 42 l12 -30 l12 30z M406 44 l10 -26 l10 26z M426 40 l13 -32 l13 32z M448 44 l10 -24 l10 24z M468 42 l12 -30 l12 30z"></path>
+          <path d="M312 56 l10 -24 l10 24z M352 58 l10 -24 l10 24z M394 56 l10 -24 l10 24z M436 58 l10 -24 l10 24z"></path>
+        </g>
+        <text x="312" y="68" fill="#2A2016" font-size="15">deer + turkey in the woods</text>
+        <!-- upper field rows -->
+        <g stroke="#F4EEDF" stroke-width="2.4" stroke-linecap="round" opacity=".9">
+          <path d="M300 100 h190 M300 114 h190 M300 128 h190 M300 142 h190 M300 156 h190"></path>
+        </g>
+        <rect x="294" y="92" width="202" height="72" rx="6" stroke="#2A2016" stroke-width="1.6" stroke-dasharray="5 4"></rect>
+        <text x="340" y="182" fill="#2A2016" font-size="15">upper field (asleep)</text>
+        <!-- north field -->
+        <g stroke="#F4EEDF" stroke-width="2.4" stroke-linecap="round" opacity=".9">
+          <path d="M28 104 h170 M28 118 h170 M28 132 h170 M28 146 h170 M28 160 h170 M28 174 h170"></path>
+        </g>
+        <rect x="22" y="96" width="182" height="86" rx="6" stroke="#2A2016" stroke-width="1.6" stroke-dasharray="5 4"></rect>
+        <text x="30" y="202" fill="#2A2016" font-size="17" font-weight="700">North field</text>
+        <path d="M30 30 q8 -8 16 0 q8 -8 16 0" stroke="#2A2016" stroke-width="2.2" stroke-linecap="round"></path>
+        <text x="70" y="34" fill="#2A2016" font-size="15">the red-tailed hawk's spot</text>
+        <!-- farmhouse + barn -->
+        <g stroke="#2A2016" stroke-width="2" stroke-linejoin="round">
+          <path d="M226 236 v-30 l22 -18 l22 18 v30 z" fill="#E9DCC3"></path>
+          <rect x="242" y="216" width="12" height="20" fill="#8E1B1E"></rect>
+          <path d="M278 236 v-26 l18 -14 l18 14 v26 z" fill="#8E1B1E"></path>
+        </g>
+        <text x="222" y="256" fill="#2A2016" font-size="15">home base</text>
+        <!-- bee hives -->
+        <g stroke="#2A2016" stroke-width="1.8" fill="#F4EEDF">
+          <rect x="70" y="232" width="18" height="16" rx="2"></rect><rect x="94" y="232" width="18" height="16" rx="2"></rect><rect x="118" y="232" width="18" height="16" rx="2"></rect>
+          <path d="M68 232 h22 M92 232 h22 M116 232 h22"></path>
+        </g>
+        <text x="58" y="268" fill="#2A2016" font-size="15">the bees, wintering over</text>
+        <!-- goats -->
+        <ellipse cx="420" cy="250" rx="62" ry="34" stroke="#2A2016" stroke-width="1.8" stroke-dasharray="3 3"></ellipse>
+        <g fill="#F4EEDF" stroke="#2A2016" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M392 246 q0 -10 14 -10 h14 q6 0 8 -6 l4 -6 q4 -2 6 2 l-2 8 q-2 8 -8 10 v10 h-4 v-8 h-14 v8 h-4 v-8 q-12 0 -14 0z"></path>
+          <path d="M432 224 q-2 -8 4 -10" fill="none"></path>
+          <path d="M440 262 q0 -8 10 -8 h10 q4 0 6 -4 l3 -5 q3 -2 5 1 l-2 6 q-2 6 -6 8 v8 h-3 v-6 h-10 v6 h-3 v-6 q-8 0 -10 0z"></path>
+        </g>
+        <text x="372" y="210" fill="#2A2016" font-size="15">the cashmere goats</text>
+        <!-- evening walk loop -->
+        <path d="M10 220 C 30 320, 200 314, 300 314 S 470 320, 500 220 S 496 84, 300 84 S 8 84, 10 220" stroke="#8E1B1E" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"></path>
+        <text x="150" y="338" fill="#8E1B1E" font-size="15">my evening walk (listen for coyotes)</text>
+        <!-- road -->
+        <path d="M0 358 C 120 350, 260 366, 510 354" stroke="#2A2016" stroke-width="10" opacity=".7"></path>
+        <path d="M0 358 C 120 350, 260 366, 510 354" stroke="#E9DCC3" stroke-width="1.6" stroke-dasharray="10 8"></path>
+        <text x="20" y="386" fill="#2A2016" font-size="15">the road</text>
+        <path d="M100 381 h56 M148 376 l10 5 l-10 5" stroke="#2A2016" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        <text x="166" y="386" fill="#2A2016" font-size="14">2 miles away: the workshop where every bottle is made</text>
+        <!-- organic stamp -->
+        <g transform="translate(250,150) rotate(-12)">
+          <circle r="34" stroke="#8E1B1E" stroke-width="2"></circle><circle r="28" stroke="#8E1B1E" stroke-width="1"></circle>
+          <text x="0" y="-6" text-anchor="middle" fill="#8E1B1E" font-family="Federo" font-size="9.5" letter-spacing="1">CERTIFIED</text>
+          <text x="0" y="6" text-anchor="middle" fill="#8E1B1E" font-family="Federo" font-size="9.5" letter-spacing="1">ORGANIC</text>
+          <text x="0" y="18" text-anchor="middle" fill="#8E1B1E" font-family="Federo" font-size="8.5" letter-spacing="1">BY MOFGA</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="gifts" id="s-gifts">
+    <div class="k">GIFTS FOR THE LONG NIGHTS</div>
+    <h2>Who I picture when I pack these</h2>
+    <p>Blended, bottled and packed by hand in Maine.</p>
+    <div class="packets">
+      <div class="pk k1"><div class="top"><span>⊕ FROM THE FARM</span><span>NO. 01</span></div>
+        <div class="win"><img src="r/p_firecider-28f33493cc.jpg" alt="Fire Cider Tonic"></div>
+        <div class="name">FIRE CIDER TONIC</div><div class="for">for the one who likes their mornings spicy</div>
+        <div class="price">$22</div><div class="row"><span>MAINE MADE</span><span>8 OZ</span></div></div>
+      <div class="pk k2"><div class="top"><span>⊕ FROM THE FARM</span><span>NO. 02</span></div>
+        <div class="win"><img src="r/p_gotobed-7b8cee6c3c.jpg" alt="Go to Bed Elixir"></div>
+        <div class="name">GO TO BED ELIXIR</div><div class="for">for the 3 a.m. ceiling-starer</div>
+        <div class="price">$29</div><div class="row"><span>MAINE MADE</span><span>2 OZ</span></div></div>
+      <div class="pk k3"><div class="top"><span>⊕ FROM THE FARM</span><span>NO. 03</span></div>
+        <div class="win"><img src="r/p_relax-8a9da815ad.jpg" alt="Restore + Relax Tea"></div>
+        <div class="name">RESTORE + RELAX TEA</div><div class="for">for the one who takes care of everyone else</div>
+        <div class="price">$18</div><div class="row"><span>MAINE MADE</span><span>1.5 OZ</span></div></div>
+      <div class="pk k4"><div class="top"><span>⊕ FROM THE FARM</span><span>NO. 04</span></div>
+        <div class="win"><img src="r/p_book-f5c9fcfe49.jpg" alt="Herbal Revolution, the book" style="object-position:50% 30%"></div>
+        <div class="name">HERBAL REVOLUTION, THE BOOK</div><div class="for">for the one who'd rather make it themselves</div>
+        <div class="price">$21.99</div><div class="row"><span>SIGNED BY KATHI</span><span>65+ RECIPES</span></div></div>
+    </div>
+  </div>
+
+  <div class="late" id="s-late">
+    <div class="note">
+      <svg class="clip" width="26" height="54" viewBox="0 0 26 54"><path d="M8 44 V10 a5 5 0 0 1 10 0 V40 a8 8 0 0 1 -16 0 V14" fill="none" stroke="#8A8F99" stroke-width="2.4" stroke-linecap="round"></path></svg>
+      <div class="h">FROM THE PACKING TABLE</div>
+      <div class="tx">Kamala and our team pack every order by hand, Monday to Thursday. We close for the holidays so they can rest too, so order soon if it's going under a tree.</div>
+    </div>
+    <div class="gc">
+      <svg class="sun" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="46" fill="none" stroke="#F4EEDF" stroke-width="10"></circle><path d="M60 14 v92 M14 60 h92" stroke="#F4EEDF" stroke-width="10"></path></svg>
+      <div class="k">RUNNING LATE?</div>
+      <div class="t">Send a little farm by email.</div>
+      <div class="d">Our e-gift cards go straight to their inbox. From $25.</div>
+      <div class="go">Send a gift card →</div>
+    </div>
+  </div>
+
+  <div class="bye" id="s-bye">
+    <div class="th">Thank you for growing<br>this with us.</div>
+    <div class="love">From the farm, Kathi</div>
+    <svg class="seeds" width="300" height="90" viewBox="0 0 300 90" fill="none" stroke="#CFCAD8" stroke-width="1.3" stroke-linecap="round">
+      <g transform="translate(40,60) rotate(-20)"><path d="M0 0 V-24"></path><path d="M0 -24 l-9 -5 M0 -24 l-7 -8 M0 -24 l-3 -10 M0 -24 l0 -11 M0 -24 l3 -10 M0 -24 l7 -8 M0 -24 l9 -5"></path><circle cy="2" r="2" fill="#CFCAD8"></circle></g>
+      <g transform="translate(110,40) rotate(10)"><path d="M0 0 V-24"></path><path d="M0 -24 l-9 -5 M0 -24 l-7 -8 M0 -24 l-3 -10 M0 -24 l0 -11 M0 -24 l3 -10 M0 -24 l7 -8 M0 -24 l9 -5"></path><circle cy="2" r="2" fill="#CFCAD8"></circle></g>
+      <g transform="translate(180,70) rotate(-8)"><path d="M0 0 V-24"></path><path d="M0 -24 l-9 -5 M0 -24 l-7 -8 M0 -24 l-3 -10 M0 -24 l0 -11 M0 -24 l3 -10 M0 -24 l7 -8 M0 -24 l9 -5"></path><circle cy="2" r="2" fill="#CFCAD8"></circle></g>
+      <g transform="translate(255,34) rotate(24)"><path d="M0 0 V-24"></path><path d="M0 -24 l-9 -5 M0 -24 l-7 -8 M0 -24 l-3 -10 M0 -24 l0 -11 M0 -24 l3 -10 M0 -24 l7 -8 M0 -24 l9 -5"></path><circle cy="2" r="2" fill="#CFCAD8"></circle></g>
+    </svg>
+    <p class="ps"><b>P.S.</b> The cashmere goats have asked me to remind you to stay warm this week. They're showing off.</p>
+  </div>
+
+  <div class="foot" id="s-foot">
+    <img src="r/logo_cream-b4305cb264.png" alt="Herbal Revolution">
+    <p class="b">Herbal Revolution Farm + Apothecary · 1341 Heald Hwy, Union, Maine 04862</p>
+    <p>USDA Certified Organic by MOFGA · You're getting this because you joined our list at herbalrev.com. <u>Unsubscribe</u></p>
+  </div>
+</div></body></html>

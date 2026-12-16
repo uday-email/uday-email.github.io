@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>How old is your cumin? – Diaspora Co. (concept)</title>
+<style>
+@font-face{font-family:'Mackinac';src:url(r/mackinac400-e4296a9667.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Mackinac';src:url(r/mackinac500-f7717dab25.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Mackinac';src:url(r/mackinac700-638eb571d2.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Mackinac';src:url(r/mackinac800-4148d7e8cb.woff2) format('woff2');font-weight:800}
+@font-face{font-family:'Fustat';src:url(r/fustat4-c8c001a0c4.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Fustat';src:url(r/fustat6-f4bb15de2a.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Fustat';src:url(r/fustat7-c7330c132b.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Fustat';src:url(r/fustat8-da44260cac.woff2) format('woff2');font-weight:800}
+:root{--cream:#fffceb;--logo:#fffdf0;--pink:#d5137b;--pink2:#ba2778;--orange:#f57320;--sun:#f9a600;--lime:#e3f6a4;--mint:#d9ede4;--sage:#bcd8cb;--blush:#f9eae8;--red:#c4301c;--ink:#000}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Fustat',Arial,sans-serif;color:#000;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:'Fustat';font-weight:800;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--pink);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--pink);display:flex;align-items:center;justify-content:center;color:var(--logo);font-family:'Mackinac';font-weight:800;font-size:18px}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--cream);overflow:hidden;position:relative}
+.h{font-family:'Mackinac',Georgia,serif;font-weight:800;letter-spacing:-.01em}
+.k{font-family:'Fustat';font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.lk{display:inline-block;font-family:'Fustat';font-weight:800;font-size:16px;letter-spacing:.06em;text-transform:uppercase;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+.top{background:var(--pink);color:var(--logo);text-align:center;padding:22px 0 18px}
+.logo{display:block;width:220px;margin:0 auto;color:var(--logo)}
+.logo svg{display:block;width:220px;height:auto}
+.top .k{margin-top:12px;font-size:12px;color:var(--logo);opacity:.9}
+
+.hero{text-align:center;padding:40px 36px 0}
+.hero h1{font-size:76px;line-height:70px;color:var(--pink)}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .sub{margin-top:18px;font-size:20px;line-height:28px;font-weight:600}
+.shot{position:relative;margin-top:30px}
+.shot img{display:block;width:600px;height:560px}
+.shot .tag{position:absolute;left:50%;bottom:-24px;transform:translateX(-50%) rotate(-3deg);background:var(--lime);color:#000;font-family:'Mackinac';font-weight:700;font-size:26px;line-height:30px;padding:12px 26px;border-radius:999px;white-space:nowrap;box-shadow:0 8px 18px rgba(0,0,0,.18)}
+
+.truth{background:var(--pink);color:var(--logo);padding:64px 46px 46px}
+.truth .row{display:flex;gap:26px;align-items:flex-start}
+.truth .row + .row{margin-top:30px;padding-top:30px;border-top:1px solid rgba(255,253,240,.35)}
+.truth .big{flex:none;width:200px;font-size:78px;line-height:68px;color:var(--lime)}
+.truth .big small{display:block;font-family:'Fustat';font-weight:800;font-size:15px;letter-spacing:.14em;line-height:20px;text-transform:uppercase;margin-top:8px;color:var(--logo)}
+.truth p{font-size:18px;line-height:27px}
+.truth .q{margin-top:34px;font-family:'Mackinac';font-weight:500;font-size:27px;line-height:36px;text-align:center}
+.truth .q span{display:block;margin-top:10px;font-family:'Fustat';font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+
+.test{background:var(--lime);padding:46px 46px 44px}
+.test .h{font-size:39px;line-height:44px;text-align:center;white-space:nowrap}
+.test .hs{margin-top:6px;text-align:center;font-size:17px;font-weight:600}
+.step{display:flex;gap:18px;margin-top:24px;align-items:flex-start}
+.step .n{flex:none;width:52px;height:52px;border-radius:50%;background:var(--pink);color:var(--logo);font-family:'Mackinac';font-weight:800;font-size:28px;line-height:52px;text-align:center}
+.step b{display:block;font-family:'Mackinac';font-weight:800;font-size:24px;line-height:28px}
+.step p{margin-top:4px;font-size:17px;line-height:25px}
+
+.drawer{padding:52px 30px 20px;text-align:center}
+.drawer .h{font-size:46px;line-height:48px;color:var(--pink)}
+.drawer .hs{margin:12px auto 0;width:470px;font-size:18px;line-height:26px}
+.grid{display:grid;grid-template-columns:repeat(3,172px);gap:22px 20px;justify-content:center;margin-top:30px;text-align:left}
+.tile img{display:block;width:172px;height:172px;border-radius:10px}
+.tile .nm{margin-top:10px;font-family:'Mackinac';font-weight:800;font-size:19px;line-height:22px}
+.tile .fm{margin-top:4px;font-size:13px;line-height:18px;font-weight:700;color:var(--pink2)}
+.tile .ds{margin-top:4px;font-size:14px;line-height:20px}
+
+.offer{background:var(--sun);text-align:center;padding:0 0 40px;margin-top:36px}
+.offer img{display:block;width:600px;height:600px}
+.offer .h{margin-top:-6px;font-size:40px;line-height:44px;color:#000}
+.offer .price{margin-top:10px;font-family:'Mackinac';font-weight:800;font-size:34px;line-height:38px;color:var(--pink)}
+.offer .price s{font-weight:500;font-size:26px;color:#000;opacity:.55;margin-left:8px}
+.offer p{margin:12px auto 0;width:490px;font-size:18px;line-height:26px;font-weight:600}
+.offer .lk{margin-top:20px;font-size:19px;color:#000}
+
+.root{padding:50px 46px 44px;text-align:center;background:var(--cream)}
+.root .k{color:var(--pink)}
+.root .h{margin-top:10px;font-size:38px;line-height:42px}
+.root p{margin:16px auto 0;width:480px;font-size:18px;line-height:27px}
+.root .fair{margin:28px auto 0;width:460px;border-top:2px solid var(--pink);border-bottom:2px solid var(--pink);padding:18px 0}
+.root .fair .h{margin:0;font-size:56px;line-height:56px;color:var(--pink)}
+.root .fair span{display:block;margin-top:6px;font-size:15px;font-weight:700}
+.ps{margin-top:30px;font-size:16px;line-height:24px}
+.ps b{font-family:'Mackinac';font-weight:800}
+
+.foot{background:var(--pink);color:var(--logo);text-align:center;padding:30px 40px 28px}
+.foot .logo{width:160px}.foot .logo svg{width:160px}
+.foot .pill{margin-top:16px;font-size:12px}
+.foot .m{margin-top:10px;font-size:13px;line-height:20px;opacity:.85}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="top"><div class="logo"><svg viewBox="0 0 940 68" xmlns="http://www.w3.org/2000/svg" fill="currentColor"> <path d="M0,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4S1.4,2.6,0,1.5v-.3h28.9c8.1,0,15.1,1.2,20.9,3.7s10.2,6.1,13.3,10.9,4.6,10.5,4.6,17.3-1.6,12.7-4.7,17.7c-3.2,5-7.6,8.8-13.5,11.5-5.8,2.7-12.7,4-20.7,4H0v-.3H0v-.2ZM27.6,59.2c7.3,0,12.9-2.3,17-6.8s6.1-11,6.1-19.3-2-14.6-5.9-18.8-9.7-6.2-17.2-6.2h-7.7v51.1h7.7Z"></path> <path d="M71.2,65.8c1.5-1.1,2.5-2.7,3-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-3-4.6v-.3h23.8v.3c-1.5,1.2-2.5,2.7-3,4.6s-.8,4.8-.8,8.4v38.2c0,3.6.3,6.4.8,8.4.5,2,1.5,3.5,3,4.7v.3h-23.8v-.3Z"></path> <path d="M105.5,55.4L123.4,7.5c.4-1,.6-2.1.6-3.3s-.2-2.2-.6-3h16.4l20.7,54.8c.9,2.4,1.9,4.4,3,6,1.1,1.6,2.4,2.9,3.9,3.9v.3h-26.3v-.3c2.2-1.2,3.3-2.9,3.3-5.2s-.3-2.6-.9-4.6l-2.7-8.1h-23.4l-2.7,7.7c-.8,2.3-1.2,4.1-1.2,5.5,0,2.1,1,3.7,2.9,4.6v.3h-18.8v-.3c3.5-2.3,6.1-5.8,7.9-10.5h0ZM138.7,41.5l-9.4-28.6-9.8,28.6h19.2Z"></path> <path d="M178.5,65.2c-4.2-1.7-7.6-4.2-10.2-7.5-2.6-3.3-4.2-7.3-4.7-12h14.7c.3,4.6,1.7,8.3,4.2,11.1s6,4.3,10.4,4.3,5.7-.7,7.5-2.2,2.8-3.6,2.8-6.3-.6-3.7-1.8-5.1c-1.2-1.4-2.9-2.7-5.1-3.9s-5.6-2.8-10.3-4.8c-4.5-1.9-8.2-3.8-11-5.5s-5.1-3.8-6.7-6.3-2.5-5.4-2.5-8.9,1-7.2,3.1-9.9c2.1-2.7,4.9-4.8,8.5-6.2,3.6-1.4,7.7-2.1,12.3-2.1,7.1,0,13.2,1.7,18.1,5,5,3.3,8,8.2,9.2,14.5h-14.3c-.5-3.8-1.8-6.9-4.1-9.3s-5.3-3.6-9.1-3.6-5.4.7-7,2-2.4,3.2-2.4,5.5.6,3.7,1.9,5.2c1.2,1.4,2.9,2.7,5,3.8,2.1,1.1,5.2,2.6,9.5,4.5,5.1,2.2,9.1,4.2,11.9,5.9,2.9,1.7,5.1,3.8,6.8,6.2s2.5,5.4,2.5,8.9-1.1,7.4-3.2,10.3-5.1,5.1-8.9,6.6-8.2,2.3-13.2,2.3-9.8-.8-14-2.5h.1Z"></path> <path d="M221.6,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h26.7c9.4,0,16.5,1.4,21.4,4.3s7.3,7.4,7.3,13.7-2.7,11-8,14.1c-5.4,3-12.7,4.6-22.1,4.6h-5.3v15c0,3.6.3,6.4.8,8.4.5,2,1.6,3.5,3.1,4.7v.3h-23.9v-.3h0v-.2ZM245.8,31.4c9.9,0,14.9-4.1,14.9-12.3s-4.5-11.4-13.6-11.4h-5.5v23.7h4.3,0Z"></path> <path d="M296.6,63.5c-5.5-2.8-9.8-6.7-12.8-11.8-3-5.1-4.5-11.1-4.5-17.9s1.5-12.7,4.5-17.8,7.3-9,12.8-11.8S308.5,0,315.7,0s13.5,1.4,19,4.2c5.5,2.8,9.7,6.7,12.7,11.8,3,5.1,4.5,11.1,4.5,17.9s-1.5,12.7-4.5,17.8-7.3,9-12.7,11.8-11.8,4.2-19,4.2-13.6-1.4-19.1-4.2h0ZM301.4,53.2c3.4,4.8,8.2,7.2,14.3,7.2s10.8-2.4,14.2-7.2c3.4-4.8,5.1-11.3,5.1-19.4s-1.7-14.5-5.1-19.2c-3.4-4.8-8.1-7.1-14.2-7.1s-10.9,2.4-14.3,7.1c-3.4,4.8-5.1,11.2-5.1,19.4s1.7,14.5,5.1,19.3h0Z"></path> <path d="M355.7,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h28.7c8.7,0,15.3,1.3,19.9,4s6.9,6.9,6.9,12.8-1.5,8.6-4.5,11.4-7.1,4.6-12.5,5.4l22.7,30.6v.7h-18.5l-18.7-29.7h-4v16.3c0,3.6.3,6.4.8,8.4.5,2,1.6,3.5,3.1,4.7v.3h-23.8v-.3h-.1ZM380.4,30.2c9.8,0,14.7-3.9,14.7-11.8s-4.6-10.7-13.9-10.7h-5.7v22.6h4.9Z"></path> <path d="M427.7,55.4l17.8-47.9c.4-1,.6-2.1.6-3.3s-.2-2.2-.6-3h16.4l20.7,54.8c.9,2.4,1.9,4.4,3,6,1.1,1.6,2.4,2.9,3.9,3.9v.3h-26.3v-.3c2.2-1.2,3.3-2.9,3.3-5.2s-.3-2.6-.9-4.6l-2.7-8.1h-23.4l-2.7,7.7c-.8,2.3-1.2,4.1-1.2,5.5,0,2.1,1,3.7,2.9,4.6v.3h-18.8v-.3c3.5-2.3,6.1-5.8,7.9-10.5h0ZM460.9,41.5l-9.3-28.6-9.8,28.6h19.1Z"></path> <path d="M525.1,65.2c-4.2-1.7-7.6-4.2-10.2-7.5s-4.2-7.3-4.7-12h14.7c.3,4.6,1.7,8.3,4.2,11.1s6,4.3,10.4,4.3,5.7-.7,7.5-2.2,2.8-3.6,2.8-6.3-.6-3.7-1.8-5.1-2.9-2.7-5.1-3.9-5.6-2.8-10.3-4.8c-4.5-1.9-8.2-3.8-11-5.5s-5-3.8-6.7-6.3-2.5-5.4-2.5-8.9,1-7.2,3.1-9.9c2.1-2.7,4.9-4.8,8.5-6.2s7.7-2.1,12.3-2.1c7.2,0,13.2,1.7,18.2,5s8,8.2,9.2,14.5h-14.3c-.5-3.8-1.8-6.9-4.1-9.3s-5.3-3.6-9.1-3.6-5.4.7-7,2-2.5,3.2-2.5,5.5.6,3.7,1.8,5.2c1.2,1.4,2.9,2.7,5,3.8,2.1,1.1,5.2,2.6,9.5,4.5,5.1,2.2,9.1,4.2,11.9,5.9,2.9,1.7,5.1,3.8,6.8,6.2,1.7,2.4,2.5,5.4,2.5,8.9s-1.1,7.4-3.2,10.3c-2.1,2.9-5.1,5.1-8.9,6.6-3.8,1.5-8.2,2.3-13.2,2.3s-9.8-.8-14-2.5h.2Z"></path> <path d="M568.2,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h26.7c9.4,0,16.5,1.4,21.4,4.3s7.3,7.4,7.3,13.7-2.7,11-8,14.1c-5.3,3-12.7,4.6-22.1,4.6h-5.3v15c0,3.6.3,6.4.8,8.4.5,2,1.6,3.5,3.1,4.7v.3h-23.9v-.3h0v-.2ZM592.4,31.4c9.9,0,14.8-4.1,14.8-12.3s-4.5-11.4-13.7-11.4h-5.5v23.7h4.4Z"></path> <path d="M628.5,65.8c1.5-1.1,2.5-2.7,3-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-3-4.6v-.3h23.8v.3c-1.5,1.2-2.5,2.7-3,4.6s-.8,4.8-.8,8.4v38.2c0,3.6.3,6.4.8,8.4.5,2,1.5,3.5,3,4.7v.3h-23.8v-.3Z"></path> <path d="M672.2,63.3c-5.2-2.8-9.2-6.8-12-11.9s-4.2-10.9-4.2-17.5,1.5-12.9,4.5-18,7.2-9,12.6-11.8C678.4,1.4,684.5,0,691.3,0s15.7,2.1,21.6,6.2c5.9,4.2,9.8,10.2,11.6,18.1h-15.8c-.9-5.2-2.9-9.3-5.8-12.4-3-3.1-6.8-4.6-11.3-4.6s-7.1,1.1-9.9,3.3c-2.8,2.2-5,5.1-6.4,8.8s-2.2,7.8-2.2,12.4c0,7.8,1.8,13.9,5.5,18.4s8.8,6.7,15.4,6.7,10.7-1.8,14.5-5.3,6.2-8.3,7.3-14.4h9.2c-.9,6.2-2.8,11.5-5.9,16.1-3.1,4.5-7,8-12,10.5-4.9,2.5-10.6,3.7-16.9,3.7s-12.8-1.4-18-4.2h0Z"></path> <path d="M728.1,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h47v11.8c-5.3-1.9-9.3-3.2-12.1-3.9-2.8-.7-5.6-1.1-8.4-1.1h-6.6v21.3h4.1c4.5,0,10.6-.4,18.4-1.1v8.7c-5.7-.7-11.8-1.1-18.4-1.1h-4.1v23.7h6.8c3.5,0,7-.4,10.3-1.2,3.3-.8,7.3-2.2,11.8-4.2v12.1h-48.8v-.3h0Z"></path> <path d="M815.2,63.3c-5.2-2.8-9.2-6.8-12-11.9s-4.2-10.9-4.2-17.5,1.5-12.9,4.5-18,7.2-9,12.6-11.8C821.4,1.4,827.5,0,834.3,0s15.7,2.1,21.6,6.2c5.9,4.2,9.8,10.2,11.6,18.1h-15.8c-.9-5.2-2.9-9.3-5.8-12.4-3-3.1-6.8-4.6-11.3-4.6s-7.1,1.1-9.9,3.3c-2.8,2.2-5,5.1-6.4,8.8s-2.2,7.8-2.2,12.4c0,7.8,1.8,13.9,5.5,18.4s8.8,6.7,15.4,6.7,10.7-1.8,14.5-5.3,6.2-8.3,7.3-14.4h9.2c-.9,6.2-2.8,11.5-5.9,16.1-3.1,4.5-7,8-12,10.5-4.9,2.5-10.6,3.7-16.9,3.7s-12.8-1.4-18-4.2h0Z"></path> <path d="M882.8,65c-3.8-1.9-6.7-4.5-8.8-8s-3.1-7.5-3.1-12.2,1-8.8,3.1-12.2c2.1-3.4,5-6.1,8.8-7.9s8.2-2.8,13.1-2.8,9.3.9,13.1,2.8,6.7,4.5,8.7,7.9c2.1,3.4,3.1,7.5,3.1,12.2s-1,8.8-3.1,12.3-5,6.1-8.7,7.9-8.1,2.8-13.1,2.8-9.3-.9-13.1-2.8h0ZM888.3,57.4c1.8,2.8,4.3,4.2,7.6,4.2s5.8-1.4,7.6-4.2c1.7-2.8,2.6-7,2.6-12.6s-.9-9.7-2.6-12.5c-1.8-2.8-4.3-4.2-7.6-4.2s-5.9,1.4-7.6,4.2-2.7,7-2.7,12.5.9,9.7,2.7,12.6Z"></path> <path d="M924.9,53.5h13.1v12.7h-13.1v-12.7Z"></path> </svg></div><div class="k">New year, honest question</div></div>
+
+ <div class="hero">
+  <h1 class="h">How old is your <em>cumin?</em></h1>
+  <div class="sub">Go open the spice drawer. Find the jar. Turn it over.</div>
+ </div>
+ <div class="shot"><img src="r/hero-07b6b709c4.jpg" alt="Jodhana Cumin Seeds tin on cumin seeds"><div class="tag">Go on, we'll wait.</div></div>
+
+ <div class="truth">
+  <div class="row"><div class="big h">5–7<small>years old</small></div><p>That's how old grocery store spices often are by the time they reach your shelf. Nobody prints that on the jar.</p></div>
+  <div class="row"><div class="big h">10<small>pairs of hands</small></div><p>In the old spice trade, a spice can change hands upwards of 10 times before it gets to you, while the farmer who grew it makes almost nothing.</p></div>
+  <div class="q">“The final spice on your shelf was usually an old, dusty shadow of what it once was.”<span>Sana Javeri Kadri, our founder</span></div>
+ </div>
+
+ <div class="test">
+  <div class="h">The 10-second drawer test</div>
+  <div class="hs">Try it on whatever jar you're holding.</div>
+  <div class="step"><div class="n">1</div><div><b>Rub a pinch</b><p>Warm it between your fingers. If you have to hunt for the smell, the flavor has left the building.</p></div></div>
+  <div class="step"><div class="n">2</div><div><b>Look at the color</b><p>Fresh spices are loud: deep orange turmeric, glossy black pepper. Faded and dusty means tired.</p></div></div>
+  <div class="step"><div class="n">3</div><div><b>Find a date</b><p>No date at all? That's your answer. Our single-origin tins are stamped with a best-by date four years from harvest.</p></div></div>
+ </div>
+
+ <div class="drawer">
+  <div class="h">Failed? Start the year with six fresh ones.</div>
+  <div class="hs">Our six most-loved, everyday spices, each from farmers we know by name.</div>
+  <div class="grid">
+   <div class="tile"><img src="r/t_cumin-4d1ed7f133.jpg" alt=""><div class="nm">Jodhana Cumin</div><div class="fm">Vishnoi family, Jodhpur</div><div class="ds">Pungent, earthy, deeply savory.</div></div>
+   <div class="tile"><img src="r/t_pepper-1598d1474e.jpg" alt=""><div class="nm">Aranya Black Pepper</div><div class="fm">Parameswaran family, Kerala</div><div class="ds">A depth you don't find in most pepper.</div></div>
+   <div class="tile"><img src="r/t_turmeric-e50448e6d8.jpg" alt=""><div class="nm">Pragati Turmeric</div><div class="fm">Kasaraneni family farm</div><div class="ds">Bright, for dal, curry and haldi doodh.</div></div>
+   <div class="tile"><img src="r/t_cardamom-ae8806fddf.jpg" alt=""><div class="nm">Baraka Cardamom</div><div class="fm">Chacko family food forest, Kerala</div><div class="ds">The most fragrant, minty pods.</div></div>
+   <div class="tile"><img src="r/t_cinnamon-25e3326921.jpg" alt=""><div class="nm">Peni Miris Cinnamon</div><div class="fm">Eko Land farmers, Sri Lanka</div><div class="ds">Sweet and spicy, for bakes and coffee.</div></div>
+   <div class="tile"><img src="r/t_garlic-220bdce08d.jpg" alt=""><div class="nm">Pahadi Pink Garlic</div><div class="fm">Himalayan villages, Uttarakhand</div><div class="ds">Tastes exactly like garlic bread.</div></div>
+  </div>
+ </div>
+
+ <div class="offer">
+  <img src="r/sixpack-eacbe57cfd.jpg" alt="Pantry Refresh 6-pack">
+  <div class="h">The Pantry Refresh 6-pack</div>
+  <div class="price">$75.50<s>$79.50</s></div>
+  <p>All six in one box. It's just over $75, so it ships free.<br>Restocking or starting fresh? This is the place to begin.</p>
+  <a class="lk">Refresh my pantry</a>
+ </div>
+
+ <div class="root">
+  <div class="k">Where it started</div>
+  <div class="h">One farmer. One spice.<br>Fall 2017.</div>
+  <p>Sana was 23 when she started Diaspora Co. with a single spice: Pragati Turmeric, grown by Mr. Prabhu Kasaraneni, a young farmer who chose to farm regeneratively when no one around him did. That turmeric is still in this box.</p>
+  <div class="fair"><div class="h">3–5x</div><span>the commodity price. That's what we pay<br>our farm partners, on average.</span></div>
+  <p class="ps"><b>P.S.</b> Don't toss the old tins when they're empty. People keep toothpicks, matches and secret messages in them.</p>
+ </div>
+
+ <div class="foot">
+  <div class="logo"><svg viewBox="0 0 940 68" xmlns="http://www.w3.org/2000/svg" fill="currentColor"> <path d="M0,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4S1.4,2.6,0,1.5v-.3h28.9c8.1,0,15.1,1.2,20.9,3.7s10.2,6.1,13.3,10.9,4.6,10.5,4.6,17.3-1.6,12.7-4.7,17.7c-3.2,5-7.6,8.8-13.5,11.5-5.8,2.7-12.7,4-20.7,4H0v-.3H0v-.2ZM27.6,59.2c7.3,0,12.9-2.3,17-6.8s6.1-11,6.1-19.3-2-14.6-5.9-18.8-9.7-6.2-17.2-6.2h-7.7v51.1h7.7Z"></path> <path d="M71.2,65.8c1.5-1.1,2.5-2.7,3-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-3-4.6v-.3h23.8v.3c-1.5,1.2-2.5,2.7-3,4.6s-.8,4.8-.8,8.4v38.2c0,3.6.3,6.4.8,8.4.5,2,1.5,3.5,3,4.7v.3h-23.8v-.3Z"></path> <path d="M105.5,55.4L123.4,7.5c.4-1,.6-2.1.6-3.3s-.2-2.2-.6-3h16.4l20.7,54.8c.9,2.4,1.9,4.4,3,6,1.1,1.6,2.4,2.9,3.9,3.9v.3h-26.3v-.3c2.2-1.2,3.3-2.9,3.3-5.2s-.3-2.6-.9-4.6l-2.7-8.1h-23.4l-2.7,7.7c-.8,2.3-1.2,4.1-1.2,5.5,0,2.1,1,3.7,2.9,4.6v.3h-18.8v-.3c3.5-2.3,6.1-5.8,7.9-10.5h0ZM138.7,41.5l-9.4-28.6-9.8,28.6h19.2Z"></path> <path d="M178.5,65.2c-4.2-1.7-7.6-4.2-10.2-7.5-2.6-3.3-4.2-7.3-4.7-12h14.7c.3,4.6,1.7,8.3,4.2,11.1s6,4.3,10.4,4.3,5.7-.7,7.5-2.2,2.8-3.6,2.8-6.3-.6-3.7-1.8-5.1c-1.2-1.4-2.9-2.7-5.1-3.9s-5.6-2.8-10.3-4.8c-4.5-1.9-8.2-3.8-11-5.5s-5.1-3.8-6.7-6.3-2.5-5.4-2.5-8.9,1-7.2,3.1-9.9c2.1-2.7,4.9-4.8,8.5-6.2,3.6-1.4,7.7-2.1,12.3-2.1,7.1,0,13.2,1.7,18.1,5,5,3.3,8,8.2,9.2,14.5h-14.3c-.5-3.8-1.8-6.9-4.1-9.3s-5.3-3.6-9.1-3.6-5.4.7-7,2-2.4,3.2-2.4,5.5.6,3.7,1.9,5.2c1.2,1.4,2.9,2.7,5,3.8,2.1,1.1,5.2,2.6,9.5,4.5,5.1,2.2,9.1,4.2,11.9,5.9,2.9,1.7,5.1,3.8,6.8,6.2s2.5,5.4,2.5,8.9-1.1,7.4-3.2,10.3-5.1,5.1-8.9,6.6-8.2,2.3-13.2,2.3-9.8-.8-14-2.5h.1Z"></path> <path d="M221.6,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h26.7c9.4,0,16.5,1.4,21.4,4.3s7.3,7.4,7.3,13.7-2.7,11-8,14.1c-5.4,3-12.7,4.6-22.1,4.6h-5.3v15c0,3.6.3,6.4.8,8.4.5,2,1.6,3.5,3.1,4.7v.3h-23.9v-.3h0v-.2ZM245.8,31.4c9.9,0,14.9-4.1,14.9-12.3s-4.5-11.4-13.6-11.4h-5.5v23.7h4.3,0Z"></path> <path d="M296.6,63.5c-5.5-2.8-9.8-6.7-12.8-11.8-3-5.1-4.5-11.1-4.5-17.9s1.5-12.7,4.5-17.8,7.3-9,12.8-11.8S308.5,0,315.7,0s13.5,1.4,19,4.2c5.5,2.8,9.7,6.7,12.7,11.8,3,5.1,4.5,11.1,4.5,17.9s-1.5,12.7-4.5,17.8-7.3,9-12.7,11.8-11.8,4.2-19,4.2-13.6-1.4-19.1-4.2h0ZM301.4,53.2c3.4,4.8,8.2,7.2,14.3,7.2s10.8-2.4,14.2-7.2c3.4-4.8,5.1-11.3,5.1-19.4s-1.7-14.5-5.1-19.2c-3.4-4.8-8.1-7.1-14.2-7.1s-10.9,2.4-14.3,7.1c-3.4,4.8-5.1,11.2-5.1,19.4s1.7,14.5,5.1,19.3h0Z"></path> <path d="M355.7,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h28.7c8.7,0,15.3,1.3,19.9,4s6.9,6.9,6.9,12.8-1.5,8.6-4.5,11.4-7.1,4.6-12.5,5.4l22.7,30.6v.7h-18.5l-18.7-29.7h-4v16.3c0,3.6.3,6.4.8,8.4.5,2,1.6,3.5,3.1,4.7v.3h-23.8v-.3h-.1ZM380.4,30.2c9.8,0,14.7-3.9,14.7-11.8s-4.6-10.7-13.9-10.7h-5.7v22.6h4.9Z"></path> <path d="M427.7,55.4l17.8-47.9c.4-1,.6-2.1.6-3.3s-.2-2.2-.6-3h16.4l20.7,54.8c.9,2.4,1.9,4.4,3,6,1.1,1.6,2.4,2.9,3.9,3.9v.3h-26.3v-.3c2.2-1.2,3.3-2.9,3.3-5.2s-.3-2.6-.9-4.6l-2.7-8.1h-23.4l-2.7,7.7c-.8,2.3-1.2,4.1-1.2,5.5,0,2.1,1,3.7,2.9,4.6v.3h-18.8v-.3c3.5-2.3,6.1-5.8,7.9-10.5h0ZM460.9,41.5l-9.3-28.6-9.8,28.6h19.1Z"></path> <path d="M525.1,65.2c-4.2-1.7-7.6-4.2-10.2-7.5s-4.2-7.3-4.7-12h14.7c.3,4.6,1.7,8.3,4.2,11.1s6,4.3,10.4,4.3,5.7-.7,7.5-2.2,2.8-3.6,2.8-6.3-.6-3.7-1.8-5.1-2.9-2.7-5.1-3.9-5.6-2.8-10.3-4.8c-4.5-1.9-8.2-3.8-11-5.5s-5-3.8-6.7-6.3-2.5-5.4-2.5-8.9,1-7.2,3.1-9.9c2.1-2.7,4.9-4.8,8.5-6.2s7.7-2.1,12.3-2.1c7.2,0,13.2,1.7,18.2,5s8,8.2,9.2,14.5h-14.3c-.5-3.8-1.8-6.9-4.1-9.3s-5.3-3.6-9.1-3.6-5.4.7-7,2-2.5,3.2-2.5,5.5.6,3.7,1.8,5.2c1.2,1.4,2.9,2.7,5,3.8,2.1,1.1,5.2,2.6,9.5,4.5,5.1,2.2,9.1,4.2,11.9,5.9,2.9,1.7,5.1,3.8,6.8,6.2,1.7,2.4,2.5,5.4,2.5,8.9s-1.1,7.4-3.2,10.3c-2.1,2.9-5.1,5.1-8.9,6.6-3.8,1.5-8.2,2.3-13.2,2.3s-9.8-.8-14-2.5h.2Z"></path> <path d="M568.2,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h26.7c9.4,0,16.5,1.4,21.4,4.3s7.3,7.4,7.3,13.7-2.7,11-8,14.1c-5.3,3-12.7,4.6-22.1,4.6h-5.3v15c0,3.6.3,6.4.8,8.4.5,2,1.6,3.5,3.1,4.7v.3h-23.9v-.3h0v-.2ZM592.4,31.4c9.9,0,14.8-4.1,14.8-12.3s-4.5-11.4-13.7-11.4h-5.5v23.7h4.4Z"></path> <path d="M628.5,65.8c1.5-1.1,2.5-2.7,3-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-3-4.6v-.3h23.8v.3c-1.5,1.2-2.5,2.7-3,4.6s-.8,4.8-.8,8.4v38.2c0,3.6.3,6.4.8,8.4.5,2,1.5,3.5,3,4.7v.3h-23.8v-.3Z"></path> <path d="M672.2,63.3c-5.2-2.8-9.2-6.8-12-11.9s-4.2-10.9-4.2-17.5,1.5-12.9,4.5-18,7.2-9,12.6-11.8C678.4,1.4,684.5,0,691.3,0s15.7,2.1,21.6,6.2c5.9,4.2,9.8,10.2,11.6,18.1h-15.8c-.9-5.2-2.9-9.3-5.8-12.4-3-3.1-6.8-4.6-11.3-4.6s-7.1,1.1-9.9,3.3c-2.8,2.2-5,5.1-6.4,8.8s-2.2,7.8-2.2,12.4c0,7.8,1.8,13.9,5.5,18.4s8.8,6.7,15.4,6.7,10.7-1.8,14.5-5.3,6.2-8.3,7.3-14.4h9.2c-.9,6.2-2.8,11.5-5.9,16.1-3.1,4.5-7,8-12,10.5-4.9,2.5-10.6,3.7-16.9,3.7s-12.8-1.4-18-4.2h0Z"></path> <path d="M728.1,65.8c1.4-1.1,2.4-2.7,2.9-4.7s.8-4.8.8-8.4V14.5c0-3.7-.3-6.5-.8-8.4s-1.5-3.5-2.9-4.6v-.3h47v11.8c-5.3-1.9-9.3-3.2-12.1-3.9-2.8-.7-5.6-1.1-8.4-1.1h-6.6v21.3h4.1c4.5,0,10.6-.4,18.4-1.1v8.7c-5.7-.7-11.8-1.1-18.4-1.1h-4.1v23.7h6.8c3.5,0,7-.4,10.3-1.2,3.3-.8,7.3-2.2,11.8-4.2v12.1h-48.8v-.3h0Z"></path> <path d="M815.2,63.3c-5.2-2.8-9.2-6.8-12-11.9s-4.2-10.9-4.2-17.5,1.5-12.9,4.5-18,7.2-9,12.6-11.8C821.4,1.4,827.5,0,834.3,0s15.7,2.1,21.6,6.2c5.9,4.2,9.8,10.2,11.6,18.1h-15.8c-.9-5.2-2.9-9.3-5.8-12.4-3-3.1-6.8-4.6-11.3-4.6s-7.1,1.1-9.9,3.3c-2.8,2.2-5,5.1-6.4,8.8s-2.2,7.8-2.2,12.4c0,7.8,1.8,13.9,5.5,18.4s8.8,6.7,15.4,6.7,10.7-1.8,14.5-5.3,6.2-8.3,7.3-14.4h9.2c-.9,6.2-2.8,11.5-5.9,16.1-3.1,4.5-7,8-12,10.5-4.9,2.5-10.6,3.7-16.9,3.7s-12.8-1.4-18-4.2h0Z"></path> <path d="M882.8,65c-3.8-1.9-6.7-4.5-8.8-8s-3.1-7.5-3.1-12.2,1-8.8,3.1-12.2c2.1-3.4,5-6.1,8.8-7.9s8.2-2.8,13.1-2.8,9.3.9,13.1,2.8,6.7,4.5,8.7,7.9c2.1,3.4,3.1,7.5,3.1,12.2s-1,8.8-3.1,12.3-5,6.1-8.7,7.9-8.1,2.8-13.1,2.8-9.3-.9-13.1-2.8h0ZM888.3,57.4c1.8,2.8,4.3,4.2,7.6,4.2s5.8-1.4,7.6-4.2c1.7-2.8,2.6-7,2.6-12.6s-.9-9.7-2.6-12.5c-1.8-2.8-4.3-4.2-7.6-4.2s-5.9,1.4-7.6,4.2-2.7,7-2.7,12.5.9,9.7,2.7,12.6Z"></path> <path d="M924.9,53.5h13.1v12.7h-13.1v-12.7Z"></path> </svg></div>
+  <div class="k pill">Single origin · Fair wages · Freshest harvest · Highest quality</div>
+  <div class="m">Recipes · Shop all · info@diasporaco.com<br>Instagram · Unsubscribe</div>
+ </div>
+</div></body></html>

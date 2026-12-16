@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Build your own Wild Honey Box – Wild Honey Box (concept)</title>
+<style>
+@font-face{font-family:'superclarendon';src:url('r/SC-Bold-b3b602a14a.woff2') format('woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'superclarendon';src:url('r/SC-Regular-7530ecee11.woff2') format('woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'superclarendon';src:url('r/SC-Italic-a86b4d8b19.woff2') format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'forma-djr-micro';src:url('r/FDM-Light-7d041e6320.woff2') format('woff2');font-weight:300;font-style:normal}
+@font-face{font-family:'forma-djr-micro';src:url('r/FDM-Regular-3dbc487716.woff2') format('woff2');font-weight:400;font-style:normal}
+@font-face{font-family:'forma-djr-micro';src:url('r/FDM-Medium-10f286735a.woff2') format('woff2');font-weight:500;font-style:normal}
+@font-face{font-family:'forma-djr-micro';src:url('r/FDM-Bold-81f1b07756.woff2') format('woff2');font-weight:700;font-style:normal}
+@font-face{font-family:'forma-djr-micro';src:url('r/FDM-ExtraBold-6734b9f1b5.woff2') format('woff2');font-weight:800;font-style:normal}
+@font-face{font-family:'confiteria-script';src:url('r/CS-SemiBold-b05947d923.woff2') format('woff2');font-weight:600;font-style:normal}
+:root{--blue:#1f47a3;--blue2:#1e4792;--orange:#ed9b33;--orange2:#ee8422;--green:#8fad15;--yellow:#ffcf01;--gray:#f2f2f2;--mid:#666666}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e5e5e5;font-family:'forma-djr-micro',Arial,sans-serif;color:#000;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-size:11px;font-weight:700;letter-spacing:2.6px;text-transform:uppercase;color:#000;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #e2e2e2}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--blue);color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center}
+.inbox .m{flex:1;font-size:14px;line-height:20px}
+.inbox .s{font-weight:700}.inbox .pv{color:var(--mid);font-size:13px}.inbox .dt{color:var(--mid);font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#000}
+.mail{width:600px;background:#fff;overflow:hidden}
+
+.head{padding:22px 0 18px;text-align:center;background:#fff}
+.head img{width:132px;display:block;margin:0 auto}
+.bar{background:var(--blue);color:#fff;font-size:14px;font-weight:700;letter-spacing:1.6px;text-align:center;padding:12px 10px 8px;text-transform:uppercase}
+.drip{display:block;width:600px;height:43px;margin-top:-1px}
+
+.hero{text-align:center;padding:22px 40px 0}
+.k{font-size:12.5px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase;color:var(--blue)}
+.sc{font-family:'superclarendon',Georgia,serif}
+.hero h1{font-family:'superclarendon',Georgia,serif;font-weight:700;color:var(--orange);font-size:42px;line-height:46px;margin-top:12px;letter-spacing:-.5px}
+.hero p{font-size:17px;line-height:27px;font-weight:400;margin:16px auto 0;max-width:500px}
+.box{display:block;width:600px;height:595px;margin:22px -40px 0}
+.math{text-align:center;padding:26px 40px 44px}
+.math .eq{font-family:'superclarendon',Georgia,serif;font-weight:700;color:var(--blue);font-size:40px;line-height:44px}
+.math .eq span{color:var(--orange)}
+.math .scr{font-family:'confiteria-script',cursive;font-weight:600;color:var(--green);font-size:30px;line-height:34px;margin-top:6px}
+.lnk{display:inline-block;margin-top:22px;font-size:15px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;color:var(--blue);text-decoration:none;border-bottom:4px solid var(--orange);padding-bottom:6px}
+
+.words{background:var(--gray);padding:48px 34px 34px}
+.words .hd{text-align:center}
+.words h2{font-family:'superclarendon',Georgia,serif;font-weight:700;color:var(--orange);font-size:34px;line-height:40px;margin-top:10px}
+.q{display:flex;align-items:center;gap:6px;margin-top:20px}
+.q.r{flex-direction:row-reverse}
+.q img{display:block;width:150px;height:auto;flex:none}
+.q.l img{transform:rotate(-6deg)}
+.q.r img{transform:rotate(6deg)}
+.q .t{flex:1;padding:0 10px}
+.q.r .t{text-align:right}
+.q blockquote{font-family:'superclarendon',Georgia,serif;font-style:italic;font-weight:400;font-size:27px;line-height:34px;color:var(--blue)}
+.q .who{font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#000;margin-top:10px}
+.q .who b{color:var(--orange);font-weight:800}
+
+.all{padding:42px 40px 46px;text-align:center}
+.comb{display:block;width:600px;height:18px;margin:0 -40px 30px}
+.all h2{font-family:'superclarendon',Georgia,serif;font-weight:700;color:var(--blue);font-size:30px;line-height:36px;margin-top:10px}
+.all .sub{font-size:15px;line-height:24px;margin-top:8px}
+.cloud{margin-top:20px;font-family:'superclarendon',Georgia,serif;font-weight:700;font-size:19px;line-height:34px}
+.cloud span{white-space:nowrap}
+.cloud .o{color:var(--orange)}.cloud .b{color:var(--blue)}
+.cloud i{font-style:normal;color:var(--green);padding:0 2px}
+
+.packs{background:var(--blue);color:#fff;padding:46px 34px 46px;text-align:center}
+.packs .k{color:var(--yellow)}
+.packs h2{font-family:'superclarendon',Georgia,serif;font-weight:700;font-size:32px;line-height:38px;margin-top:10px}
+.packs .sub{font-size:15.5px;line-height:24px;margin-top:8px}
+.pk{display:flex;gap:14px;margin-top:26px;text-align:left}
+.pk div{flex:1}
+.pk img{display:block;width:100%;height:auto;border:4px solid #fff}
+.pk b{display:block;font-family:'superclarendon',Georgia,serif;font-weight:700;font-size:17px;line-height:22px;margin-top:12px;color:var(--yellow)}
+.pk span{display:block;font-size:13px;line-height:19px;margin-top:4px}
+.packs .lnk{color:#fff;border-bottom-color:var(--yellow);margin-top:30px}
+
+.bar2{display:flex;gap:30px;align-items:center;padding:52px 40px 48px}
+.pol{flex:none;width:228px;background:#fff;padding:10px 10px 34px;box-shadow:0 6px 18px rgba(0,0,0,.2);transform:rotate(-4deg);position:relative}
+.pol img{display:block;width:208px;height:218px;object-fit:cover}
+.pol em{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-family:'confiteria-script',cursive;font-style:normal;font-weight:600;color:var(--green);font-size:22px}
+.bar2 h2{font-family:'superclarendon',Georgia,serif;font-weight:700;color:var(--orange);font-size:30px;line-height:35px;margin-top:10px}
+.bar2 p{font-size:15px;line-height:24px;margin-top:12px}
+.addr{margin-top:16px;font-size:13.5px;line-height:21px;font-weight:500;border-left:4px solid var(--orange);padding-left:12px}
+.addr b{color:var(--blue);font-weight:800}
+
+.non{background:var(--gray);text-align:center;padding:46px 50px 44px}
+.non .scr{font-family:'confiteria-script',cursive;font-weight:600;color:var(--green);font-size:40px;line-height:44px}
+.non h2{font-family:'superclarendon',Georgia,serif;font-weight:700;color:var(--blue);font-size:28px;line-height:34px;margin-top:6px}
+.non p{font-size:15.5px;line-height:25px;margin-top:12px}
+.non .sig{font-size:12px;font-weight:800;letter-spacing:2.2px;text-transform:uppercase;color:var(--orange);margin-top:18px}
+
+.foot{padding:26px 40px 30px;text-align:center;background:#fff}
+.foot img{width:96px;display:block;margin:0 auto}
+.foot .fine{font-size:12px;line-height:19px;color:var(--mid);margin-top:12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+<div class="head" id="e-head"><img src="r/logo-2f4503080a.png" alt="Wild Honey Box, est. 1994"></div>
+
+<div id="e-hero">
+ <div class="bar">Free shipping over $35</div>
+ <img class="drip" src="r/drip-5af1ee9974.png" alt="">
+ <div class="hero">
+  <div class="k">Stocking stuffers · $4 a jar</div>
+  <h1>Build your own<br>Wild Honey Box.</h1>
+  <p>Every creamy honey we make comes in a little 2 oz. jar for $4. Pick any nine and you're at $36, so shipping's on us. Not sure where to start? Here's the box we'd pack.</p>
+  <img class="box" src="r/hero-dca50d6286.png" alt="Nine 2 oz. jars of creamy honey stacked in a honey box: Cinnamon, Chai, Lemon, Cherry, Salted Caramel, Chocolate, Peppermint, Habanero and Salted Lime">
+ </div>
+ <div class="math">
+  <div class="eq">9 jars <span>×</span> $4 <span>=</span> $36</div>
+  <div class="scr">and shipping's free over $35</div>
+  <a class="lnk" href="#">Pick your nine</a>
+ </div>
+</div>
+
+<div class="words" id="e-words">
+ <div class="hd"><div class="k">In our own words</div><h2>We get a little excited.</h2></div>
+ <div class="q l"><img src="r/big-creamy-cinnamon-honey-eadcc71fc8.webp" alt="Creamy Cinnamon"><div class="t"><blockquote>“This is the BOMB in your morning coffee!”</blockquote><div class="who"><b>Creamy Cinnamon</b> · 2 oz. $4</div></div></div>
+ <div class="q r"><img src="r/big-creamy-chocolate-honey-39753cf3e5.webp" alt="Creamy Chocolate"><div class="t"><blockquote>“We call it ‘fudge in a jar.’”</blockquote><div class="who"><b>Creamy Chocolate</b> · 2 oz. $4</div></div></div>
+ <div class="q l"><img src="r/big-creamy-salted-lime-honey-97e8b70ef6.webp" alt="Creamy Salted Lime"><div class="t"><blockquote>“Meet our ‘margarita’ honey!”</blockquote><div class="who"><b>Creamy Salted Lime</b> · 2 oz. $4</div></div></div>
+ <div class="q r"><img src="r/big-creamy-habanero-honey-f47f86e78e.webp" alt="Creamy Habanero"><div class="t"><blockquote>“Perfectamente caliente!”</blockquote><div class="who"><b>Creamy Habanero</b> · 2 oz. $4</div></div></div>
+</div>
+
+<div class="all" id="e-all">
+ <img class="comb" src="r/comb-7c1df03ee4.png" alt="">
+ <div class="k">Or make it your nine</div>
+ <h2>All 27 come in a 2 oz. jar.</h2>
+ <p class="sub">Mix them however you like. It's $4 a jar, every flavor.</p>
+ <div class="cloud">
+  <span class="b">Blackberry&nbsp;<i>•</i></span> <span class="o">Chai&nbsp;<i>•</i></span> <span class="b">Cherry&nbsp;<i>•</i></span> <span class="o">Chocolate&nbsp;<i>•</i></span> <span class="b">Chocolate Churro&nbsp;<i>•</i></span> <span class="o">Chocolate Mint&nbsp;<i>•</i></span> <span class="b">Cinnamon&nbsp;<i>•</i></span> <span class="o">Coffee&nbsp;<i>•</i></span> <span class="b">Dragon Fruit&nbsp;<i>•</i></span> <span class="o">Elderberry&nbsp;<i>•</i></span> <span class="b">French Toast&nbsp;<i>•</i></span> <span class="o">Habanero&nbsp;<i>•</i></span> <span class="b">Huajilla&nbsp;<i>•</i></span> <span class="o">Jalapeño&nbsp;<i>•</i></span> <span class="b">Lemon&nbsp;<i>•</i></span> <span class="o">Lemon Ginger&nbsp;<i>•</i></span> <span class="b">Lime&nbsp;<i>•</i></span> <span class="o">Peppermint&nbsp;<i>•</i></span> <span class="b">Pineapple&nbsp;<i>•</i></span> <span class="o">Pomegranate&nbsp;<i>•</i></span> <span class="b">Raspberry&nbsp;<i>•</i></span> <span class="o">Salted Caramel&nbsp;<i>•</i></span> <span class="b">Salted Lime&nbsp;<i>•</i></span> <span class="o">Strawberry&nbsp;<i>•</i></span> <span class="b">Sweet Clover&nbsp;<i>•</i></span> <span class="o">Turmeric&nbsp;<i>•</i></span> <span class="b">Vanilla Bean</span>
+ </div>
+ <a class="lnk" href="#">Shop creamy honey</a>
+</div>
+
+<div class="packs" id="e-packs">
+ <div class="k">Rather we pack it?</div>
+ <h2>Four little jars, boxed, $16.</h2>
+ <p class="sub">Our flavor sample gift packs come ready to hand over.</p>
+ <div class="pk">
+  <div><img src="r/pack-seasonal-647fbf23b5.jpg" alt="Seasonal Favorites gift pack"><b>Seasonal Favorites</b><span>Pumpkin Pie Spice, Peppermint, Chocolate Mint, Chai</span></div>
+  <div><img src="r/pack-tea-lovers-78eb764ef5.jpg" alt="Tea Lovers gift pack"><b>Tea Lovers</b><span>Chai, Lemon, Peppermint, Blackberry</span></div>
+  <div><img src="r/pack-wellness-b2b041e0b6.jpg" alt="Wellness gift pack"><b>Wellness</b><span>Turmeric, Elderberry, Lemon Ginger, Cinnamon</span></div>
+ </div>
+ <a class="lnk" href="#">Shop the gift packs</a>
+</div>
+
+<div class="bar2" id="e-store">
+ <div class="pol"><img src="r/tasting-bar-8b6bcb131a.jpg" alt="The tasting bar at the Wild Honey Box farm store"><em>our tasting bar</em></div>
+ <div>
+  <div class="k">Live near Montgomery?</div>
+  <h2>Taste them all first.</h2>
+  <p>Our farm store has a tasting bar, so you can try the flavors before you pick. Fair warning: they may all be your favorites.</p>
+  <div class="addr"><b>4963 Price Road<br>Montgomery, TX 77316</b><br>Wednesday to Friday, 10 am to 5 pm<br>936-449-4188</div>
+ </div>
+</div>
+
+<div class="non" id="e-story">
+ <div class="scr">Nature or Nothing</div>
+ <h2>Since one hive in 1994.</h2>
+ <p>It started with a single beehive bought to help some struggling peach trees. More than 30 years later, we still never import honey, and we never feed our bees sugar water. Just the real nectar of the wild.</p>
+ <div class="sig">The Wild Honey Box family</div>
+</div>
+
+<div class="foot" id="e-foot"><img src="r/logo-2f4503080a.png" alt="Wild Honey Box">
+ <div class="fine">Wild Honey Box · 4963 Price Road, Montgomery, TX 77316 · honey@wildhoneybox.com<br>You're getting this because you joined the Wild Honey Box newsletter. <u>Unsubscribe</u></div>
+</div>
+</div></body></html>

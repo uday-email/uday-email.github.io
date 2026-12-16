@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Five farms go into every bottle – Dona (concept)</title>
+<style>
+@font-face{font-family:'Sainte Colombe';src:url(r/SainteColombe-light-0a0255e9a7.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Sainte Colombe';src:url(r/SainteColombe-regular-9afcd1c84f.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Maison Neue';src:url(r/MaisonNeue-350-87dafd82ca.woff2) format('woff2');font-weight:350}
+@font-face{font-family:'Maison Neue';src:url(r/MaisonNeue-500-cc07b10d8d.woff2) format('woff2');font-weight:500}
+:root{--ink:#212121;--cream:#f3eee9;--green:#02362a;--olive:#384028;--mute:#5a5651}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Maison Neue',Arial,sans-serif;font-weight:350;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:30px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--cream);position:relative;overflow:hidden}
+.paper{position:relative;width:600px;height:2380px;background:url(r/paper-9c93f9da14.jpg) top left/600px 2380px no-repeat}
+.paper>*{position:absolute}
+.sc{font-family:'Sainte Colombe',Georgia,serif;font-weight:300}
+.k{font-family:'Maison Neue';font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+
+.logo{left:0;right:0;top:38px;text-align:center}
+.logo img{display:block;width:140px;height:auto;margin:0 auto}
+.hero{left:44px;top:118px;width:330px}
+.hero .k{color:var(--olive)}
+.hero h1{margin-top:14px;font-family:'Sainte Colombe';font-weight:300;font-size:52px;line-height:56px;letter-spacing:-.01em}
+.hero p{margin-top:18px;font-family:'Sainte Colombe';font-size:24px;line-height:30px;font-style:normal}
+.hero .s{margin-top:18px;font-size:15px;line-height:23px;color:var(--mute);width:270px}
+.bottle{right:22px;top:118px;width:200px;height:auto}
+
+.farm .n{font-family:'Maison Neue';font-weight:500;font-size:12px;letter-spacing:.2em;color:var(--olive)}
+.farm h2{margin-top:4px;font-family:'Sainte Colombe';font-weight:300;font-size:46px;line-height:50px}
+.farm .k{margin-top:8px;color:var(--ink)}
+.farm p{margin-top:10px;font-size:15.5px;line-height:24px;color:#3a3734}
+
+.tea-i{left:34px;top:582px;width:200px;height:auto}
+.tea{left:262px;top:640px;width:296px}
+.card{left:44px;top:990px;width:300px}
+.card-i{right:34px;top:971px;width:218px;height:auto}
+.cin-i{left:50px;top:1302px;width:180px;height:auto}
+.cin{left:262px;top:1340px;width:296px}
+.pep-i{right:30px;top:1671px;width:220px;height:auto}
+.pep{left:44px;top:1690px;width:300px}
+.gin-i{left:84px;top:2010px;width:130px;height:auto}
+.gin{left:262px;top:2040px;width:296px}
+
+.bk{position:relative;padding:20px 44px 0;display:flex;gap:26px;align-items:flex-start}
+.bk .t{flex:1;padding-top:30px}
+.bk h2{font-family:'Sainte Colombe';font-weight:300;font-size:42px;line-height:46px}
+.bk p{margin-top:16px;font-size:16px;line-height:26px;color:#3a3734}
+.bk img{flex:none;width:230px;height:345px}
+
+.make{margin-top:56px;position:relative}
+.make img{display:block;width:600px;height:480px}
+.make .t{padding:30px 44px 0;text-align:center}
+.make h2{font-family:'Sainte Colombe';font-weight:300;font-size:44px;line-height:48px}
+.make p{margin:12px auto 0;width:440px;font-size:16px;line-height:26px;color:#3a3734}
+
+.offer{display:flex;align-items:center;gap:16px;padding:40px 44px 0 24px}
+.offer img{flex:none;width:250px;height:auto}
+.offer .k{color:var(--olive)}
+.offer h3{margin-top:8px;font-family:'Sainte Colombe';font-weight:300;font-size:34px;line-height:38px}
+.offer p{margin-top:10px;font-size:15px;line-height:23px;color:#3a3734}
+.offer .pr{margin-top:10px;font-family:'Sainte Colombe';font-size:24px}
+.offer a,.also a{display:inline-block;margin-top:12px;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);text-decoration:underline;text-underline-offset:6px}
+.also{margin:26px 44px 0;padding-top:22px;border-top:1px solid rgba(33,33,33,.2);font-size:15px;line-height:23px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.also a{margin-top:0;white-space:nowrap}
+.ship{margin:16px 44px 0;font-size:13px;color:var(--mute)}
+.sign{padding:48px 44px 46px;text-align:center}
+.sign .h{font-family:'Sainte Colombe';font-weight:300;font-size:28px;line-height:34px}
+.sign img{display:block;width:96px;height:auto;margin:18px auto 0}
+
+.foot{background:var(--green);color:var(--cream);text-align:center;padding:24px 40px 22px;font-size:13px;line-height:22px}
+.foot span{opacity:.75;font-size:12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="paper">
+  <div class="logo"><img src="r/logo-e71684e989.png" alt="Dona"></div>
+  <div class="hero">
+   <div class="k">Masala Chai Concentrate</div>
+   <h1>Five farms go into every bottle.</h1>
+   <p>And one tea factory in Brooklyn.</p>
+   <div class="s">Every ingredient in our chai can be traced back to the farm it came from. Here they are.</div>
+  </div>
+  <img class="bottle" src="r/bottle-7986e1c0ee.webp" alt="Dona Masala Chai Concentrate">
+
+  <img class="tea-i" src="r/tea-4d8cf3bd72.png" alt="">
+  <div class="farm tea"><h2>Black tea</h2><div class="k">Assam, India</div><p>From the Chota Tingrai Tea Estate, a women-run estate that puts sustainable growing and its local tea-growing communities first.</p></div>
+
+  <img class="card-i" src="r/cardamom-24d5571ae8.png" alt="">
+  <div class="farm card"><h2>Cardamom</h2><div class="k">Santa Bárbara, Honduras</div><p>Grown by three farmers who branched out beyond coffee for a steadier income. High altitude and heavy rain make for a better crop.</p></div>
+
+  <img class="cin-i" src="r/cinnamon-13c25d46db.png" alt="">
+  <div class="farm cin"><h2>Cinnamon</h2><div class="k">Cao Bang, Vietnam</div><p>From a collective that plants its cassia trees alongside anise and acacia, to keep the soil healthy year after year.</p></div>
+
+  <img class="pep-i" src="r/pepper-8569af1837.png" alt="">
+  <div class="farm pep"><h2>Black pepper</h2><div class="k">Western Ghats, Kerala, India</div><p>Small farms where the pepper grows in dense forest among cacao, nutmeg and coffee. It comes out mellow and fruity.</p></div>
+
+  <img class="gin-i" src="r/ginger-e2043073d2.png" alt="">
+  <div class="farm gin"><h2>Ginger</h2><div class="k">Nicaragua</div><p>From a collective of small farmers that helps growers get to market, with financing and contract growing.</p></div>
+ </div>
+
+ <div class="bk">
+  <div class="t"><h2>Then they all meet in Brooklyn.</h2><p>We grind the spices fresh in our mill room, then steep them for over an hour in small batches in our custom kettles, keeping everything moving the whole time. Then we filter, sweeten just enough to bring out the spices, and bottle it.</p></div>
+  <img src="r/brewery-6411282e06.jpg" alt="Inside the Dona tea factory in Brooklyn">
+ </div>
+
+ <div class="make">
+  <img src="r/pour-c564606709.jpg" alt="Pouring a Dona chai latte">
+  <div class="t"><h2>Your café chai, at home.</h2><p>Equal parts Dona and milk. Heat it, steam it or pour it over ice. Spice-forward, not too sweet, and about as much caffeine as a cup of black tea.</p></div>
+ </div>
+
+ <div class="offer">
+  <img src="r/kit-b4cbb6d029.webp" alt="Dona Chai Latte Kit">
+  <div><div class="k">For cold January mornings</div><h3>The Chai Latte Kit</h3><p>A bottle of Masala Chai Concentrate, Chai Spice Dust for the top, and a Hario frother.</p><div class="pr">$44</div><a>Make one tomorrow</a></div>
+ </div>
+ <div class="also"><div>Already have a frother? Masala Chai Concentrate, two 16 oz bottles, $25. Subscribe and shipping is free.</div><a>Just the chai</a></div>
+ <div class="ship">Free shipping on orders over $50.</div>
+
+ <div class="sign"><div class="h">Brewed, bottled and shipped<br>by the 20 of us in Brooklyn.</div><img src="r/logo-e71684e989.png" alt="Dona"></div>
+
+ <div class="foot">Shop · Tea · Chai · Matcha · Journal<br><span>Dona · Brooklyn, New York · Unsubscribe</span></div>
+</div></body></html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600">
+<meta charset="utf-8">
+<title>A note from Katie – Full Moon Tea Co. (concept)</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;family=Cinzel:wght@400;600;700&amp;family=Outfit:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#143836; --night2:#1D4A47; --teal:#317873; --aqua:#4FC3C8;
+    --moon:#F6CF3A; --cream:#FFFDF6; --ink:#2F2B2D; --soft:#5A5458; --red:#B3322F;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0B2221;font-family:'Outfit',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .frame{width:680px;margin:0 auto;padding:30px 40px 34px;}
+  .hand{font-family:'Caveat',cursive}
+  .serif{font-family:'Cinzel',Georgia,serif}
+
+  /* ---------- the email ---------- */
+  .mail{width:600px;position:relative;overflow:hidden;
+    background:url(r/stars-4c48096636.png) 0 0/600px auto repeat,
+      linear-gradient(180deg,#0F2E2D 0%,#173F3D 22%,#1B4644 55%,#173E3C 80%,#112F2E 100%);}
+  .shipbar{background:var(--moon);color:var(--ink);text-align:center;font-size:11px;letter-spacing:.9px;white-space:nowrap;
+    text-transform:uppercase;font-weight:600;padding:10px 12px}
+  .shipbar b{font-weight:700}
+
+  /* hero: envelope under the moon */
+  .hero{position:relative;height:560px}
+  .hero .moon{position:absolute;width:470px;left:200px;top:-150px;opacity:1}
+  .hero .kicker{position:absolute;left:44px;top:46px;color:var(--cream);}
+  .hero .kicker .eyebrow{font-family:'Cinzel';font-size:12px;letter-spacing:3px;color:var(--moon);font-weight:600}
+  .hero .kicker h1{font-family:'Caveat';font-weight:600;font-size:50px;line-height:44px;margin-top:10px;color:var(--cream);
+    text-shadow:0 2px 12px rgba(0,0,0,.25)}
+  .envelope{position:absolute;left:52px;top:222px;width:496px;height:300px;transform:rotate(-3deg);
+    background:url(r/kraft-781984a1bd.png) 0 0/300px auto,#C7A06B;border-radius:4px;
+    box-shadow:0 22px 40px rgba(0,0,0,.45),0 3px 8px rgba(0,0,0,.35)}
+  .envelope .flap{position:absolute;inset:0;}
+  .envelope .logo{position:absolute;left:24px;top:20px;width:150px;mix-blend-mode:multiply}
+  .envelope .ret{position:absolute;left:26px;top:66px;font-size:11px;line-height:15px;color:#4A3721;letter-spacing:.4px}
+  .stamp{position:absolute;right:26px;top:18px;width:86px;height:104px;background:#FFFDF6;padding:7px;
+    transform:rotate(4deg);box-shadow:0 2px 3px rgba(0,0,0,.25);
+    -webkit-mask:radial-gradient(circle 3.2px at 3.2px 3.2px,transparent 98%,#000) -3.2px -3.2px/8.6px 8.6px;}
+  .stamp .art{width:100%;height:100%;background:url(r/stamp_art-e7b4569a71.png) center/cover;position:relative}
+  .stamp .art span{position:absolute;left:0;right:0;bottom:4px;text-align:center;font-family:'Cinzel';font-size:9px;
+    color:var(--cream);letter-spacing:1px;font-weight:700}
+  .postmark{position:absolute;right:76px;top:32px;width:118px;height:118px;transform:rotate(-14deg);opacity:.8}
+  .to{position:absolute;left:150px;top:150px;transform:rotate(-1deg);color:#2B2014}
+  .to .l1{font-family:'Caveat';font-size:21px;color:#5B4326}
+  .to .l2{font-family:'Caveat';font-size:34px;font-weight:600;line-height:34px}
+  .to .line{height:2px;background:rgba(60,40,20,.35);margin-top:4px;width:290px;border-radius:2px}
+  .openby{position:absolute;left:30px;bottom:20px;font-family:'Cinzel';font-weight:700;font-size:11px;letter-spacing:2px;
+    color:#7A2A22;border:2px solid #7A2A22;padding:5px 9px 4px;transform:rotate(-4deg);opacity:.75}
+
+  /* letter */
+  .letter{position:relative;margin:8px 26px 0;background:url(r/paper-0ee6002ec9.png) 0 0/400px auto,#FBF5E7;
+    padding:56px 50px 46px;color:var(--ink);
+    clip-path:polygon(0 1.4%,3% .6%,7% 1.5%,11% .4%,15% 1.2%,19% .5%,24% 1.6%,28% .7%,33% 1.3%,37% .3%,42% 1.4%,46% .6%,51% 1.5%,55% .4%,60% 1.3%,64% .6%,69% 1.6%,73% .5%,78% 1.2%,82% .4%,87% 1.5%,91% .7%,96% 1.3%,100% .5%,100% 99.4%,96% 98.7%,92% 99.6%,87% 98.8%,83% 99.5%,78% 98.6%,74% 99.7%,69% 98.9%,65% 99.5%,60% 98.7%,55% 99.6%,51% 98.8%,46% 99.4%,42% 98.6%,37% 99.7%,33% 98.9%,28% 99.5%,24% 98.7%,19% 99.6%,15% 98.8%,10% 99.5%,6% 98.7%,2% 99.6%,0 98.9%);
+    box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .letter .date{position:absolute;right:46px;top:34px;font-family:'Caveat';font-size:20px;color:var(--soft);transform:rotate(2deg)}
+  .letter .hi{font-family:'Caveat';font-size:36px;font-weight:600;color:var(--ink);margin-bottom:10px}
+  .letter p{font-size:16px;line-height:27px;color:#3F393C;margin-bottom:16px}
+  .letter .big{font-family:'Caveat';font-size:33px;line-height:36px;color:var(--teal);font-weight:600;margin:4px 0 18px;position:relative}
+  .letter .big svg{position:absolute;left:-4px;bottom:-12px}
+  .letter mark{background:linear-gradient(transparent 58%,rgba(246,207,58,.55) 58%,rgba(246,207,58,.55) 92%,transparent 92%);color:inherit;padding:0 2px}
+  .letter .moonline{font-family:'Caveat';font-size:27px;line-height:31px;color:var(--ink);margin:22px 0 6px;font-weight:600}
+  .letter .doodle-moon{position:absolute;right:30px;bottom:150px;transform:rotate(8deg)}
+  .letter .ask{font-family:'Caveat';font-size:25px;color:var(--teal);font-weight:600;margin-top:4px}
+  .tape{position:absolute;height:28px;width:120px;opacity:.88;
+    clip-path:polygon(3% 0,0 18%,4% 36%,0 55%,3% 74%,0 100%,97% 100%,100% 82%,96% 64%,100% 46%,97% 27%,100% 0)}
+  .tape.teal{background:repeating-linear-gradient(45deg,rgba(79,195,200,.85) 0 7px,rgba(120,212,216,.85) 7px 14px)}
+  .tape.yellow{background:repeating-linear-gradient(-45deg,rgba(246,207,58,.88) 0 6px,rgba(250,224,128,.88) 6px 12px)}
+  .tape.dots{background:radial-gradient(circle,#fff 1.6px,transparent 2px) 0 0/9px 9px,rgba(232,128,120,.85)}
+
+  /* recipe card */
+  .recipe{position:relative;height:470px;margin-top:34px}
+  .card{position:absolute;left:34px;top:28px;width:372px;height:404px;transform:rotate(-2.5deg);
+    background:url(r/card-d53c504a7b.png) 0 0/300px auto,#FFFDF8;
+    box-shadow:0 18px 34px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.3);padding:26px 26px 20px 30px}
+  .card:before{content:"";position:absolute;left:0;right:0;top:92px;height:2px;background:rgba(214,80,80,.55)}
+  .card .lines{position:absolute;left:0;right:0;top:122px;bottom:14px;
+    background:repeating-linear-gradient(180deg,transparent 0 29px,rgba(79,140,200,.28) 29px 30px)}
+  .card .t{font-family:'Caveat';font-weight:700;font-size:38px;line-height:34px;color:var(--ink);position:relative}
+  .card .st{font-family:'Caveat';font-size:18px;color:var(--soft);position:relative;margin-top:2px}
+  .card ol{list-style:none;position:relative;margin-top:24px;font-family:'Caveat';font-size:21px;line-height:30px;color:#2C3E6B}
+  .card ol li{padding-left:28px;position:relative}
+  .card ol li b{position:absolute;left:0;color:var(--red);font-weight:700}
+  .card .serves{position:absolute;right:22px;top:24px;font-family:'Caveat';font-size:17px;line-height:17px;color:var(--red);
+    text-align:center;transform:rotate(6deg);border:2px solid rgba(179,50,47,.7);border-radius:50%;width:66px;height:66px;
+    padding-top:15px}
+  .pouch{position:absolute;right:20px;top:118px;width:200px;transform:rotate(7deg);
+    filter:drop-shadow(0 18px 18px rgba(0,0,0,.5))}
+  .recipe .note{position:absolute;right:30px;top:24px;width:170px;color:var(--cream);font-family:'Caveat';font-size:20px;
+    line-height:21px;transform:rotate(4deg);text-align:center}
+  .recipe .note svg{display:block;margin:2px auto 0}
+
+  .btnrow{text-align:center;margin:6px 0 0}
+  .btn{display:inline-block;background:var(--moon);color:var(--ink);font-weight:600;font-size:16px;letter-spacing:.3px;
+    padding:15px 30px;border-radius:40px;text-decoration:none;box-shadow:0 6px 0 #C9A21E}
+  .btn small{font-weight:400;opacity:.8}
+
+  /* gifts */
+  .gifts{position:relative;padding:62px 0 0}
+  .gifts .head{text-align:center;color:var(--cream)}
+  .gifts .head .eyebrow{font-family:'Cinzel';font-size:12px;letter-spacing:3px;color:var(--moon);font-weight:600}
+  .gifts .head h2{font-family:'Caveat';font-weight:600;font-size:44px;line-height:44px;margin-top:8px}
+  .gifts .head p{font-size:15px;line-height:23px;color:#CFE2DF;margin:8px auto 0;width:430px}
+  .board{position:relative;height:800px;margin-top:10px}
+  .pol{position:absolute;width:252px;background:#FFFEFA;padding:12px 12px 14px;
+    box-shadow:0 16px 30px rgba(0,0,0,.45),0 2px 4px rgba(0,0,0,.3)}
+  .pol img{width:228px;height:228px;object-fit:cover;display:block}
+  .pol .cap{font-family:'Caveat';font-size:21px;line-height:22px;color:var(--ink);margin-top:10px;min-height:44px}
+  .pol .cap b{display:block;font-weight:700;font-size:23px}
+  .pol .price{position:absolute;right:-14px;top:-16px;width:60px;height:60px;border-radius:50%;background:var(--moon);
+    color:var(--ink);font-family:'Caveat';font-weight:700;font-size:24px;line-height:60px;text-align:center;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);transform:rotate(10deg)}
+  .p1{left:30px;top:26px;transform:rotate(-4deg)}
+  .p2{left:312px;top:58px;transform:rotate(3.5deg)}
+  .p3{left:296px;top:440px;transform:rotate(-2.5deg)}
+  .p1 .tape{left:66px;top:-14px;transform:rotate(-3deg)}
+  .p2 .tape{left:70px;top:-15px;transform:rotate(4deg)}
+  .p3 .tape{left:66px;top:-14px;transform:rotate(-2deg)}
+  .sticky{position:absolute;left:46px;top:478px;width:196px;height:206px;background:#FBE68A;padding:14px 12px;
+    transform:rotate(-6deg);box-shadow:0 12px 20px rgba(0,0,0,.4);font-family:'Caveat';color:var(--ink)}
+  .sticky .h{font-size:25px;font-weight:700;line-height:24px}
+  .sticky ul{list-style:none;font-size:21px;line-height:30px;margin-top:10px;white-space:nowrap}
+  .sticky li:before{content:"☾ ";color:var(--teal)}
+  .board .arrow{position:absolute;left:442px;top:440px}
+  .board .hint{position:absolute;left:450px;top:520px;width:130px;color:var(--cream);font-family:'Caveat';font-size:20px;line-height:21px;transform:rotate(-5deg)}
+
+  /* deadline tag + gift card */
+  .late{position:relative;height:370px;margin-top:0}
+  .tag{position:absolute;left:36px;top:30px;width:300px;height:300px;transform:rotate(-5deg);
+    background:url(r/kraft-781984a1bd.png) 0 0/260px auto,#C7A06B;padding:58px 24px 20px 50px;color:#2B2014;
+    clip-path:polygon(16% 0,100% 0,100% 100%,16% 100%,0 84%,0 16%);
+    filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+  .tagwrap{position:absolute;left:36px;top:30px;width:300px;height:300px;transform:rotate(-5deg)}
+  .tag .hole{position:absolute;left:18px;top:136px;width:20px;height:20px;border-radius:50%;background:#173F3D;
+    box-shadow:inset 0 2px 3px rgba(0,0,0,.5)}
+  .tag .stampd{display:inline-block;white-space:nowrap;font-family:'Cinzel';font-weight:700;font-size:13px;letter-spacing:1.4px;color:#8E2A22;
+    border:2.5px solid #8E2A22;padding:7px 10px 5px;transform:rotate(-3deg);opacity:.85}
+  .tag .hw{font-family:'Caveat';font-size:22px;line-height:24px;margin-top:14px}
+  .tag .fs{font-size:11px;letter-spacing:.5px;text-transform:uppercase;margin-top:12px;color:#4A3721;font-weight:600;white-space:nowrap}
+  .gc{position:absolute;left:330px;top:120px;width:236px;transform:rotate(5deg);background:var(--teal);color:var(--cream);
+    border-radius:10px;padding:20px 20px 18px;box-shadow:0 16px 26px rgba(0,0,0,.45);text-align:left;overflow:hidden}
+  .gc:after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;
+    background:radial-gradient(circle at 40% 40%,#FFF6CF,#F6CF3A 70%);opacity:.95}
+  .gc .k{font-family:'Cinzel';font-size:11px;letter-spacing:2.5px;color:var(--moon);font-weight:700;position:relative;z-index:1}
+  .gc .t{font-family:'Caveat';font-weight:700;font-size:31px;line-height:30px;margin-top:8px;position:relative;z-index:1;width:150px}
+  .gc .d{font-size:13px;line-height:19px;color:#D7E8E5;margin-top:8px;position:relative;z-index:1}
+  .gc .go{display:inline-block;margin-top:12px;font-weight:600;font-size:14px;color:var(--ink);background:var(--moon);
+    padding:8px 14px;border-radius:20px;position:relative;z-index:1}
+
+  /* sign-off */
+  .bye{position:relative;text-align:center;color:var(--cream);padding:30px 50px 0;}
+  .bye .thanks{font-family:'Caveat';font-size:33px;line-height:36px;font-weight:600}
+  .bye .love{font-family:'Caveat';font-size:44px;font-weight:700;color:var(--moon);margin-top:10px;line-height:44px}
+  .porch{display:block;margin:18px auto 6px}
+  .bye .ps{font-size:14px;line-height:22px;color:#CFE2DF;margin:4px auto 0;width:440px}
+  .bye .ps b{font-family:'Caveat';font-size:21px;color:var(--moon);font-weight:700}
+  .foot{margin-top:36px;padding:24px 40px 30px;text-align:center;border-top:1px solid rgba(255,253,246,.14)}
+  .foot p{font-size:12px;line-height:19px;color:#9DBDB8}
+  .foot p.b{color:#CFE2DF;font-size:13px;margin-bottom:4px}
+  .foot u{color:#CFE2DF}
+
+  /* concept frame */
+  .inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;align-items:flex-start}
+  .inbox .av{width:40px;height:40px;border-radius:50%;background:var(--teal);color:var(--moon);font-family:'Cinzel';font-weight:700;
+    font-size:18px;line-height:40px;text-align:center;flex:none}
+  .inbox .m{flex:1;font-size:14px;line-height:20px;color:#2F2B2D}
+  .inbox .m .s{font-weight:600}
+  .inbox .m .pv{color:#77737A;font-size:13px}
+  .inbox .dt{color:#9A969C;font-size:12px}
+  .label{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--moon);font-weight:600;margin-bottom:12px}
+  .credit{width:600px;margin-top:18px;font-size:12px;line-height:19px;color:#8FB1AC}
+  .credit b{color:#E8F1EF;font-weight:600}
+</style>
+<style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+  <div class="shipbar" id="s-bar">Order by <b>Thu, Dec 17</b> for holiday shipping &nbsp;☾&nbsp; Free shipping on most orders $59+</div>
+
+  <!-- HERO -->
+  <div class="hero" id="s-hero">
+    <img class="moon" src="r/moon-4bfcf54c3c.png" alt="">
+    <div class="kicker">
+      <div class="eyebrow">A note from Katie</div>
+      <h1>Some letters<br>deserve the<br>moonlight.</h1>
+    </div>
+    <div class="envelope">
+      <svg class="flap" viewBox="0 0 496 300" preserveAspectRatio="none"><path d="M2 4 L248 168 L494 4" fill="none" stroke="rgba(70,45,20,.28)" stroke-width="2.4"></path><path d="M2 296 L190 132 M494 296 L306 132" fill="none" stroke="rgba(70,45,20,.16)" stroke-width="2"></path></svg>
+      <img class="logo" src="r/logo-1b7e8747aa.png" alt="Full Moon Tea Co.">
+      <div class="ret">Katie at Full Moon Tea<br>Marshall, North Carolina</div>
+      <div class="stamp"><div class="art"><span>☾ 2026</span></div></div>
+      <svg class="postmark" viewBox="0 0 120 120">
+        <defs><path id="pm" d="M60 60 m-41 0 a41 41 0 1 1 82 0 a41 41 0 1 1 -82 0"></path></defs>
+        <circle cx="60" cy="60" r="50" fill="none" stroke="#3C2A17" stroke-width="2.2"></circle>
+        <circle cx="60" cy="60" r="32" fill="none" stroke="#3C2A17" stroke-width="1.6"></circle>
+        <text font-family="Cinzel" font-size="10.5" font-weight="700" fill="#3C2A17" letter-spacing="2"><textPath href="#pm">MARSHALL · NC · CHRISTMAS ·</textPath></text>
+        <text x="60" y="57" text-anchor="middle" font-family="Cinzel" font-size="11" font-weight="700" fill="#3C2A17">DEC 15</text>
+        <text x="60" y="71" text-anchor="middle" font-family="Cinzel" font-size="10" font-weight="700" fill="#3C2A17">2026</text>
+        <path d="M108 44 q12 -6 24 0 t24 0 M108 58 q12 -6 24 0 t24 0 M108 72 q12 -6 24 0 t24 0" stroke="#3C2A17" stroke-width="2" fill="none" transform="translate(-6,0)"></path>
+      </svg>
+      <div class="to">
+        <div class="l1">To:</div>
+        <div class="l2">you, the reason<br>we're still here</div>
+        <div class="line"></div>
+      </div>
+      <div class="openby">Open by moonlight</div>
+    </div>
+  </div>
+
+  <!-- LETTER -->
+  <div class="letter" id="s-letter">
+    <div class="date">Dec 15, from the porch</div>
+    <div class="hi">Hi friend,</div>
+    <div class="big">Two holiday seasons ago,<br>my office was a church parking lot.
+      <svg width="300" height="14" viewBox="0 0 300 14"><path d="M4 9 C 60 3, 120 12, 180 6 S 270 4, 296 8" stroke="#F6CF3A" stroke-width="4" fill="none" stroke-linecap="round"></path></svg>
+    </div>
+    <p id="live-start">It was my very first holiday season with Full Moon Tea, and Hurricane Helene had just taken the roads, the power and every bar of signal from our corner of the mountains.</p>
+    <p>So every morning I drove fifteen minutes to the one spot with 5G, screenshotted your orders, drove back to the workshop and <mark>wrote every shipping label by hand.</mark> By December, the folks at our little post office were friends.</p>
+    <p>I think about that a lot this time of year. Every one of those orders was someone deciding a tiny tea company was worth keeping around. A lot of them were you.</p>
+    <p id="live-end">This year we're blending at The Stir, a workshop we share with two other local makers. The Wi-Fi works (mostly). And we're heading into our <b>third</b> Christmas.</p>
+    <div class="moonline">And the sky decided to celebrate with us. <svg width="44" height="44" viewBox="0 0 62 62" style="vertical-align:-10px;margin-left:4px"><path d="M40 8 A24 24 0 1 0 54 42 A19 19 0 1 1 40 8 Z" fill="none" stroke="#317873" stroke-width="3" stroke-linejoin="round"></path><path d="M14 10 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z M52 54 l1.4 3.4 3.4 1.4 -3.4 1.4 -1.4 3.4 -1.4 -3.4 -3.4 -1.4 3.4 -1.4z" fill="#F6CF3A"></path></svg></div>
+    <p>The biggest full moon of the year rises on Wednesday, December 23rd, and it'll still be glowing on Christmas Eve. For a tea company named after the moon, I'm choosing to take that personally.</p>
+    <div class="ask">So I have one small request for that night ↓</div>
+  </div>
+
+  <!-- RECIPE -->
+  <div class="recipe" id="s-recipe">
+    <div class="note">pour two. take them<br>outside. look east.
+      <svg width="70" height="60" viewBox="0 0 70 60"><path d="M58 4 C 40 10, 22 22, 18 50" stroke="#FFFDF6" stroke-width="2.4" fill="none" stroke-linecap="round"></path><path d="M10 40 L18 52 L27 42" stroke="#FFFDF6" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+    </div>
+    <div class="card">
+      <div class="tape yellow" style="left:120px;top:-14px;transform:rotate(-4deg)"></div>
+      <div class="lines"></div>
+      <div class="t">Moon Cocoa</div>
+      <div class="st">(our Cranberry Citrus White Hot Chocolate)</div>
+      <div class="serves">serves<br>2</div>
+      <ol>
+        <li><b>1.</b>Steep 1 Tbsp Frosted Cranberry Citrus in ½ cup hot water, 10 min. Strain.</li>
+        <li><b>2.</b>Warm with 1½ cups milk till it steams. Don't let it boil!</li>
+        <li><b>3.</b>Whisk in ½ cup white chocolate, ¼ tsp vanilla, and honey if you like.</li>
+        <li><b>4.</b>Orange zest on top. One for you, one for whoever's on the porch with you.</li>
+      </ol>
+    </div>
+    <img class="pouch" src="r/pouch-9b3ebfe05d.webp" alt="Frosted Cranberry Citrus herbal tea">
+  </div>
+  <div class="btnrow" id="s-btn1"><a class="btn" href="https://fullmoonteacompany.com/products/frosted-cranberry-citrus">Get Frosted Cranberry Citrus <small>· $16</small></a></div>
+
+  <!-- GIFTS -->
+  <div class="gifts" id="s-gifts">
+    <div class="head">
+      <div class="eyebrow">Blended &amp; packed by hand in Marshall, NC</div>
+      <h2>Still shopping for someone?</h2>
+      <p>Here's who I picture when I pack these.</p>
+    </div>
+    <div class="board">
+      <div class="pol p1"><div class="tape teal"></div><div class="price">$30</div>
+        <img src="r/shop-315d33118a.jpg" alt="Tea Lover's Holiday Gift Box">
+        <div class="cap"><b>Tea Lover's Holiday Box</b>for the one who's always cold. The mitten hangs on their mug!</div></div>
+      <div class="pol p2"><div class="tape dots"></div><div class="price">$50</div>
+        <img src="r/shop-49ebe1a2e8.jpg" alt="Holiday Mug &amp; Tea Gift Set" style="object-position:50% 60%">
+        <div class="cap"><b>Holiday Mug &amp; Tea Set</b>for the friend who hosts everyone, every year.</div></div>
+      <div class="pol p3"><div class="tape yellow"></div><div class="price">$100</div>
+        <img src="r/shop-caa28801a9.jpg" alt="Full Moon Tea Collection">
+        <div class="cap"><b>The Full Moon Collection</b>for the one who says "oh, I don't need anything." All 8 teas.</div></div>
+      <div class="sticky"><div class="h">tiny things for stockings:</div>
+        <ul><li>mitten infuser $12</li><li>moon infuser $15</li><li>honey drops $12</li><li>stickers from $3.50</li></ul></div>
+    </div>
+  </div>
+
+  <!-- DEADLINE + GIFT CARD -->
+  <div class="late" id="s-late">
+
+    <div class="tag">
+      <div class="hole"></div>
+      <div class="stampd">ORDER BY THU, DEC 17</div>
+      <div class="hw">for holiday shipping. I'll hand every box to our post office friends myself. (Yes, they still know me by name.)</div>
+      <div class="fs">Free shipping on most orders $59+</div>
+    </div>
+    <div class="tagwrap" style="z-index:3;pointer-events:none">
+      <svg style="position:absolute;left:0;top:0;overflow:visible" width="300" height="300"><path d="M28 146 C 8 150, -8 120, -20 80 S -30 10, -10 -40" stroke="#E9DCC0" stroke-width="2.2" fill="none" stroke-linecap="round"></path></svg>
+    </div>
+    <div class="gc">
+      <div class="k">Missed the 17th?</div>
+      <div class="t">Send a little moonlight by email.</div>
+      <div class="d">Our e-gift card goes straight to their inbox. No wrapping, no shipping. From $25.</div>
+      <div class="go">Send a gift card →</div>
+    </div>
+  </div>
+
+  <!-- SIGN-OFF -->
+  <div class="bye" id="s-bye">
+    <div class="thanks">Thank you for keeping our<br>porch light on.</div>
+    <div class="love">Love, Katie</div>
+    <svg class="porch" width="440" height="262" viewBox="0 -32 440 262">
+      <defs><radialGradient id="gl"><stop offset="0" stop-color="#FFF6D6" stop-opacity=".55"></stop><stop offset=".5" stop-color="#FFF6D6" stop-opacity=".12"></stop><stop offset="1" stop-color="#FFF6D6" stop-opacity="0"></stop></radialGradient>
+      <radialGradient id="mb" cx=".42" cy=".4"><stop offset="0" stop-color="#FFFCEB"></stop><stop offset=".75" stop-color="#FCEFB8"></stop><stop offset="1" stop-color="#F2D982"></stop></radialGradient></defs>
+      <circle cx="220" cy="108" r="138" fill="url(#gl)"></circle>
+      <circle cx="220" cy="108" r="84" fill="url(#mb)"></circle>
+      <path d="M118 30 l1.8 4.4 4.4 1.8 -4.4 1.8 -1.8 4.4 -1.8 -4.4 -4.4 -1.8 4.4 -1.8z M338 52 l1.4 3.4 3.4 1.4 -3.4 1.4 -1.4 3.4 -1.4 -3.4 -3.4 -1.4 3.4 -1.4z" fill="#F6CF3A"></path>
+      <g fill="#0B2120">
+        <g transform="translate(142,124)"><path d="M18 8 l5 -10 5 9 a14 14 0 0 1 8 0 l5 -9 5 10 a15 15 0 0 1 -2 18 c 10 8 14 22 12 40 h-44 c -2 -18 2 -32 12 -40 a15 15 0 0 1 -6 -18z"></path><path d="M-2 62 c -16 2 -22 -10 -14 -20" stroke="#0B2120" stroke-width="6" fill="none" stroke-linecap="round"></path></g>
+        <g transform="translate(194,112) scale(1.18)"><path d="M18 8 l5 -10 5 9 a14 14 0 0 1 8 0 l5 -9 5 10 a15 15 0 0 1 -2 18 c 10 8 14 22 12 40 h-44 c -2 -18 2 -32 12 -40 a15 15 0 0 1 -6 -18z"></path></g>
+        <g transform="translate(256,130) scale(.88)"><path d="M18 8 l5 -10 5 9 a14 14 0 0 1 8 0 l5 -9 5 10 a15 15 0 0 1 -2 18 c 10 8 14 22 12 40 h-44 c -2 -18 2 -32 12 -40 a15 15 0 0 1 -6 -18z"></path><path d="M58 64 c 18 2 22 -12 12 -22" stroke="#0B2120" stroke-width="6.5" fill="none" stroke-linecap="round"></path></g>
+        <rect x="30" y="188" width="380" height="10" rx="3"></rect>
+        <rect x="52" y="198" width="8" height="32"></rect><rect x="380" y="198" width="8" height="32"></rect>
+        <rect x="120" y="198" width="5" height="32" opacity=".8"></rect><rect x="190" y="198" width="5" height="32" opacity=".8"></rect><rect x="250" y="198" width="5" height="32" opacity=".8"></rect><rect x="316" y="198" width="5" height="32" opacity=".8"></rect>
+      </g>
+    </svg>
+    <p class="ps"><b>P.S.</b> My three tripod rescue cats supervised all of this from the porch. They'd like their cut paid in treats.</p>
+  </div>
+
+  <div class="foot" id="s-foot">
+    <p class="b">Full Moon Tea Company · Small-batch loose leaf tea, blended by hand near Asheville, NC</p>
+    <p>You're getting this because you joined our list at fullmoonteacompany.com. <u>Unsubscribe</u></p>
+  </div>
+</div></body></html>
