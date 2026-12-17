@@ -47,13 +47,23 @@
     var row = $('#motion-row'); if (!row) return;
     C.filter(function (c) { return c.motion; }).forEach(function (c, i) {
       var b = el('button', { type: 'button', class: 'mtile', 'data-slug': c.slug, 'aria-label': c.brand + ': ' + c.head + '. Open the animated email.' });
-      b.innerHTML = '<span class="mt-win"><img src="' + c.motion + '" alt="" loading="lazy" decoding="async" width="360"></span>' +
+      var base = c.motion.replace(/\.gif$/, '');
+      b.innerHTML = '<span class="mt-win"><video muted loop playsinline preload="none" width="360" poster="' + base + '.jpg" data-src="' + base + '.mp4" aria-hidden="true"></video></span>' +
         '<span class="c-brand">' + esc(c.brand) + '</span>' +
         '<span class="c-head">' + esc(c.head) + '</span>' +
         '<span class="mt-moves">' + esc(c.moves) + '</span>';
       row.appendChild(b);
     });
     row.addEventListener('click', function (e) { var b = e.target.closest('.mtile'); if (b) openViewer(b.getAttribute('data-slug')); });
+    /* load and play each tile video only when it scrolls into view */
+    var vids = [].slice.call(row.querySelectorAll('video[data-src]'));
+    function start(v) { if (!v.src) { v.src = v.getAttribute('data-src'); } var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) start(e.target); else if (e.target.src) e.target.pause(); });
+      }, { rootMargin: '200px 0px' });
+      vids.forEach(function (v) { io.observe(v); });
+    } else { vids.forEach(start); }
   })();
 
   /* ---------- gallery ---------- */

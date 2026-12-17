@@ -323,7 +323,7 @@ section.motion{padding-top:120px}
 .mtile:nth-child(even){transform:translateY(40px)}
 .mtile:focus-visible{outline:3px solid var(--blue);outline-offset:6px;border-radius:12px}
 .mt-win{position:relative;display:block;border-radius:12px;overflow:hidden;background:var(--paper2);box-shadow:0 1px 0 var(--line),0 24px 44px -32px rgba(22,24,29,.6);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-.mt-win img{display:block;width:100%;height:auto}
+.mt-win img,.mt-win video{display:block;width:100%;height:auto}
 .mtile:hover .mt-win{transform:translateY(-4px)}
 .mt-moves{font-family:var(--hand);font-size:21px;line-height:1.2;color:var(--blue);margin-top:-4px}
 .motion-more{margin-top:84px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}

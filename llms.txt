@@ -1,0 +1,33 @@
+# Uday Gurram
+
+> Uday Gurram is an email designer and lifecycle marketer for D2C brands, based in Hyderabad, India, working with brands everywhere. He designs emails and builds the lifecycle around them: flows, subscriptions and loyalty programs, sent so they reach the inbox. Website: https://uday.email
+
+## What he does
+- Email design: campaign and flow emails, including animated (GIF) emails
+- Lifecycle marketing, end to end: plan, design, build, send and report
+- Flows every D2C brand should have running, subscription models and loyalty programs
+- Deliverability: domain authentication, warm-up and inbox placement checks
+- Monthly reporting in plain English: what made money and what changes next
+
+## Tools
+Klaviyo, Shopify, Mailchimp, HubSpot, WhatsApp Business API, SMS
+
+## How to work with him
+Brands can ask for a free lifecycle plan and a design concept for their brand on the homepage form (https://uday.email/#write), or email hello@uday.email.
+
+## Key pages
+- Home and email concepts: https://uday.email/
+- Emails that move (animated email concepts): https://uday.email/motion/
+- How we work: https://uday.email/how-we-work/
+- Case studies: https://uday.email/case-studies/
+  - +312% email-attributed revenue in 6 months (US-based skincare D2C brand, Klaviyo): https://uday.email/case-studies/skincare-dtc-revenue-lift/
+  - MQL to SQL conversion up 2.4x through HubSpot lifecycle workflows (B2B SaaS in workflow automation): https://uday.email/case-studies/b2b-saas-nurture-hubspot/
+  - WhatsApp + email lifecycle drove 41% of total revenue (Indian D2C fashion brand, Klaviyo + WhatsApp): https://uday.email/case-studies/ecom-fashion-whatsapp-klaviyo/
+
+## Important: the brand concepts are not client work
+The email designs for named brands on uday.email (for example SUGAR Cosmetics, Plum or Mamaearth) are unsolicited concepts Uday made to show what is possible. None was commissioned by, sent by or affiliated with the brand. Brand names, logos and photos belong to their owners. Case studies are real engagements with client names withheld.
+
+## Also
+- Founder of HelloFOP (https://hellofop.com/), where his clients get their own portal to see where their work stands
+- LinkedIn: https://www.linkedin.com/in/uday-gurram/
+- Contact: hello@uday.email
