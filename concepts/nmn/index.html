@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Happy birthday. Your coins are in. – Neeman's (concept)</title>
+<style>
+@font-face{font-family:'Roboto';src:url(r/roboto-300-ff568ca532.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Roboto';src:url(r/roboto-400-616d3dfbd3.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Roboto';src:url(r/roboto-500-eaefcb9954.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Roboto';src:url(r/roboto-700-b60945dec4.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Roboto Condensed';src:url(r/robotoc-700-0ccf766224.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Roboto Condensed';src:url(r/robotoc-800-435e0012c0.woff2) format('woff2');font-weight:800}
+:root{--ink:#1c1c1c;--ink2:#3a3a3a;--night:#15100d;--gold:#c7a574;--gold2:#b78742;--beige:#e9e1d6;--paper:#f3f2ee;--grey:#848482;--line:#cecdca;--ins:#8c8c8c;--loy:#4e8b8c;--cha:#94431b;--amb:#b8892f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Roboto',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--paper);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inbox .av img{width:34px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+.head{height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:#fff}
+.head img{height:17px;width:auto;display:block}
+.tierpill{display:flex;align-items:center;gap:7px;font-size:11.5px;font-weight:500;color:var(--ink2);border:1px solid var(--line);border-radius:30px;padding:6px 12px 5px}
+.tierpill i{width:8px;height:8px;border-radius:50%;background:var(--loy)}
+
+.hero{position:relative;background:var(--night);color:#fff}
+.hero .top{display:flex;align-items:center}
+.hero .img{display:block;width:324px;height:264px;object-fit:cover;margin-left:auto}
+.hero .ov{padding:0 0 0 32px;width:276px}
+.eb{font-family:'Roboto Condensed';font-weight:700;font-size:14px;letter-spacing:1.4px;text-transform:uppercase;color:var(--gold)}
+.hero h1{margin-top:8px;font-family:'Roboto Condensed';font-weight:800;font-size:40px;line-height:40px;text-transform:uppercase;letter-spacing:.3px}
+.hero .band{padding:4px 32px 36px}
+.hero p{font-size:15px;line-height:24px;color:rgba(255,255,255,.78);width:470px}
+.hero p b{color:#fff;font-weight:500}
+.hero .row{display:flex;align-items:center;gap:14px;margin-top:22px}
+.coinpill{display:flex;align-items:center;gap:8px;border:1px solid #8a6a3c;border-radius:30px;padding:8px 14px 7px;font-size:12.5px;color:#e6d2ad}
+.coinpill i{width:14px;height:14px;border-radius:50%;background:#c7a574}
+.btn{height:44px;padding:0 22px;border-radius:8px;background:#fff;color:var(--ink);display:flex;align-items:center;font-family:'Roboto Condensed';font-weight:800;font-size:16px;letter-spacing:.8px;text-transform:uppercase}
+
+.feat .ph{display:block;width:600px;height:375px;object-fit:cover}
+.feat .cp{background:var(--beige);padding:28px 32px 30px;display:flex;gap:24px;align-items:flex-end}
+.feat h2{font-family:'Roboto Condensed';font-weight:800;font-size:30px;line-height:31px;text-transform:uppercase;letter-spacing:.2px}
+.feat .cp p{margin-top:10px;font-size:14px;line-height:22px;color:var(--ink2)}
+.feat .meta{flex:none;width:150px;text-align:right}
+.feat .meta b{display:block;font-size:20px;font-weight:700}
+.feat .meta s{font-size:12px;color:var(--grey)}
+.feat .meta span{display:block;margin-top:6px;font-size:12px;color:var(--ink2)}
+.feat .meta em{display:inline-block;margin-top:10px;font-style:normal;font-family:'Roboto Condensed';font-weight:800;font-size:14px;letter-spacing:.8px;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:2px}
+
+.duo{display:flex;gap:2px;background:#fff}
+.duo div{width:299px}
+.duo img{display:block;width:299px;height:187px;object-fit:cover}
+.duo .t{padding:16px 20px 22px}
+.duo .t small{display:block;font-family:'Roboto Condensed';font-weight:700;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--gold2)}
+.duo .t b{display:block;margin-top:4px;font-size:15px;line-height:20px;font-weight:500}
+.duo .t span{display:block;margin-top:4px;font-size:12.5px;color:var(--ink2)}
+
+.tbl{background:var(--paper);padding:36px 32px 34px}
+.tbl h3{margin-top:6px;font-family:'Roboto Condensed';font-weight:800;font-size:30px;line-height:32px;text-transform:uppercase}
+.tbl .lead{margin-top:6px;font-size:13.5px;line-height:21px;color:var(--ink2)}
+table{margin-top:18px;width:536px;border-collapse:separate;border-spacing:0;background:#fff;border-radius:10px;overflow:hidden;font-size:13px}
+th{background:var(--ink);color:#fff;font-weight:500;font-size:12px;padding:12px 8px;text-align:center}
+th:first-child{text-align:left;padding-left:16px;width:150px}
+th i{display:block;width:10px;height:10px;border-radius:50%;margin:0 auto 6px}
+td{padding:12px 8px;text-align:center;border-top:1px solid #ecebe7;color:var(--ink2)}
+td:first-child{text-align:left;padding-left:16px;color:var(--ink);font-weight:500}
+td.you,th.you{background:#e5f0ef}
+th.you{background:#2f5c5d}
+tr.hl td{font-family:'Roboto Condensed';font-weight:800;font-size:18px;color:var(--ink)}
+tr.hl td:first-child{font-family:'Roboto';font-weight:500;font-size:13px}
+.tbl .nx{margin-top:14px;font-size:13px;line-height:20px;color:var(--ink2)}
+.tbl .nx b{color:var(--cha);font-weight:500}
+
+.foot{background:#fff;padding:28px 32px 24px;text-align:center}
+.foot img{height:15px;width:auto;display:block;margin:0 auto}
+.foot .w{margin-top:10px;font-family:'Roboto Condensed';font-weight:700;font-size:15px;color:#468a44;letter-spacing:.3px}
+.foot .f2{margin-top:14px;padding-top:14px;border-top:1px solid #ecebe7;font-size:11px;line-height:17px;color:var(--grey)}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="head"><img src="r/logo-debb041f89.svg" alt="Neeman's"><div class="tierpill"><i></i>Comfort Club · Loyalist</div></div>
+
+ <div class="hero">
+  <div class="top"><div class="ov"><div class="eb">Comfort Club · Birthday</div><h1>Happy birthday. Your coins are in.</h1></div><img class="img" src="r/hero_coin-27adbb2509.jpg" alt="A Neeman's Comfort Coin"></div>
+  <div class="band">
+   <p>You're a Loyalist, so this year's birthday reward is <b>125 Comfort Coins</b>. They're already sitting in your Neeman's app, and every one of them takes ₹1 off your next pair.</p>
+   <div class="row"><div class="btn">Open the app</div><div class="coinpill"><i></i>1 Comfort Coin = ₹1 off</div></div>
+  </div>
+ </div>
+
+ <div class="feat">
+  <img class="ph" src="r/life_breeze-d0e8a13d0e.jpg" alt="Begin Walk Breeze resting on a pillow">
+  <div class="cp">
+   <div><div class="eb" style="color:var(--gold2)">Our birthday pick</div><h2>A pair you can do absolutely nothing in.</h2><p>Begin Walk Breeze. The one we'd choose for a birthday spent mostly on the sofa.</p></div>
+   <div class="meta"><b>₹2,499</b><s>₹3,899</s><span>★ 4.8 · 92 reviews</span><em>Shop Breeze</em></div>
+  </div>
+ </div>
+
+ <div class="duo">
+  <div><img src="r/life_gliders-218277b9f2.jpg" alt="Knit Gliders White"><div class="t"><small>If you swore you'd work out</small><b>Knit Gliders, White</b><span>₹1,999 · ★ 4.8 · 284 reviews</span></div></div>
+  <div><img src="r/life_brogues-e3c4967237.jpg" alt="Crossover Brogues Tan"><div class="t"><small>For the birthday dinner</small><b>Crossover Brogues, Tan</b><span>₹2,599 · ★ 4.8 · 641 reviews</span></div></div>
+ </div>
+
+ <div class="tbl">
+  <div class="eb" style="color:var(--gold2)">Next birthday, more coins</div>
+  <h3>What each milestone gets you</h3>
+  <div class="lead">From the Comfort Club milestones, with your column highlighted.</div>
+  <table>
+   <tbody><tr><th>Milestone</th><th><i style="background:#8c8c8c"></i>Insider</th><th class="you"><i style="background:#9fd0cf"></i>Loyalist</th><th><i style="background:#c06a3b"></i>Champion</th><th><i style="background:#d9aa4c"></i>Ambassador</th></tr>
+   <tr class="hl"><td>Birthday coins</td><td>100</td><td class="you">125</td><td>150</td><td>200</td></tr>
+   <tr><td>Coins per ₹100 spent</td><td>5</td><td class="you">10</td><td>15</td><td>20</td></tr>
+   <tr><td>Early sale access</td><td>–</td><td class="you">24 hrs</td><td>48 hrs</td><td>48 hrs</td></tr>
+   <tr><td>Free returns</td><td>–</td><td class="you">4 every 6 mo</td><td>Unlimited</td><td>Unlimited</td></tr>
+  </tbody></table>
+  <div class="nx">Spend <b>₹8,000 in 12 months</b> and you're a Champion: 150 coins next birthday, plus free express delivery.</div>
+ </div>
+
+ <div class="foot">
+  <img src="r/logo-debb041f89.svg" alt="Neeman's">
+  <div class="w">Good for you &amp; better for the planet</div>
+  <div class="f2">Birthday coins are given in the Neeman's App only. Redeem them in the app or at any Neeman's store.<br>You're receiving this as a Comfort Club member · Unsubscribe</div>
+ </div>
+</div></body></html>

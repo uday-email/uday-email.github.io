@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>You left it on read – SNITCH (concept)</title>
+<style>
+@font-face{font-family:'Helvetica Now Display';src:url(r/hn-light-8baa19b9c0.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Helvetica Now Display';src:url(r/hn-regular-bbaf16e3af.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Helvetica Now Display';src:url(r/hn-medium-9bc86f89fd.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Helvetica Now Display';src:url(r/hn-bold-1c5938d592.woff2) format('woff2');font-weight:700}
+:root{--g1:#f3f3f3;--g2:#e5e5e5;--g3:#b8b8b8;--g4:#aeaeae;--coral:#e16e50}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Helvetica Now Display',Helvetica,Arial,sans-serif;color:#000;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#000;display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:30px;height:auto;display:block;filter:invert(1)}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:26px 40px 20px;border-bottom:1px solid var(--g2)}
+.nav .logo{width:104px;height:auto;display:block}
+.nav .bag{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:500;letter-spacing:.08em}
+.nav .bag img{width:20px;height:20px}
+.nav .bag b{display:inline-block;min-width:16px;height:16px;border-radius:8px;background:#000;color:#fff;font-size:10px;line-height:16px;text-align:center;font-weight:700;letter-spacing:0}
+
+.head{position:relative;padding:44px 40px 34px}
+.head .k{font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--coral);display:flex;align-items:center;gap:8px}
+.head .k i{width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.head h1{margin-top:14px;font-weight:300;font-size:76px;line-height:70px;letter-spacing:-.035em;text-transform:uppercase}
+.head h1 span{display:inline-flex;align-items:flex-end;gap:10px}
+.head h1 svg{width:46px;height:32px;margin-bottom:12px}
+.head p{margin-top:18px;width:420px;font-size:16px;line-height:24px;font-weight:300;color:#222}
+.head p b{font-weight:500;color:#000}
+
+/* the dm */
+.dm{margin:0 24px;border:1px solid var(--g2);border-radius:28px;overflow:hidden}
+.dh{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--g2)}
+.av{width:44px;height:44px;border-radius:50%;flex:none;background-size:cover;background-position:center;position:relative}
+.av.on:after{content:"";position:absolute;right:0;bottom:1px;width:11px;height:11px;border-radius:50%;background:var(--coral);border:2px solid #fff}
+.dh .who{flex:1}
+.dh .who b{display:block;font-size:15px;font-weight:500}
+.dh .who span{font-size:12px;font-weight:300;color:#555}
+.dh img{width:22px;height:22px}
+.thread{padding:18px 18px 8px}
+.ts{text-align:center;font-size:11px;letter-spacing:.08em;color:var(--g4);margin:2px 0 12px;font-weight:500}
+.row{display:flex;gap:8px;align-items:flex-end;margin-bottom:6px}
+.row .av{width:28px;height:28px}
+.row .sp{width:28px;flex:none}
+.b{max-width:360px;background:var(--g1);border-radius:20px;padding:11px 16px;font-size:15px;line-height:21px;font-weight:400}
+.b.last{border-bottom-left-radius:6px}
+.ph{width:300px;height:400px;border-radius:20px;border-bottom-left-radius:6px;background-size:cover;background-position:center 20%;position:relative}
+.ph .cap{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:14px;padding:6px 11px;font-size:12px;font-weight:500}
+.pricecard{background:#fff;border:1px solid #000;border-radius:20px;border-bottom-left-radius:6px;padding:14px 16px;width:250px}
+.pricecard .n{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+.pricecard .p{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:22px;font-weight:500;letter-spacing:-.01em}
+.pricecard .p s{font-size:14px;font-weight:300;color:var(--g4);letter-spacing:0}
+.pricecard .p i{font-style:normal;font-size:12px;font-weight:300;background:var(--g1);padding:3px 8px;letter-spacing:0}
+.pricecard .sz{margin-top:10px;display:flex;gap:5px}
+.pricecard .sz span{width:30px;height:24px;border:1px solid var(--g3);font-size:11px;line-height:22px;text-align:center}
+.pricecard .sz span.on{background:#000;color:#fff;border-color:#000;font-weight:500}
+.gap{height:10px}
+.seen{text-align:right;font-size:11px;color:var(--g4);margin:8px 2px 10px;font-weight:500;letter-spacing:.04em}
+.typing{display:inline-flex;gap:5px;background:var(--g1);border-radius:20px;padding:14px 16px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9a9a9a}
+.typing i:nth-child(2){background:#bdbdbd}.typing i:nth-child(3){background:#d6d6d6}
+.composer{display:flex;align-items:center;gap:10px;margin:14px 0 6px;border:1px solid #000;border-radius:30px;padding:6px 6px 6px 20px}
+.composer span{flex:1;font-size:14px;color:#8a8a8a;font-weight:300}
+.composer b{background:#000;color:#fff;border-radius:24px;padding:13px 20px;font-size:13px;font-weight:500;letter-spacing:.14em}
+.under{text-align:center;font-size:12px;font-weight:300;color:#555;padding:4px 0 14px}
+
+/* group */
+.group{background:var(--g1);margin-top:40px;padding:38px 24px 34px}
+.group .gh{padding:0 16px 18px}
+.group .gh .k{font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--coral)}
+.group .gh h2{margin-top:10px;font-weight:300;font-size:34px;line-height:36px;letter-spacing:-.02em;text-transform:uppercase}
+.sys{text-align:center;margin:16px 0 14px}
+.sys span{display:inline-block;background:#fff;border-radius:14px;padding:6px 12px;font-size:12px;color:#444;font-weight:400}
+.sys span b{font-weight:500;color:#000}
+.group .b{background:#fff}
+.pair{display:flex;gap:10px;align-items:flex-end;padding:0 16px}
+.pair .ph{width:230px;height:300px}
+.mini{background:#fff;border-radius:18px;padding:12px 14px;width:220px}
+.mini .n{font-size:13px;line-height:17px;font-weight:400}
+.mini .p{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:16px;font-weight:500}
+.mini .p s{font-size:12px;font-weight:300;color:var(--g4)}.mini .p i{font-style:normal;font-size:11px;font-weight:300;background:var(--g1);padding:2px 6px}
+.mini .ad{display:inline-block;margin-top:10px;border:1px solid #000;padding:8px 12px;font-size:10px;font-weight:500;letter-spacing:.16em}
+.right{justify-content:flex-end}
+
+.sid{background:#000;color:#fff;padding:34px 40px 36px}
+.sid .sys{text-align:left;margin:0 0 14px}
+.sid .sys span{background:#1d1d1d;color:#ddd}
+.sid .sys span b{color:#fff}
+.sid .b{background:#1d1d1d;color:#fff;max-width:400px}
+.sid .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:470px}
+.sid .chips span{border:1px solid #fff;border-radius:20px;padding:8px 14px;font-size:12px}
+.sid .chips span.w{background:#fff;color:#000;font-weight:700;letter-spacing:.06em}
+
+.foot{background:#fff;text-align:center;padding:34px 40px 30px;font-size:12px;line-height:19px;color:#555;font-weight:300}
+.foot img{width:96px;height:auto;display:block;margin:0 auto 12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="nav"><img class="logo" src="r/logo-754e454d2b.svg" alt="SNITCH"><div class="bag"><img src="r/bag-369b74c26d.svg" alt="">BAG <b>1</b></div></div>
+
+ <div class="head">
+  <div class="k"><i></i>1 unread message from your bag</div>
+  <h1>You left it<br><span>on read.<svg viewBox="0 0 46 32" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#e16e50" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 L12 27 L31 5"></path><path d="M19 24 L22 27 L41 5"></path></g></svg></span></h1>
+  <p>Your <b>Lining Maroon Shirt</b> waited in your bag, saw you leave, and now it has a few things to say.</p>
+ </div>
+
+ <div class="dm">
+  <div class="dh"><div class="av on" style="background-image:url(r/av_shirt-f1d080a4a7.jpg)"></div><div class="who"><b>Lining Maroon Shirt</b><span>In your bag · size M</span></div><img src="r/bag-369b74c26d.svg" alt=""></div>
+  <div class="thread">
+   <div class="ts">TODAY 9:41 PM</div>
+   <div class="row"><div class="sp"></div><div class="b">hey. it's the maroon shirt</div></div>
+   <div class="row"><div class="sp"></div><div class="b">you picked me in size M, added me to your bag, and then just... left?</div></div>
+   <div class="row"><div class="av" style="background-image:url(r/av_shirt-f1d080a4a7.jpg)"></div><div class="ph" style="background-image:url(r/shirt-eb751dafe7.jpg)"><span class="cap">a reminder of what you're missing</span></div></div>
+   <div class="gap"></div>
+   <div class="row"><div class="sp"></div><div class="b">not to flex, but i'm 50% off right now</div></div>
+   <div class="row"><div class="av" style="background-image:url(r/av_shirt-f1d080a4a7.jpg)"></div><div class="pricecard"><div class="n">Lining Maroon Shirt</div><div class="p">₹999<s>₹1998</s><i>50% off</i></div><div class="sz"><span>S</span><span class="on">M</span><span>L</span><span>XL</span><span>XXL</span></div></div></div>
+   <div class="gap"></div>
+   <div class="row"><div class="sp"></div><div class="b">delivery is free, and i can be at yours in 1–2 days (5k+ pincodes)</div></div>
+   <div class="row"><div class="sp"></div><div class="b">if M feels off, you get 7 days to swap the size. first order? returns are free too</div></div>
+   <div class="row"><div class="av" style="background-image:url(r/av_shirt-f1d080a4a7.jpg)"></div><div class="b last">so... we doing this?</div></div>
+   <div class="seen">Seen 2h ago</div>
+   <div class="row"><div class="av" style="background-image:url(r/av_shirt-f1d080a4a7.jpg)"></div><div class="typing"><i></i><i></i><i></i></div></div>
+   <div class="composer"><span>Reply to Lining Maroon Shirt…</span><b>CHECK OUT →</b></div>
+   <div class="under">Opens your bag with size M already picked</div>
+  </div>
+ </div>
+
+ <div class="group">
+  <div class="gh"><div class="k">It started a group chat</div><h2>Its friends<br>want in too.</h2></div>
+  <div class="sys"><span><b>Blue Super Baggy Jeans</b> joined the chat</span></div>
+  <div class="row" style="padding:0 16px"><div class="av" style="background-image:url(r/av_jeans-745a63c6fd.jpg)"></div><div class="b last">maroon up top, baggy blue down below. just saying</div></div>
+  <div class="gap"></div>
+  <div class="pair"><div class="sp" style="width:28px"></div><div class="ph" style="background-image:url(r/jeans-35acd1e8be.jpg)"></div><div class="mini"><div class="n">Blue Super Baggy Jeans</div><div class="p">₹1689<s>₹2999</s><i>44% off</i></div><span class="ad">ADD TO BAG</span></div></div>
+  <div class="sys" style="margin-top:22px"><span><b>Beige Slim Fit Stretch Trousers</b> joined the chat</span></div>
+  <div class="row" style="padding:0 16px"><div class="av" style="background-image:url(r/av_beige-7d1beb2290.jpg)"></div><div class="b last">or me, if it's a "for days that mean business" kind of day</div></div>
+  <div class="gap"></div>
+  <div class="pair"><div class="sp" style="width:28px"></div><div class="ph" style="background-image:url(r/beige-dd79b004b2.jpg)"></div><div class="mini"><div class="n">Beige Slim Fit Stretch Trousers</div><div class="p">₹1513<s>₹3518</s><i>57% off</i></div><span class="ad">ADD TO BAG</span></div></div>
+ </div>
+
+ <div class="sid">
+  <div class="sys"><span><b>SID</b>, your AI-powered style assistant, joined the chat</span></div>
+  <div class="b">can't decide? open the shirt and ask me. i'll tell you what goes with it.</div>
+  <div class="chips"><span class="w">ASK SID</span><span>Bottoms to pair with this</span><span>How to style this look</span><span>Footwear to match this style</span><span>Complete the look</span></div>
+ </div>
+
+ <div class="foot"><img src="r/logo-754e454d2b.svg" alt="SNITCH">Shirts · T-shirts · Jeans · Trousers · Jackets · Shoes<br>SNITCH Apparels Private Limited, Bengaluru · Unsubscribe</div>
+</div></body></html>

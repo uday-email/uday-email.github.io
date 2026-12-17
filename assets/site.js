@@ -124,6 +124,9 @@
     frame.title = c.brand + ' email concept';
     frame.src = '/concepts/' + c.slug + '/';
     $('#v-type').textContent = c.type + ' · ' + c.cat + (c.motion ? ' · animated' : '');
+    $('#v-bbrand').textContent = c.brand;
+    $('#v-btype').textContent = c.type + (c.motion ? ' · animated' : '');
+    setInfo(false);
     $('#v-brand').textContent = c.brand;
     $('#v-head').textContent = c.head;
     $('#v-idea').textContent = c.idea;
@@ -144,11 +147,24 @@
     } catch (e) {}
     mail.classList.add('loaded');
   });
+  function small() { return window.matchMedia('(max-width: 900px)').matches; }
+  function setInfo(on) {
+    dlg.classList.toggle('info', on);
+    $('#v-info').setAttribute('aria-expanded', on ? 'true' : 'false');
+    if (on) $('#v-side').scrollTop = 0;
+  }
+  $('#v-info').addEventListener('click', function () { setInfo(!dlg.classList.contains('info')); });
+  $('#v-hide').addEventListener('click', function () { setInfo(false); $('#v-info').focus({ preventScroll: true }); });
+  $('#v-scrim').addEventListener('click', function () { setInfo(false); });
+  $('#v-x').addEventListener('click', function () { dlg.close(); });
+  $('#v-bprev').addEventListener('click', function () { step(-1); });
+  $('#v-bnext').addEventListener('click', function () { step(1); });
+  dlg.addEventListener('cancel', function (e) { if (dlg.classList.contains('info')) { e.preventDefault(); setInfo(false); } });
   function openViewer(slug) {
     var c = byslug(slug); if (!c) return;
     if (!dlg.open) { dlg.showModal(); document.documentElement.style.overflow = 'hidden'; }
     show(c);
-    $('#v-close').focus({ preventScroll: true });
+    if (small()) { dlg.setAttribute('tabindex', '-1'); dlg.focus({ preventScroll: true }); } else $('#v-close').focus({ preventScroll: true });
   }
   function step(d) { if (cur < 0) return; show(list[(cur + d + list.length) % list.length]); }
   $('#v-prev').addEventListener('click', function () { step(-1); });
@@ -157,6 +173,7 @@
   $('#v-cta').addEventListener('click', function (e) { e.preventDefault(); dlg.close(); setTimeout(function () { $('#write').scrollIntoView({ behavior: 'smooth' }); $('#lead input[name=name]').focus({ preventScroll: true }); }, 60); });
   dlg.addEventListener('close', function () {
     document.documentElement.style.overflow = '';
+    setInfo(false);
     frame.src = 'about:blank'; cur = -1;
     if (location.hash.indexOf('#/c/') === 0) history.replaceState(null, '', location.pathname + location.search);
   });

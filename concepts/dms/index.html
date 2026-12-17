@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Wear it. Wash it. Then decide. – DaMENSCH (concept)</title>
+<style>
+@font-face{font-family:'Acumin Pro';src:url(r/acumin-400-89d5c8505f.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Acumin Pro';src:url(r/acumin-500-e34bcccc2d.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Acumin Pro';src:url(r/acumin-600-78e1bb82e6.woff2) format('woff2');font-weight:600}
+:root{--beige:#ede6e0;--cream:#f5f1ec;--orange:#fc5400;--ink:#000;--brown:#251000;--green:#00890e;--mute:#6f675f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Acumin Pro',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--beige);display:flex;align-items:center;justify-content:center;font-family:'Acumin Pro';font-weight:600;font-size:15px;color:#000}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--beige);overflow:hidden}
+.strip{height:34px;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:1.4px}
+.strip b{color:var(--orange);font-weight:600}
+.strip span.cd{display:inline-flex;align-items:center;height:20px;border:1px solid #fff;padding:2px 7px 0;letter-spacing:1.6px}
+.head{height:64px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 40px;border-bottom:1px solid #e2d9d0}
+.head img{height:18px;width:auto;display:block}
+.head .nav{display:flex;gap:18px;font-size:12px;font-weight:500;color:#222}
+
+.hero{padding:40px 40px 44px}
+.hero .eb{font-size:12px;font-weight:600;letter-spacing:2.2px;color:var(--orange)}
+.hero h1{margin-top:10px;font-size:46px;line-height:46px;font-weight:600;letter-spacing:-1px;text-transform:uppercase}
+.hero h1 span{color:var(--orange)}
+.hero p{margin-top:16px;font-size:16px;line-height:25px;color:#2a2420;width:500px}
+.hero p b{font-weight:600}
+
+.cal{margin-top:28px;background:#fff;padding:20px 20px 18px;box-shadow:0 1px 0 #d8cfc6,0 14px 30px rgba(37,16,0,.10)}
+.cal .ct{display:flex;align-items:center;justify-content:space-between}
+.cal .ct b{font-size:13px;font-weight:600;letter-spacing:1.8px}
+.cal .ct img{height:30px;width:auto;display:block}
+.grid{margin-top:14px;display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.d{height:62px;background:var(--cream);position:relative;padding:7px 8px}
+.d .n{font-size:12px;font-weight:600;color:#8f857b}
+.d .t{position:absolute;left:8px;right:6px;bottom:7px;font-size:11px;line-height:12px;font-weight:600;color:var(--brown)}
+.d .tick{position:absolute;right:8px;top:8px;width:9px;height:5px;border:solid #b9aea3;border-width:0 0 2px 2px;transform:rotate(-45deg)}
+.d.m{background:#fff;border:1.5px solid var(--brown);padding:5.5px 6.5px}
+.d.m .t{left:6.5px;bottom:5.5px}.d.m .tick{right:6.5px;top:6.5px}
+.d.m .n{color:var(--brown)}
+.d.m .tick{border-color:var(--orange)}
+.d.o{background:var(--orange)}
+.d.o .n,.d.o .t{color:#fff}.d.o .tick{border-color:#fff}
+.d.x{background:#000}
+.d.x .n{color:var(--orange)}.d.x .t{color:#fff;font-size:12px}
+.cal .leg{margin-top:12px;font-size:12px;line-height:17px;color:var(--mute)}
+
+.back{background:var(--orange);color:#fff;padding:38px 40px 40px}
+.back .eb{font-size:12px;font-weight:600;letter-spacing:2.2px;color:#000}
+.back h2{margin-top:8px;font-size:32px;line-height:34px;font-weight:600;text-transform:uppercase;letter-spacing:-.5px}
+.back p{margin-top:12px;font-size:15px;line-height:23px;color:#fff}
+.chips{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#fff;color:#000;font-size:13px;font-weight:600;padding:9px 12px 7px}
+.back .hy{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.45);display:flex;gap:12px;align-items:flex-start;font-size:13px;line-height:19px}
+.back .hy b{flex:none;background:#000;color:#fff;font-size:10.5px;font-weight:600;letter-spacing:1.6px;padding:5px 8px 3px}
+
+.start{padding:44px 40px 18px}
+.start .eb{font-size:12px;font-weight:600;letter-spacing:2.2px;color:var(--orange)}
+.start h2{margin-top:8px;font-size:30px;line-height:32px;font-weight:600;text-transform:uppercase;letter-spacing:-.5px}
+.cards{margin-top:24px;display:flex;gap:14px}
+.card{width:164px;background:#fff;padding:7px 7px 12px;box-shadow:0 10px 22px rgba(37,16,0,.12)}
+.card.r1{transform:rotate(-1.6deg)}.card.r2{transform:rotate(1.2deg)}.card.r3{transform:rotate(-0.8deg)}
+.card img{display:block;width:150px;height:188px;object-fit:cover}
+.card .nm{margin-top:10px;font-size:13px;line-height:16px;font-weight:600}
+.card .rt{margin-top:5px;font-size:11.5px;color:var(--mute)}
+.card .rt b{color:#000;font-weight:600}
+.card .rt i{font-style:normal;color:var(--green)}
+.card .pr{margin-top:6px;font-size:14px;font-weight:600}
+.card .pr s{font-size:11.5px;font-weight:400;color:#9a9087;margin-left:4px}
+.card .sv{margin-top:6px;font-size:11px;font-weight:600;color:var(--orange)}
+
+.quote{margin:30px 40px 0;border-left:4px solid var(--orange);padding:4px 0 4px 18px}
+.quote .qq{display:block;font-size:19px;line-height:26px;font-weight:500;margin:0;color:#000}
+.quote .by{display:block;margin-top:8px;font-size:12px;color:var(--mute)}
+
+.code{margin:34px 40px 0;border:2px dashed #000;background:#fff;padding:22px 24px;display:flex;align-items:center;justify-content:space-between}
+.code .l b{display:block;font-size:12px;font-weight:600;letter-spacing:1.8px;color:var(--mute)}
+.code .l span{display:block;margin-top:4px;font-size:15px;line-height:20px;font-weight:500}
+.code .c{font-size:28px;font-weight:600;letter-spacing:2px;color:var(--orange)}
+.cta{margin:20px 40px 0;height:54px;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;letter-spacing:2px}
+
+.prom{margin:34px 40px 0;display:flex;gap:10px;padding-bottom:40px}
+.prom div{flex:1;border:1.5px solid var(--orange);background:#fff;padding:14px 12px 14px}
+.prom b{display:block;font-size:13.5px;line-height:15px;font-weight:600;text-transform:uppercase}
+.prom span{display:block;margin-top:8px;font-size:12px;line-height:16px;color:#3b332c}
+
+.foot{background:#fff;padding:32px 40px 30px;text-align:center;border-top:1px solid #e2d9d0}
+.foot img{height:20px;width:auto;display:block;margin:0 auto}
+.foot .w{margin-top:10px;font-size:12px;font-weight:600;letter-spacing:2.4px;color:var(--orange)}
+.foot .l{margin-top:18px;display:flex;justify-content:center;gap:16px;font-size:12px;font-weight:500;color:#222}
+.foot .f2{margin-top:18px;padding-top:16px;border-top:1px solid #eee5dc;font-size:11px;line-height:17px;color:#8a8178}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="strip"><b>EXTRA 10% OFF</b> YOUR FIRST PURCHASE WITH <span class="cd">WELCOME10</span></div>
+ <div class="head"><img src="r/logo-a35276270b.svg" alt="DaMENSCH"><div class="nav"><span>Innerwear</span><span>Clothing</span><span>Packs &amp; Gifts</span></div></div>
+
+ <div class="hero">
+  <div class="eb">WELCOME TO DaMENSCH</div>
+  <h1>Wear it. Wash it.<br><span>Then decide.</span></h1>
+  <p>Your first innerwear order comes with our <b>30-Day First Try Guarantee</b>. Wear it to work, to the gym, through a few washes. If it isn't right, we'll refund or replace it.</p>
+  <div class="cal">
+   <div class="ct"><b>YOUR FIRST 30 DAYS</b><img src="r/g30-255af0f36f.svg" alt="30 Day 1st Try Guarantee"></div>
+   <div class="grid">
+    <div class="d o"><span class="n">1</span><span class="t">It arrives</span></div>
+    <div class="d m"><span class="n">2</span><span class="tick"></span><span class="t">First wear</span></div>
+    <div class="d"><span class="n">3</span><span class="tick"></span></div>
+    <div class="d m"><span class="n">4</span><span class="tick"></span><span class="t">First wash</span></div>
+    <div class="d"><span class="n">5</span><span class="tick"></span></div>
+    <div class="d"><span class="n">6</span><span class="tick"></span></div>
+    <div class="d"><span class="n">7</span><span class="tick"></span></div>
+    <div class="d m"><span class="n">8</span><span class="tick"></span><span class="t">Leg day</span></div>
+    <div class="d"><span class="n">9</span><span class="tick"></span></div>
+    <div class="d"><span class="n">10</span><span class="tick"></span></div>
+    <div class="d"><span class="n">11</span><span class="tick"></span></div>
+    <div class="d"><span class="n">12</span><span class="tick"></span></div>
+    <div class="d"><span class="n">13</span><span class="tick"></span></div>
+    <div class="d"><span class="n">14</span><span class="tick"></span></div>
+    <div class="d m"><span class="n">15</span><span class="tick"></span><span class="t">Long-haul flight</span></div>
+    <div class="d"><span class="n">16</span><span class="tick"></span></div>
+    <div class="d"><span class="n">17</span><span class="tick"></span></div>
+    <div class="d"><span class="n">18</span><span class="tick"></span></div>
+    <div class="d"><span class="n">19</span><span class="tick"></span></div>
+    <div class="d"><span class="n">20</span><span class="tick"></span></div>
+    <div class="d m"><span class="n">21</span><span class="tick"></span><span class="t">Wash no. 6</span></div>
+    <div class="d"><span class="n">22</span><span class="tick"></span></div>
+    <div class="d"><span class="n">23</span><span class="tick"></span></div>
+    <div class="d"><span class="n">24</span><span class="tick"></span></div>
+    <div class="d"><span class="n">25</span><span class="tick"></span></div>
+    <div class="d"><span class="n">26</span><span class="tick"></span></div>
+    <div class="d"><span class="n">27</span><span class="tick"></span></div>
+    <div class="d"><span class="n">28</span><span class="tick"></span></div>
+    <div class="d"><span class="n">29</span><span class="tick"></span></div>
+    <div class="d x"><span class="n">30</span><span class="t">Your call</span></div>
+   </div>
+   <div class="leg">Tried on, worn, washed: it still counts. The guarantee covers your first innerwear purchase.</div>
+  </div>
+ </div>
+
+ <div class="back">
+  <div class="eb">AND IF IT'S NOT RIGHT?</div>
+  <h2>It goes back. We pick it up.</h2>
+  <p>Raise a request and we'll arrange a free pickup from your address, then refund or replace it. These all count:</p>
+  <div class="chips"><span>Wrong size</span><span>Wrong colour</span><span>Colour fading</span><span>Manufacturing defect</span><span>Delivery defect</span></div>
+  <div class="hy"><b>HYGIENE ASSURANCE</b><span>Returned innerwear is never reused or resold. It's used only for internal quality checks, if needed, and then responsibly discarded.</span></div>
+ </div>
+
+ <div class="start">
+  <div class="eb">PICK YOUR FIRST PAIR</div>
+  <h2>Start the 30 days with a crowd favourite.</h2>
+  <div class="cards">
+   <div class="card r1"><img src="r/c_unreal-33ac1c5334.jpg" alt="Unreal Trunk Beryl Green"><div class="nm">Unreal Trunk<br>Beryl Green</div><div class="rt"><i>★</i> <b>4.8</b> · 230 reviews</div><div class="pr">₹649<s>₹699</s></div><div class="sv">Save ₹65 with WELCOME10</div></div>
+   <div class="card r2"><img src="r/c_deosoft-a42ccbc39e.jpg" alt="Deo-Soft Trunks Blayze Grey"><div class="nm">Deo-Soft Trunks<br>Blayze Grey</div><div class="rt"><i>★</i> <b>4.7</b> · 1,066 reviews</div><div class="pr">₹449<s>₹499</s></div><div class="sv">Save ₹45 with WELCOME10</div></div>
+   <div class="card r3"><img src="r/c_breeeze-695900b14c.jpg" alt="BREEEZE Ultra-light Boxer Shorts Banded Beige"><div class="nm">BREEEZE Boxer Shorts<br>Banded Beige</div><div class="rt"><i>★</i> <b>4.8</b> · 316 reviews</div><div class="pr">₹639<s>₹699</s></div><div class="sv">Save ₹64 with WELCOME10</div></div>
+  </div>
+ </div>
+
+ <div class="quote"><span class="qq">“This is my first time with DAM… I tried DAM for fun and yeah I am impressed.”</span><span class="by">Aman D., on BREEEZE Ultra-light Boxer Shorts · review on damensch.com</span></div>
+
+ <div class="code"><div class="l"><b>YOUR WELCOME CODE</b><span>Extra 10% off on your first purchase</span></div><div class="c">WELCOME10</div></div>
+ <div class="cta">START MY 30 DAYS →</div>
+
+ <div class="prom">
+  <div><b>30 Day 1st Try Guarantee</b><span>On your first innerwear order. 100% refund guarantee.</span></div>
+  <div><b>Free delivery</b><span>On orders above ₹600, delivered in 2-5 days.</span></div>
+  <div><b>15 Day loungewear guarantee</b><span>Easy exchange and returns on all loungewear.</span></div>
+ </div>
+
+ <div class="foot">
+  <img src="r/logo-a35276270b.svg" alt="DaMENSCH">
+  <div class="w">FASHION THAT THINKS</div>
+  <div class="l"><span>Instagram</span><span>Facebook</span><span>X</span><span>YouTube</span><span>LinkedIn</span></div>
+  <div class="f2">Damensch Apparel Pvt. Ltd. · 2nd Floor, JB House, Koramangala Industrial Layout, Bengaluru 560095<br>You're receiving this because you signed up at damensch.com · Unsubscribe</div>
+ </div>
+</div></body></html>

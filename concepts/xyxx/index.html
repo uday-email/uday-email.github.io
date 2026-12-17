@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Your old trunks have earned their retirement – XYXX (concept)</title>
+<style>
+@font-face{font-family:'Museo Sans';src:url(r/museo-300-7f773e13a0.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Museo Sans';src:url(r/museo-500-fb17b75967.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Museo Sans';src:url(r/museo-700-645e01bf66.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Museo Sans';src:url(r/museo-900-f56678f8c4.woff2) format('woff2');font-weight:900}
+:root{--ink:#121212;--blue:#004c9d;--g1:#f3f3f3;--g2:#efefef;--g3:#e5e5e5;--mute:#666666;--mute2:#8f8f8f;--yellow:#ffd200}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Museo Sans',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;background:#000}
+.inbox .av img{width:40px;height:40px;object-fit:cover;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+.top{height:64px;background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.top img{height:20px;width:auto;display:block}
+.top .nav{display:flex;gap:20px;font-size:10px;font-weight:700;letter-spacing:1.6px;color:rgba(255,255,255,.72)}
+
+/* memo */
+.hero{background:var(--g1);padding:36px 40px 44px}
+.memo{position:relative;background:#fff;padding:28px 30px 30px;box-shadow:0 1px 0 #e1e1e1,0 12px 30px rgba(0,0,0,.08)}
+.memo .mh{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:2.6px}
+.memo .mh b{font-weight:900}
+.memo .mh span{font-weight:500;color:var(--mute2);letter-spacing:1.6px;font-size:10px}
+.memo .rule{height:2px;background:var(--ink);margin:14px 0 14px}
+.memo .rule.thin{height:1px;background:var(--g3);margin:16px 0 20px}
+.f{display:flex;font-size:13px;line-height:19px;padding:3px 0}
+.f i{font-style:normal;width:64px;flex:none;font-weight:500;color:var(--mute2);letter-spacing:1.2px;font-size:11px;line-height:19px}
+.f b{font-weight:700}
+.memo h1{font-size:33px;line-height:37px;font-weight:900;letter-spacing:-.3px}
+.memo p{margin-top:14px;font-size:15px;line-height:24px;font-weight:300;color:#333;width:300px}
+.memo p b{font-weight:700;color:var(--ink)}
+.memo .sig{margin-top:22px;font-size:12px;font-weight:700;letter-spacing:1px}
+.memo .sig span{display:block;font-weight:300;color:var(--mute);letter-spacing:0;margin-top:2px}
+.old{position:absolute;right:26px;bottom:34px;width:170px;height:150px}
+.old img{position:absolute;left:10px;top:0;width:150px;height:150px;opacity:.5;filter:grayscale(1)}
+.stamp{position:absolute;left:4px;top:52px;width:162px;padding:6px 0 5px;border:3px solid var(--blue);border-radius:6px;color:var(--blue);text-align:center;transform:rotate(-13deg);font-size:24px;line-height:26px;font-weight:900;letter-spacing:4px;background:rgba(255,255,255,.55)}
+.stamp small{display:block;font-size:8.5px;line-height:11px;letter-spacing:1.6px;font-weight:700}
+
+/* exit interview */
+.exit{padding:46px 40px 44px}
+.eb{font-size:11px;font-weight:700;letter-spacing:2.4px;color:var(--blue)}
+h2{margin-top:8px;font-size:27px;line-height:32px;font-weight:900}
+.tbl{margin-top:22px;border-top:2px solid var(--ink)}
+.tr{display:flex;border-bottom:1px solid var(--g3)}
+.tr.th{font-size:9.5px;font-weight:700;letter-spacing:1.6px;color:var(--mute2)}
+.tr.th div{padding:10px 0}
+.tr .l{width:262px;display:flex;gap:12px;align-items:flex-start;padding:16px 14px 16px 0;font-size:14px;line-height:20px;font-weight:500;color:#333}
+.tr .r{flex:1;padding:16px 0 16px 18px;border-left:1px solid var(--g3)}
+.tr.th .r{padding-left:18px}
+.tr .r b{display:block;font-size:14.5px;line-height:20px;font-weight:900}
+.tr .r span{display:block;margin-top:2px;font-size:12.5px;line-height:17px;font-weight:300;color:var(--mute)}
+.cb{flex:none;width:18px;height:18px;border:2px solid var(--ink);border-radius:3px;margin-top:1px;position:relative;background:#fff}
+.cb:after{content:"";position:absolute;left:4px;top:0px;width:5px;height:10px;border:solid var(--blue);border-width:0 3px 3px 0;transform:rotate(45deg)}
+
+/* new hire */
+.hire{background:var(--blue);color:#fff;padding:0 40px 48px;text-align:center;position:relative;overflow:hidden}
+.hire .eb2{margin-top:30px;font-size:11px;font-weight:700;letter-spacing:2.4px;color:rgba(255,255,255,.7)}
+.hire h2{color:#fff}
+.lan{position:relative;height:150px}
+.strap{position:absolute;top:-24px;width:26px;height:178px;display:block;transform-origin:bottom center}
+.strap.a{left:224px;transform:rotate(-13deg)}
+.strap.b{left:270px;transform:rotate(13deg)}
+.clip{position:absolute;left:244px;top:136px;width:32px;height:24px;border-radius:4px;background:linear-gradient(#e2e2e2,#9d9d9d);box-shadow:0 2px 3px rgba(0,0,0,.35);z-index:3}
+.idc{position:relative;margin:0 auto 0;width:372px;background:#fff;border-radius:16px;color:var(--ink);text-align:left;overflow:hidden;box-shadow:0 22px 40px rgba(0,0,0,.35)}
+.idc .slot{position:absolute;left:170px;top:10px;width:32px;height:7px;border-radius:4px;background:#3a3a3a;z-index:2}
+.idc .bar{height:58px;background:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:12px 20px 0}
+.idc .bar img{height:16px;width:auto;display:block}
+.idc .bar span{font-size:9.5px;font-weight:700;letter-spacing:2.4px;color:rgba(255,255,255,.75)}
+.idc .bd{display:flex;gap:18px;padding:20px 20px 16px}
+.idc .ph{width:134px;height:168px;flex:none;border-radius:8px;overflow:hidden;background:#eee}
+.idc .ph img{width:168px;height:168px;object-fit:cover;margin-left:-6px;display:block}
+.idc .dl{flex:1}
+.idc .k{font-size:8.5px;font-weight:700;letter-spacing:1.6px;color:var(--mute2);margin-top:9px}
+.idc .k:first-child{margin-top:0}
+.idc .v{font-size:13px;line-height:17px;font-weight:700;margin-top:2px}
+.idc .v.big{font-size:17px;line-height:20px;font-weight:900}
+.idc .ft{display:flex;align-items:center;justify-content:space-between;padding:14px 20px 18px;border-top:1px dashed #d6d6d6}
+.dots{display:flex;gap:6px;align-items:center}
+.dots i{width:16px;height:16px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #cfcfcf}
+.dots em{font-style:normal;font-size:9.5px;font-weight:500;color:var(--mute);margin-left:4px}
+.pr{text-align:right}
+.pr b{font-size:20px;font-weight:900}
+.pr span{display:block;font-size:10px;font-weight:500;color:var(--mute)}
+.bc{display:block;width:332px;height:22px;margin:0 20px 18px}
+.hire .btn{margin:28px auto 0;width:236px;height:48px;background:#fff;color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;letter-spacing:2px}
+.hire .note{margin-top:14px;font-size:12px;font-weight:300;color:rgba(255,255,255,.75)}
+
+/* team */
+.team{padding:46px 40px 40px}
+.team .sub{margin-top:8px;font-size:15px;line-height:23px;font-weight:300;color:#444}
+.tiers{margin-top:22px;display:flex;flex-direction:column;gap:12px}
+.tier{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--g3);padding:16px 20px}
+.tier.hot{border:2px solid var(--ink)}
+.tier .who{font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--mute2)}
+.tier .q{margin-top:3px;font-size:20px;line-height:24px;font-weight:900}
+.tier .q em{font-style:normal;color:var(--blue)}
+.icons{display:flex;gap:4px}
+.icons img{width:30px;height:30px;display:block}
+
+/* perks */
+.perks{background:var(--g1);padding:28px 40px 40px}
+.pk{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pk div{background:#fff;padding:14px 16px;font-size:13px;line-height:18px;font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.pk div:before{content:"";flex:none;width:8px;height:8px;margin-top:5px;background:var(--blue)}
+.pk div b{font-weight:900}
+.perks .cta{margin:26px auto 0;width:280px;height:50px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;letter-spacing:2.2px}
+
+.foot{background:var(--ink);color:#fff;text-align:center;padding:36px 40px 32px}
+.foot img{height:24px;width:auto;display:block;margin:0 auto}
+.foot .w{margin-top:14px;font-size:14px;font-weight:300;color:rgba(255,255,255,.85)}
+.foot .l{margin-top:18px;display:flex;justify-content:center;gap:16px;font-size:9.5px;font-weight:700;letter-spacing:1.6px;color:rgba(255,255,255,.65)}
+.foot .f2{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:11px;line-height:17px;color:#8f8f8f;font-weight:300}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="top"><img src="r/logo_w-62e1fa17eb.png" alt="XYXX"><div class="nav"><span>INNERWEAR</span><span>BETTERWEAR</span><span>365 STORE</span></div></div>
+
+ <div class="hero">
+  <div class="memo">
+   <div class="mh"><b>INTERNAL MEMO</b><span>XYXX · DRAWER DEPT.</span></div>
+   <div class="rule"></div>
+   <div class="f"><i>TO</i><b>The trunks at the back of your drawer</b></div>
+   <div class="f"><i>FROM</i><b>XYXX</b></div>
+   <div class="f"><i>RE</i><b>Your retirement, effective today</b></div>
+   <div class="rule thin"></div>
+   <h1>Your old trunks have earned their retirement.</h1>
+   <p>They showed up every single day. But if they've started showing <b>any of the four signs below</b>, it's time they clocked out. Their replacement starts today.</p>
+   <div class="sig">The XYXX crew<span>Live Better. Wear Better.</span></div>
+   <div class="old"><img src="r/trunk-d55c0022c7.svg" alt=""><div class="stamp">RETIRED<small>AFTER LOYAL SERVICE</small></div></div>
+  </div>
+ </div>
+
+ <div class="exit">
+  <div class="eb">THE EXIT INTERVIEW</div>
+  <h2>Four signs it's time.</h2>
+  <div class="tbl">
+   <div class="tr th"><div class="l" style="padding:10px 0;font-size:9.5px;line-height:14px;font-weight:700;letter-spacing:1.6px;color:#8f8f8f">WHAT YOUR OLD PAIR DOES</div><div class="r">WHAT THE NEW HIRE DOES</div></div>
+   <div class="tr"><div class="l"><span class="cb"></span>Rolls down every time you sit</div><div class="r"><b>Anti-roll waistband</b><span>A perfect fit with a snug feel</span></div></div>
+   <div class="tr"><div class="l"><span class="cb"></span>Leaves red lines by evening</div><div class="r"><b>No-marks waistband</b><span>Made for added comfort</span></div></div>
+   <div class="tr"><div class="l"><span class="cb"></span>Has a seam or tag that rubs</div><div class="r"><b>Flat-lock seams, tagless</b><span>For zero irritation</span></div></div>
+   <div class="tr"><div class="l"><span class="cb"></span>Has stretched out of shape</div><div class="r"><b>4-way stretch</b><span>Moves with you</span></div></div>
+  </div>
+ </div>
+
+ <div class="hire">
+  <div class="lan">
+   <img class="strap a" src="r/strap-1d47d6c438.png" alt="">
+   <img class="strap b" src="r/strap-1d47d6c438.png" alt="">
+   <div class="clip"></div>
+  </div>
+  <div class="idc">
+   <div class="slot"></div>
+   <div class="bar"><img src="r/logo_w-62e1fa17eb.png" alt="XYXX"><span>STAFF ID · INNERWEAR</span></div>
+   <div class="bd">
+    <div class="ph"><img src="r/id_black-c38c4db58c.jpg" alt="Cloudsoft Modal Trunks"></div>
+    <div class="dl">
+     <div class="k">NAME</div><div class="v big">Cloudsoft Modal Trunks</div>
+     <div class="k">FABRIC</div><div class="v">CloudSoft Modal, 3X softer than cotton</div>
+     <div class="k">SKILLS</div><div class="v">Airmax sweat absorbency, light and breathable</div>
+     <div class="k">START DATE</div><div class="v">Today</div>
+    </div>
+   </div>
+   <div class="ft">
+    <div class="dots"><i style="background:#151517"></i><i style="background:#3a3c41"></i><i style="background:#26314f"></i><i style="background:#0f6d7c"></i><em>4 colours</em></div>
+    <div class="pr"><b>₹339</b><span>746 reviews · Black Knight</span></div>
+   </div>
+   <img class="bc" src="r/barcode-6206b04886.svg" alt="">
+  </div>
+  <div class="eb2">MEET THE NEW HIRE</div>
+  <h2>Joining today: one very soft pair.</h2>
+  <div class="btn">HIRE THIS PAIR →</div>
+  <div class="note">Black Knight · Graphite Grey · Estate Blue · Ocean Blue · S to XXL</div>
+ </div>
+
+ <div class="team">
+  <div class="eb">HIRING IN BULK?</div>
+  <h2>Replace the whole team. Save more.</h2>
+  <p class="sub">The more pairs you bring on, the bigger the saving.</p>
+  <div class="tiers">
+   <div class="tier"><div><div class="who">THE STARTER SQUAD</div><div class="q">Buy any 3 <em>@ 10% off</em></div></div><div class="icons"><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""></div></div>
+   <div class="tier"><div><div class="who">THE WORK WEEK</div><div class="q">Buy any 5 <em>@ 15% off</em></div></div><div class="icons"><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""></div></div>
+   <div class="tier hot"><div><div class="who">ONE FOR EVERY DAY</div><div class="q">Buy any 7 <em>@ 20% off</em></div></div><div class="icons"><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""><img src="r/trunk-d55c0022c7.svg" alt=""></div></div>
+  </div>
+ </div>
+
+ <div class="perks">
+  <div class="pk">
+   <div><span>Trusted by <b>30 Million+</b> customers</span></div>
+   <div><span><b>Free returns</b> on your first order</span></div>
+   <div><span><b>Zero shipping</b> on orders above ₹2999</span></div>
+   <div><span>Earn <b>ClubX coins</b> as you shop</span></div>
+  </div>
+  <div class="cta">RESTOCK MY DRAWER →</div>
+ </div>
+
+ <div class="foot">
+  <img src="r/logo_w-62e1fa17eb.png" alt="XYXX">
+  <div class="w">Live Better. Wear Better.</div>
+  <div class="l"><span>INSTAGRAM</span><span>FACEBOOK</span><span>YOUTUBE</span><span>X</span><span>WHATSAPP</span></div>
+  <div class="f2">XYXX Apparels · 604, 6th floor, C &amp; B Square, Chakala, Mumbai 400059<br>You're receiving this because you shopped at xyxxcrew.com · Unsubscribe</div>
+ </div>
+</div></body></html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Colour Stories – Rare Rabbit (concept)</title>
+<style>
+@font-face{font-family:'Inter';src:url(r/inter-extralight-e743388b58.woff2) format('woff2');font-weight:200}
+@font-face{font-family:'Inter';src:url(r/inter-light-de26ba0441.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Inter';src:url(r/inter-regular-7b32e07aca.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Inter';src:url(r/inter-medium-d832b03265.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Inter';src:url(r/inter-semibold-e35d9d8617.woff2) format('woff2');font-weight:600}
+:root{--night:#121110;--ochre:#daa721;--olive:#4f5830;--cherry:#db3436;--wine:#4a1016;--valen:#25a63f;--forest:#0d2214;--paper:#f4f1ea;--ink:#121110;--grey:#7b766d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Inter',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#121110;display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:20px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+
+/* hero */
+.hero{position:relative;height:828px;background:var(--night);color:#fff}
+.hero>*{position:absolute}
+.hero .logo{left:252px;top:34px;width:96px;height:auto}
+.hero .nav{left:0;top:126px;width:600px;display:flex;justify-content:center;gap:30px;font-size:10px;font-weight:500;letter-spacing:2.2px;color:rgba(255,255,255,.62)}
+.hero .rule{left:40px;top:156px;width:520px;height:1px;background:rgba(255,255,255,.14)}
+.hero .eb{left:0;top:194px;width:600px;text-align:center;font-size:11px;font-weight:500;letter-spacing:3.4px;color:#9a948a}
+.hero .c1{left:0;top:216px;width:600px;text-align:center;font-size:46px;line-height:56px;font-weight:600;letter-spacing:15px;padding-left:15px;color:var(--ochre)}
+.hero .c2{left:0;top:282px;width:600px;text-align:center;font-size:22px;line-height:30px;font-weight:200;letter-spacing:21px;padding-left:21px;color:#fff}
+.chip{width:168px;height:254px;background:#fbfaf7;border-radius:3px;box-shadow:0 14px 34px rgba(0,0,0,.5);transform-origin:84px 238px}
+.chip>*{position:absolute}
+.chip .ph{left:8px;top:8px;width:152px;height:150px;object-fit:cover;display:block;border-radius:1px}
+.chip .band{left:8px;top:158px;width:152px;height:30px}
+.chip .nm{left:10px;top:197px;font-size:9.5px;line-height:12px;font-weight:600;letter-spacing:1.3px;color:#121110}
+.chip .st{left:10px;top:211px;font-size:8.5px;line-height:11px;font-weight:400;letter-spacing:1px;color:#8a857c}
+.chip .hole{left:78px;top:232px;width:12px;height:12px;border-radius:50%;background:#d8d3c9;box-shadow:inset 0 1px 2px rgba(0,0,0,.35)}
+.hero .k1{left:216px;top:352px;transform:rotate(-21deg)}
+.hero .k2{left:216px;top:344px}
+.hero .k3{left:216px;top:352px;transform:rotate(21deg)}
+.hero .k2{z-index:3}.hero .k1{z-index:2}.hero .k3{z-index:2}
+.hero .rivet{left:293px;top:575px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f3e2b0,#b08a2c 70%);z-index:5;box-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero p{left:70px;top:656px;width:460px;text-align:center;font-size:16px;line-height:26px;font-weight:300;color:rgba(255,255,255,.82)}
+.hero .cta{left:180px;top:738px;width:240px;height:46px;border:1px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;letter-spacing:2.6px;color:#fff}
+
+/* stories */
+.story{position:relative;color:#fff;padding-bottom:44px}
+.story .ban{display:block;width:600px;height:400px;object-fit:cover}
+.story .head{position:relative;height:118px}
+.story .head>*{position:absolute}
+.sw{left:40px;top:-62px;width:120px;height:158px;background:#fbfaf7;border-radius:2px;box-shadow:0 10px 26px rgba(0,0,0,.4);transform:rotate(-4deg)}
+.sw>*{position:absolute}
+.sw .b{left:7px;top:7px;width:106px;height:98px}
+.sw .n{left:9px;top:113px;font-size:8.5px;line-height:11px;font-weight:600;letter-spacing:1.1px;color:#121110}
+.sw .s{left:9px;top:126px;font-size:7.5px;line-height:10px;letter-spacing:.9px;color:#8a857c}
+.sw .h{left:54px;top:140px;width:10px;height:10px;border-radius:50%;background:#d8d3c9;box-shadow:inset 0 1px 2px rgba(0,0,0,.35)}
+.story .no{left:190px;top:30px;font-size:10px;font-weight:500;letter-spacing:3px;color:rgba(255,255,255,.6)}
+.story h2{left:188px;top:48px;font-size:31px;line-height:40px;font-weight:300;letter-spacing:4.5px;text-transform:uppercase}
+.story .txt{padding:0 40px;font-size:15px;line-height:25px;font-weight:300;color:rgba(255,255,255,.84)}
+.story .txt b{font-weight:500;color:#fff}
+.pr{display:flex;gap:16px;padding:28px 40px 0}
+.pc{width:252px;background:#fff;color:var(--ink)}
+.pc img{display:block;width:252px;height:312px;object-fit:cover}
+.pc .i{padding:14px 14px 16px}
+.pc .t{font-size:11.5px;line-height:15px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase}
+.pc .d{margin-top:4px;font-size:12.5px;line-height:17px;color:#6f6a62}
+.pc .p{margin-top:10px;display:flex;align-items:baseline;gap:8px;font-size:12px}
+.pc .p b{font-size:14.5px;font-weight:600;color:var(--ink)}
+.pc .p s{color:#9b968d}
+.pc .p em{font-style:normal;font-weight:600;letter-spacing:.6px}
+.story .more{display:block;padding:26px 40px 0;font-size:11px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase}
+.s1{background:var(--olive)}.s1 .more{color:var(--ochre)}.s1 .pc em{color:#7a6311}
+.s2{background:var(--wine)}.s2 .more{color:#ff6a63}.s2 .pc em{color:#b3262c}
+.s3{background:var(--forest)}.s3 .more{color:#3fcb5f}.s3 .pc em{color:#1e7f35}
+
+/* close */
+.close{background:var(--paper);padding:56px 40px 50px;text-align:center}
+.close .eb{font-size:11px;font-weight:500;letter-spacing:3.4px;color:var(--grey)}
+.close h3{margin-top:12px;font-size:30px;line-height:38px;font-weight:300;letter-spacing:.5px}
+.minis{display:flex;gap:20px;margin-top:30px}
+.mini{width:160px;background:#fff;padding:7px 7px 12px;text-align:left;box-shadow:0 4px 14px rgba(40,30,10,.10)}
+.mini .b{height:84px}
+.mini .n{margin-top:10px;font-size:9.5px;font-weight:600;letter-spacing:1.3px}
+.mini .s{margin-top:3px;font-size:9px;letter-spacing:1px;color:#8a857c}
+.codes{margin-top:34px;border:1px solid #d9d3c6;background:#fbfaf7;padding:20px 24px 8px;text-align:left}
+.codes .h{font-size:10.5px;font-weight:500;letter-spacing:2.4px;color:var(--grey);text-transform:uppercase;margin-bottom:6px}
+.codes .r{display:flex;align-items:center;gap:16px;padding:12px 0;border-top:1px dashed #d9d3c6}
+.codes .r:first-of-type{border-top:0}
+.codes .c{flex:none;width:86px;height:28px;border:1px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;letter-spacing:1.6px}
+.codes .r span{font-size:13.5px;line-height:19px;color:#3a3732}
+.close .cta2{margin:30px auto 0;width:260px;height:48px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;letter-spacing:2.6px}
+
+/* footer */
+.foot{background:var(--night);color:#fff;text-align:center;padding:40px 40px 34px}
+.foot img{width:104px;height:auto;display:block;margin:0 auto}
+.foot .w{margin-top:18px;font-size:15px;font-weight:300;color:rgba(255,255,255,.85)}
+.foot .m{margin-top:6px;font-size:10px;font-weight:500;letter-spacing:2.6px;color:#8f897f}
+.foot .l{margin-top:22px;display:flex;justify-content:center;gap:22px;font-size:10px;font-weight:500;letter-spacing:1.8px;color:rgba(255,255,255,.7)}
+.foot .f{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:11px;line-height:17px;color:#7d786f}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="hero">
+  <img class="logo" src="r/logo_w-771d461086.png" alt="Rare Rabbit">
+  <div class="nav"><span>NEW IN</span><span>SHIRTS</span><span>JACKETS</span><span>SWEATERS</span></div>
+  <div class="rule"></div>
+  <div class="eb">NOW ON RARE RABBIT</div>
+  <div class="c1">COLOUR</div>
+  <div class="c2">STORIES</div>
+
+  <div class="chip k1"><img class="ph" src="r/chip1-d2cfd216df.jpg" alt=""><div class="band" style="background:#daa721"></div><div class="nm">ASHFORD OCHRE</div><div class="st">STORY 01</div><div class="hole"></div></div>
+  <div class="chip k3"><img class="ph" src="r/chip3-411bf050a0.jpg" alt=""><div class="band" style="background:#25a63f"></div><div class="nm">VALEN GREEN</div><div class="st">STORY 03</div><div class="hole"></div></div>
+  <div class="chip k2"><img class="ph" src="r/chip2-2d67ebe60c.jpg" alt=""><div class="band" style="background:#db3436"></div><div class="nm">CHERRY LACQUER</div><div class="st">STORY 02</div><div class="hole"></div></div>
+  <div class="rivet"></div>
+
+  <p>Three shades, each one shot as a story of its own. Fan through them and find the one that's yours.</p>
+  <div class="cta">EXPLORE COLOUR STORIES</div>
+ </div>
+
+ <div class="story s1">
+  <img class="ban" src="r/story1-fcfebe8f6b.jpg" alt="Ashford Ochre">
+  <div class="head">
+   <div class="sw"><div class="b" style="background:#daa721"></div><div class="n">ASHFORD OCHRE</div><div class="s">STORY 01</div><div class="h"></div></div>
+   <div class="no">STORY 01</div>
+   <h2>Ashford Ochre</h2>
+  </div>
+  <p class="txt">A colour that won't sit still. Ochre runs into plum, pink and moss across a <b>space-dyed knit</b>, and settles into warm brown for the layer that goes over it.</p>
+  <div class="pr">
+   <div class="pc"><img src="r/p_finn-9494d46368.jpg" alt="Finn - Multi"><div class="i"><div class="t">Finn – Multi</div><div class="d">Space dye striped knit sweater</div><div class="p"><b>₹2,999</b><s>₹3,999</s><em>25% OFF</em></div></div></div>
+   <div class="pc"><img src="r/p_kizo-3f94baee12.jpg" alt="Kizo - Brown"><div class="i"><div class="t">Kizo – Brown</div><div class="d">Minimal button front jacket</div><div class="p"><b>₹8,249</b><s>₹10,999</s><em>25% OFF</em></div></div></div>
+  </div>
+  <span class="more">See the Ashford Ochre story →</span>
+ </div>
+
+ <div class="story s2">
+  <img class="ban" src="r/story2-95f35c8974.jpg" alt="Cherry Lacquer">
+  <div class="head">
+   <div class="sw"><div class="b" style="background:#db3436"></div><div class="n">CHERRY LACQUER</div><div class="s">STORY 02</div><div class="h"></div></div>
+   <div class="no">STORY 02</div>
+   <h2>Cherry Lacquer</h2>
+  </div>
+  <p class="txt">Red, taken as deep as it goes. It shows up as <b>leather</b> on the jacket and as a <b>geometric jacquard</b> on the knit, so the same colour reads two ways.</p>
+  <div class="pr">
+   <div class="pc"><img src="r/p_thar-0b34274b58.jpg" alt="Thar - Dark Red"><div class="i"><div class="t">Thar – Dark Red</div><div class="d">Leather spread collar zip jacket</div><div class="p"><b>₹19,499</b><s>₹25,999</s><em>25% OFF</em></div></div></div>
+   <div class="pc"><img src="r/p_diego-3b9ad14e00.jpg" alt="Diego - Dark Red"><div class="i"><div class="t">Diego – Dark Red</div><div class="d">Geometric jacquard knit sweater</div><div class="p"><b>₹4,499</b><s>₹5,999</s><em>25% OFF</em></div></div></div>
+  </div>
+  <span class="more">See the Cherry Lacquer story →</span>
+ </div>
+
+ <div class="story s3">
+  <img class="ban" src="r/story3-569305ddaf.jpg" alt="Valen Green">
+  <div class="head">
+   <div class="sw"><div class="b" style="background:#25a63f"></div><div class="n">VALEN GREEN</div><div class="s">STORY 03</div><div class="h"></div></div>
+   <div class="no">STORY 03</div>
+   <h2>Valen Green</h2>
+  </div>
+  <p class="txt">A green that turns almost black in low light. Worked in <b>tweed</b> and <b>corduroy</b>, both with two flap pockets, and made to layer over a dark knit.</p>
+  <div class="pr">
+   <div class="pc"><img src="r/p_tweedo-a8e0b773f4.jpg" alt="Tweedo-26 - Green"><div class="i"><div class="t">Tweedo-26 – Green</div><div class="d">Tweed two flap pocket trucker jacket</div><div class="p"><b>₹7,999</b></div></div></div>
+   <div class="pc"><img src="r/p_liro-d6b545fb38.jpg" alt="Liro - Navy"><div class="i"><div class="t">Liro – Navy</div><div class="d">Corduroy two flap pocket jacket</div><div class="p"><b>₹4,724</b><s>₹6,299</s><em>25% OFF</em></div></div></div>
+  </div>
+  <span class="more">See the Valen Green story →</span>
+ </div>
+
+ <div class="close">
+  <div class="eb">WHICH ONE ARE YOU?</div>
+  <h3>Three colours. Pick a story.</h3>
+  <div class="minis">
+   <div class="mini"><div class="b" style="background:#daa721"></div><div class="n">ASHFORD OCHRE</div><div class="s">STORY 01 →</div></div>
+   <div class="mini"><div class="b" style="background:#db3436"></div><div class="n">CHERRY LACQUER</div><div class="s">STORY 02 →</div></div>
+   <div class="mini"><div class="b" style="background:#25a63f"></div><div class="n">VALEN GREEN</div><div class="s">STORY 03 →</div></div>
+  </div>
+  <div class="codes">
+   <div class="h">Codes waiting in your bag · prepaid orders</div>
+   <div class="r"><div class="c">P5000</div><span>Additional 10% off on ₹5,000 and above</span></div>
+   <div class="r"><div class="c">P10000</div><span>Minimum ₹1,400 off on ₹10,000 and above</span></div>
+   <div class="r"><div class="c">P15000</div><span>Minimum ₹1,700 off on ₹15,000 and above</span></div>
+  </div>
+  <div class="cta2">SHOP COLOUR STORIES</div>
+ </div>
+
+ <div class="foot">
+  <img src="r/logo_w-771d461086.png" alt="Rare Rabbit">
+  <div class="w">Welcome to the burrow.</div>
+  <div class="m">PROUDLY MADE IN BHARATH</div>
+  <div class="l"><span>STORE LOCATOR</span><span>RETURNS / EXCHANGE</span><span>HELP</span></div>
+  <div class="l" style="margin-top:12px;color:rgba(255,255,255,.5)"><span>INSTAGRAM</span><span>FACEBOOK</span><span>PINTEREST</span><span>LINKEDIN</span></div>
+  <div class="f">You're receiving this because you signed up at thehouseofrare.com.<br>The House of Rare · Unsubscribe · Privacy Policy</div>
+ </div>
+</div></body></html>

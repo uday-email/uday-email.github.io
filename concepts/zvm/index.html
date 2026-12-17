@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Your cup size is the gap between two numbers – Zivame (concept)</title>
+<style>
+@font-face{font-family:'Poppins';src:url(r/poppins-light-90566e436e.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Poppins';src:url(r/poppins-regular-2d99c20778.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Poppins';src:url(r/poppins-medium-1ed6ea8635.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Poppins';src:url(r/poppins-bold-799c074e19.woff2) format('woff2');font-weight:700}
+:root{--coral:#f37966;--coral2:#ff7966;--blush:#fef0ef;--ink:#222222;--ink2:#333333;--mute:#737373;--line:#e5e5e5;--soft:#f9f9f9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Poppins',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#fff;border:1px solid #eee;display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:28px;height:28px;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+.topbar{height:30px;background:var(--blush);display:flex;align-items:center;justify-content:flex-end;gap:0;padding:0 24px;font-size:11px;color:var(--ink)}
+.topbar span{padding:0 12px;border-left:1px solid #e9cfcb}.topbar span:first-child{border-left:0}
+.head{height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid var(--line)}
+.head img{height:32px;width:auto;display:block}
+.pill{height:34px;padding:0 18px;border-radius:30px;background:var(--coral);color:#fff;display:flex;align-items:center;font-size:12.5px;font-weight:500}
+
+.hero{background:var(--blush);padding:38px 40px 40px}
+.eb{font-size:11px;font-weight:500;letter-spacing:2.2px;color:var(--coral)}
+.hero h1{margin-top:10px;font-size:34px;line-height:42px;font-weight:500;letter-spacing:-.6px}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero .lede{margin-top:12px;font-size:14.5px;line-height:23px;color:var(--ink2);width:470px}
+.calc{margin-top:26px;position:relative;height:200px}
+.ex{position:absolute;left:0;top:0;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2)}
+.ex b{background:#fff;border:1px solid #f2d4cf;border-radius:8px;padding:6px 10px 5px;font-weight:500;color:var(--ink)}
+.ex .eq{font-weight:700;color:var(--coral)}
+.ex .res{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pin{position:absolute;left:115.6px;top:50px;width:2px;height:40px;background:var(--ink)}
+.pin:before{content:"";position:absolute;left:-5px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--ink)}
+.tape{position:absolute;left:0;top:86px;width:520px;height:58px;background:var(--coral);border-radius:3px;box-shadow:0 6px 14px rgba(243,121,102,.35)}
+.tape i{position:absolute;top:0;width:2px;background:#fff}
+.tape i.mj{height:26px}.tape i.md{height:17px;width:1.5px}.tape i.mn{height:10px;width:1px}
+.tape .num{position:absolute;top:28px;font-size:15px;font-weight:700;color:#fff;line-height:18px}
+.cups{position:absolute;left:0;top:150px;width:520px;height:40px}
+.cup{position:absolute;top:0;text-align:center;font-size:12.5px;font-weight:500;color:var(--ink2);padding-top:8px;height:34px;border-left:1px dashed #e7bdb6}
+.cup.on{background:var(--ink);color:#fff;border-radius:0 0 8px 8px;font-weight:700;border-left:0}
+.calc .lg{position:absolute;right:0;top:4px;font-size:10.5px;color:var(--mute);text-align:right;line-height:14px}
+
+.ready{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:18px 40px 20px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink2)}
+.ready b{width:100%;font-weight:700;color:var(--ink);font-size:11px;letter-spacing:1.6px;margin-bottom:2px}
+.ready span{white-space:nowrap;background:var(--soft);border:1px solid var(--line);border-radius:30px;padding:6px 13px 5px}
+
+.feat{padding:36px 40px 10px}
+.feat .img{margin-top:14px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.feat .img img{display:block;width:520px;height:260px;object-fit:cover}
+.feat h2{margin-top:16px;font-size:23px;line-height:31px;font-weight:500;letter-spacing:-.3px}
+.feat .by{margin-top:6px;font-size:12px;color:var(--mute)}
+.unroll{position:relative;margin-top:24px;padding-left:76px}
+.vt{position:absolute;left:0;top:0;bottom:0;width:46px;background:var(--coral);border-radius:3px 3px 0 0}
+.vt i{position:absolute;left:0;height:2px;background:#fff}
+.vt i.mj{width:22px}.vt i.mn{width:10px;height:1px}
+.tip{position:relative;padding:0 0 24px}
+.tip .n{position:absolute;left:-76px;top:-2px;width:46px;text-align:center;font-size:18px;font-weight:700;color:#fff;line-height:22px}
+.tip b{display:block;font-size:15.5px;line-height:22px;font-weight:500}
+.tip span{display:block;margin-top:4px;font-size:13.5px;line-height:21px;color:var(--ink2)}
+.tip span q{quotes:none;font-weight:500;color:var(--ink)}
+.feat .cta{margin:4px 0 0 76px;width:220px;height:46px;border-radius:30px;border:1.5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500}
+
+.fit{margin:34px 40px 0;background:var(--ink);border-radius:16px;color:#fff;padding:28px 28px 28px;position:relative;overflow:hidden}
+.fit .eb{color:var(--coral2)}
+.fit h3{margin-top:8px;font-size:25px;line-height:32px;font-weight:500;letter-spacing:-.4px}
+.fit p{margin-top:10px;font-size:13.5px;line-height:21px;color:#d6d6d6;width:330px}
+.fit .big{position:absolute;right:26px;top:26px;width:130px;height:130px;border-radius:50%;border:2px solid var(--coral);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fit .big b{font-size:46px;line-height:48px;font-weight:700;color:var(--coral)}
+.fit .big span{font-size:10.5px;line-height:13px;text-align:center;color:#fff;letter-spacing:.4px}
+.fit .tipc{margin-top:18px;border-top:1px solid #3a3a3a;padding-top:14px;font-size:12.5px;line-height:19px;color:#bdbdbd}
+.fit .tipc b{color:#fff;font-weight:500}
+.fit .pill{margin-top:18px;width:max-content;height:42px;padding:0 22px;font-size:13px}
+
+.more{padding:34px 40px 36px}
+.more .eb{color:var(--mute)}
+.cards{margin-top:14px;display:flex;gap:16px}
+.card{flex:1}
+.card img{display:block;width:252px;height:168px;object-fit:cover;border-radius:10px}
+.card .k{margin-top:10px;font-size:10.5px;font-weight:500;letter-spacing:1.4px;color:var(--coral)}
+.card b{display:block;margin-top:4px;font-size:14px;line-height:20px;font-weight:500}
+.card span{display:block;margin-top:4px;font-size:11.5px;color:var(--mute)}
+
+.foot{background:var(--blush);padding:28px 40px 26px;text-align:center}
+.foot img{height:28px;width:auto;display:block;margin:0 auto}
+.foot .l{margin-top:14px;display:flex;justify-content:center;gap:16px;font-size:11.5px;color:var(--ink)}
+.foot .f2{margin-top:14px;font-size:10.5px;line-height:16px;color:var(--mute)}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="topbar"><span>Blogs</span><span>Track/Return Order</span><span>Our Stores</span></div>
+ <div class="head"><img src="r/logo2019-51b085ae48.png" alt="zivame"><div class="pill">Find Your Fit</div></div>
+
+ <div class="hero">
+  <div class="eb">FROM THE ZIVAME BLOG · FIT NOTES</div>
+  <h1>Your cup size is just the<br><em>gap between two numbers.</em></h1>
+  <p class="lede">Measure around the fullest part of your bust, then your band. Subtract. Every inch of difference moves you one cup along the tape.</p>
+  <div class="calc">
+   <div class="ex"><b>Bust 34"</b><span class="eq">−</span><b>Band 32"</b><span class="eq">=</span><b>2"</b><span class="eq">→</span><b class="res">34B</b></div>
+   <div class="pin"></div>
+   <div class="tape"><i class="mj" style="left:0.0px"></i><span class="num" style="left:4.0px">0</span><i class="mn" style="left:14.4px"></i><i class="md" style="left:28.9px"></i><i class="mn" style="left:43.3px"></i><i class="mj" style="left:57.8px"></i><span class="num" style="left:61.8px">1</span><i class="mn" style="left:72.2px"></i><i class="md" style="left:86.7px"></i><i class="mn" style="left:101.1px"></i><i class="mj" style="left:115.6px"></i><span class="num" style="left:119.6px">2</span><i class="mn" style="left:130.0px"></i><i class="md" style="left:144.5px"></i><i class="mn" style="left:158.9px"></i><i class="mj" style="left:173.3px"></i><span class="num" style="left:177.3px">3</span><i class="mn" style="left:187.7px"></i><i class="md" style="left:202.2px"></i><i class="mn" style="left:216.6px"></i><i class="mj" style="left:231.1px"></i><span class="num" style="left:235.1px">4</span><i class="mn" style="left:245.5px"></i><i class="md" style="left:260.0px"></i><i class="mn" style="left:274.4px"></i><i class="mj" style="left:288.9px"></i><span class="num" style="left:292.9px">5</span><i class="mn" style="left:303.3px"></i><i class="md" style="left:317.8px"></i><i class="mn" style="left:332.2px"></i><i class="mj" style="left:346.7px"></i><span class="num" style="left:350.7px">6</span><i class="mn" style="left:361.1px"></i><i class="md" style="left:375.6px"></i><i class="mn" style="left:390.0px"></i><i class="mj" style="left:404.4px"></i><span class="num" style="left:408.4px">7</span><i class="mn" style="left:418.8px"></i><i class="md" style="left:433.3px"></i><i class="mn" style="left:447.7px"></i><i class="mj" style="left:462.2px"></i><span class="num" style="left:466.2px">8</span><i class="mn" style="left:476.6px"></i><i class="md" style="left:491.1px"></i><i class="mn" style="left:505.5px"></i><i class="mj" style="left:519.0px"></i></div><div class="cups"><span class="cup" style="left:0.0px;width:57.8px">AA</span><span class="cup" style="left:57.8px;width:57.8px">A</span><span class="cup on" style="left:115.6px;width:57.8px">B</span><span class="cup" style="left:173.3px;width:57.8px">C</span><span class="cup" style="left:231.1px;width:57.8px">D</span><span class="cup" style="left:288.9px;width:57.8px">DD/E</span><span class="cup" style="left:346.7px;width:57.8px">DDD/F</span><span class="cup" style="left:404.4px;width:57.8px">G</span><span class="cup" style="left:462.2px;width:57.8px">H</span></div>
+  </div>
+ </div>
+
+ <div class="ready"><b>BEFORE YOU START</b><span>Non-padded, non-wired bra on</span><span>Tape in hand</span><span>Mirror in front</span></div>
+
+ <div class="feat">
+  <div class="eb">TODAY'S READ</div>
+  <div class="img"><img src="r/feat-dff6b35b58.jpg" alt="Bra cups diagram from the Zivame blog"></div>
+  <h2>5 Things To Keep In Mind When Measuring Your Bra Size</h2>
+  <div class="by">By Heidi Thomas · Zivame Blog</div>
+  <div class="unroll">
+   <div class="vt"><i class="mn" style="top:24px"></i><i class="mn" style="top:36px"></i><i class="mj" style="top:48px"></i><i class="mn" style="top:60px"></i><i class="mn" style="top:72px"></i><i class="mn" style="top:84px"></i><i class="mj" style="top:96px"></i><i class="mn" style="top:108px"></i><i class="mn" style="top:120px"></i><i class="mn" style="top:132px"></i><i class="mj" style="top:144px"></i><i class="mn" style="top:156px"></i><i class="mn" style="top:168px"></i><i class="mn" style="top:180px"></i><i class="mj" style="top:192px"></i><i class="mn" style="top:204px"></i><i class="mn" style="top:216px"></i><i class="mn" style="top:228px"></i><i class="mj" style="top:240px"></i><i class="mn" style="top:252px"></i><i class="mn" style="top:264px"></i><i class="mn" style="top:276px"></i><i class="mj" style="top:288px"></i><i class="mn" style="top:300px"></i><i class="mn" style="top:312px"></i><i class="mn" style="top:324px"></i><i class="mj" style="top:336px"></i><i class="mn" style="top:348px"></i><i class="mn" style="top:360px"></i><i class="mn" style="top:372px"></i><i class="mj" style="top:384px"></i><i class="mn" style="top:396px"></i><i class="mn" style="top:408px"></i><i class="mn" style="top:420px"></i><i class="mj" style="top:432px"></i><i class="mn" style="top:444px"></i><i class="mn" style="top:456px"></i><i class="mn" style="top:468px"></i><i class="mj" style="top:480px"></i><i class="mn" style="top:492px"></i><i class="mn" style="top:504px"></i><i class="mn" style="top:516px"></i><i class="mj" style="top:528px"></i><i class="mn" style="top:540px"></i><i class="mn" style="top:552px"></i><i class="mn" style="top:564px"></i><i class="mj" style="top:576px"></i><i class="mn" style="top:588px"></i></div>
+   <div class="tip"><span class="n">1</span><b>Wear a comfy non-padded bra</b><span>It keeps your breast tissue lifted rather than sagging, so the tape reads true.</span></div>
+   <div class="tip"><span class="n">2</span><b>Find a good measuring tape</b><span>Accurate markings matter. Measure right under your bust and round up: that's your band.</span></div>
+   <div class="tip"><span class="n">3</span><b>Do the breathing test</b><span>Not too tight, not too loose. Pick the band you can breathe and move in.</span></div>
+   <div class="tip"><span class="n">4</span><b>Keep it level at the fullest point</b><span>Snug and straight across your bust, so you avoid gaps or bulges later.</span></div>
+   <div class="tip"><span class="n">5</span><b>Expect sizes to shift with style</b><span>Push-up, balconette, minimiser, sports: if you're usually a C, you may need a B in a padded style.</span></div>
+  </div>
+  <div class="cta">Read the full guide →</div>
+ </div>
+
+ <div class="fit">
+  <div class="eb">NOT A FAN OF MATHS?</div>
+  <h3>Let Fitcode measure you.</h3>
+  <p>There is no average bra size or style. Zivame Fitcode finds your breast profile and your size, and it's made especially for Indian body types.</p>
+  <div class="big"><b>11</b><span>BREAST PROFILES<br>IT KNOWS</span></div>
+  <div class="tipc"><b>One side bigger than the other?</b> Quite common. Use the measurement of your larger cup.</div>
+  <div class="pill">Find Your Fit →</div>
+ </div>
+
+ <div class="more">
+  <div class="eb">ALSO ON THE BLOG</div>
+  <div class="cards">
+   <div class="card"><img src="r/m_bralette-482706b40e.jpg" alt=""><div class="k">FASHION</div><b>How to Style Bralette as Outerwear for the Festive Season</b><span>Tanya Agarwal · Aug 7, 2025</span></div>
+   <div class="card"><img src="r/m_pickle-5b519ec816.jpg" alt=""><div class="k">FASHION · FITNESS</div><b>Is Pickleball the New Social Club? Here's How to Dress for the Scene</b><span>Ria Bothra · Sep 1, 2025</span></div>
+  </div>
+ </div>
+
+ <div class="foot">
+  <img src="r/logo2019-51b085ae48.png" alt="zivame">
+  <div class="l"><span>Bra Size Calculator</span><span>Discreet Packaging</span><span>Returns &amp; Exchange</span><span>Store Locator</span></div>
+  <div class="f2">Reliance Retail Limited · Court House, Lokmanya Tilak Marg, Mumbai<br>You're receiving this because you subscribed at zivame.com · Unsubscribe</div>
+ </div>
+</div></body></html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>They called it Bewakoof – Bewakoof (concept)</title>
+<style>
+@font-face{font-family:'Montserrat';src:url(r/montserrat-071f7ef857.woff2) format('woff2');font-weight:100 900;font-style:normal}
+@font-face{font-family:'Montserrat';src:url(r/montserrat-italic-b57f6aa601.woff2) format('woff2');font-weight:100 900;font-style:italic}
+:root{--y:#fdd835;--y2:#ffd232;--ink:#363537;--ink2:#292d35;--g1:#f1f2f4;--g2:#e5e7eb;--g3:#8f98a9;--green:#278c03}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Montserrat',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:var(--y);display:flex;align-items:center;justify-content:center}
+.inbox .av img{width:32px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+.sec{position:relative;width:600px}
+.sec>*{position:absolute}
+
+/* hero */
+.hero{height:760px;background:var(--y)}
+.hero .logo{left:40px;top:34px;width:150px;height:auto}
+.hero .tm{right:40px;top:34px;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.hero .k{left:40px;top:104px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+.hero h1{left:38px;top:126px;width:520px;font-weight:900;font-size:56px;line-height:56px;letter-spacing:-.03em;color:#000}
+.card{left:46px;top:292px;width:508px;background:#fff;border-radius:6px;padding:30px 32px 28px;transform:rotate(-1.6deg);box-shadow:0 18px 30px rgba(41,45,53,.22)}
+.card .hw{display:flex;align-items:baseline;gap:12px}
+.card .hw b{font-size:40px;font-weight:800;letter-spacing:-.02em;color:#000}
+.card .hw i{font-style:italic;font-weight:500;font-size:16px;color:var(--g3)}
+.card .pos{margin-top:4px;font-style:italic;font-weight:600;font-size:14px;color:var(--ink)}
+.sense{display:flex;gap:12px;margin-top:16px}
+.sense .n{flex:none;width:24px;height:24px;border-radius:50%;background:#000;color:#fff;font-size:12px;font-weight:700;text-align:center;line-height:24px;margin-top:2px}
+.sense p{font-size:19px;line-height:27px;font-weight:500;color:#000}
+.sense .old{position:relative;color:var(--g3);font-weight:500}
+.sense .old:after{content:"";position:absolute;left:-3px;right:-5px;top:14px;height:3px;background:#000;border-radius:2px;transform:rotate(-2deg)}
+.sense .new mark{background:var(--y);padding:0 4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.card .src{margin-top:20px;padding-top:14px;border-top:1px dashed var(--g2);font-size:13px;line-height:20px;font-style:italic;font-weight:500;color:var(--ink)}
+.hero .after{left:40px;top:654px;width:520px;font-size:15px;line-height:23px;font-weight:500;color:var(--ink2)}
+.hero .after b{font-weight:800;color:#000}
+
+/* dictionary page */
+.page{height:1350px;background:#fff}
+.page .guide{left:40px;top:34px;width:520px;display:flex;justify-content:space-between;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);padding-bottom:10px;border-bottom:2px solid #000}
+.tabs{right:0;top:120px;width:22px}
+.tabs span{display:block;height:34px;margin-bottom:3px;background:var(--g1);border-radius:6px 0 0 6px;font-size:11px;font-weight:700;color:var(--g3);text-align:center;line-height:34px}
+.tabs span.on{background:var(--y);color:#000;width:30px;margin-left:-8px}
+.page .intro{left:40px;top:72px;width:500px;font-size:15px;line-height:23px;font-weight:500}
+.page .intro b{font-weight:800}
+.en{width:250px}
+.en .ph{width:250px;height:312px;background-size:cover;background-position:center;border-radius:4px;position:relative}
+.en .ph .fig{position:absolute;left:10px;top:10px;background:#fff;border-radius:3px;padding:3px 7px;font-size:10px;font-weight:700;letter-spacing:.1em;color:#000}
+.en .hw{margin-top:14px;display:flex;align-items:baseline;gap:8px}
+.en .hw b{font-size:22px;font-weight:800;letter-spacing:-.01em;color:#000}
+.en .hw i{font-style:italic;font-size:12px;font-weight:600;color:var(--g3)}
+.en .def{margin-top:6px;font-size:14px;line-height:21px;font-weight:500;color:#000}
+.en .wear{margin-top:10px;font-size:12px;line-height:18px;font-weight:500;color:var(--ink);border-left:3px solid var(--y);padding-left:10px}
+.en .wear .p{display:block;margin-top:2px;font-size:13px}
+.en .wear .p b{font-weight:800;color:#000}.en .wear .p s{color:var(--g3);margin:0 4px}.en .wear .p em{font-style:normal;font-weight:700;color:var(--green)}
+.e1{left:40px;top:150px}.e2{left:310px;top:210px}.e3{left:40px;top:740px}.e4{left:310px;top:800px}
+
+/* close */
+.close{height:400px;background:var(--y)}
+.close .nums{left:40px;top:44px;width:520px;display:flex;justify-content:space-between}
+.close .nums div{width:168px}
+.close .nums b{display:block;white-space:nowrap;font-size:26px;line-height:30px;font-weight:900;letter-spacing:-.02em;color:#000}
+.close .nums span{font-size:12px;line-height:17px;font-weight:600;color:var(--ink2)}
+.close h2{left:40px;top:134px;width:520px;font-size:30px;line-height:34px;font-weight:900;letter-spacing:-.02em;color:#000}
+.close .offer{left:40px;top:222px;width:300px;font-size:14px;line-height:21px;font-weight:500;color:var(--ink2)}
+.close .offer b{font-weight:800;color:#000}
+.close .cta{left:360px;top:220px;width:200px;height:56px;background:#000;color:var(--y);border-radius:6px;text-align:center;line-height:56px;font-size:13px;font-weight:800;letter-spacing:.06em}
+.close .fine{left:40px;top:322px;width:520px;display:flex;gap:18px;font-size:12px;font-weight:600;color:var(--ink2)}
+.close .fine span:before{content:"✓ ";font-weight:800;color:#000}
+
+.foot{background:#fff;text-align:center;padding:30px 40px 28px;font-size:12px;line-height:19px;color:#6b6b6b;font-weight:500}
+.foot img{width:130px;height:auto;display:block;margin:0 auto 12px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="sec hero">
+  <img class="logo" src="r/logo-14d85fd68d.svg" alt="Bewakoof">
+  <div class="tm">Our story</div>
+  <div class="k">It starts with the name</div>
+  <h1>They called it Bewakoof.</h1>
+  <div class="card">
+   <div class="hw"><b>be·wa·koof</b><i>/bay·vuh·koof/</i></div>
+   <div class="pos">adjective &amp; noun</div>
+   <div class="sense"><span class="n">1</span><p><span class="old">stupid; foolish.</span></p></div>
+   <div class="sense"><span class="n">2</span><p class="new"><mark>anything different, or anything that's done differently.</mark></p></div>
+   <div class="src">"Society perceives Bewakoof as stupid. But what does society call Bewakoof? Often, it's anything different or anything that's done differently."</div>
+  </div>
+  <p class="after">Often, the people who did the right thing, without caring what society thinks, got called Bewakoof. <b>They're the ones who changed the world.</b> So in 2012, we took the name.</p>
+ </div>
+
+ <div class="sec page">
+  <div class="guide"><span>Bewakoof®</span><span>page 2012</span><span>Bewakoofi</span></div>
+  <div class="tabs"><span>A</span><span class="on">B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span></div>
+  <p class="intro">The spirit Bewakoof® was founded on, <b>in four entries</b>, and something to wear for each.</p>
+
+  <div class="en e1"><div class="ph" style="background-image:url(r/offline-c68e6dfc1a.jpg)"><span class="fig">FIG. 1</span></div>
+   <div class="hw"><b>dif·fer·ent·ly</b><i>adv.</i></div>
+   <div class="def">Looking at things differently. The spirit we were founded on.</div>
+   <div class="wear">Wear it: Orange Offline Typography Oversized Hoodie<span class="p"><b>₹1,299</b><s>₹2,599</s><em>50% OFF</em></span></div></div>
+
+  <div class="en e2"><div class="ph" style="background-image:url(r/change-683eb1a339.jpg)"><span class="fig">FIG. 2</span></div>
+   <div class="hw"><b>try</b><i>verb</i></div>
+   <div class="def">Trying new things even when success is not guaranteed.</div>
+   <div class="wear">Wear it: Green Things Change Typography Relaxed Fit Hoodie<span class="p"><b>₹1,599</b><s>₹1,799</s><em>11% OFF</em></span></div></div>
+
+  <div class="en e3"><div class="ph" style="background-image:url(r/peace-c303f852d0.jpg)"><span class="fig">FIG. 3</span></div>
+   <div class="hw"><b>peace out</b><i>phrase</i></div>
+   <div class="def">Not stepping on others to get ahead.</div>
+   <div class="wear">Wear it: Blue Peace Out Astronaut Graphic Printed Oversized T-shirt<span class="p"><b>₹699</b><s>₹1,299</s><em>46% OFF</em></span></div></div>
+
+  <div class="en e4"><div class="ph" style="background-image:url(r/better-86bfec1061.jpg)"><span class="fig">FIG. 4</span></div>
+   <div class="hw"><b>bet·ter</b><i>adj.</i></div>
+   <div class="def">Thinking about the benefit of others just as you'd think about your own.</div>
+   <div class="wear">Wear it: White Better &amp; Better Graphic Printed Oversized T-shirt<span class="p"><b>₹699</b><s>₹1,299</s><em>46% OFF</em></span></div></div>
+ </div>
+
+ <div class="sec close">
+  <div class="nums"><div><b>2 Crores+</b><span>customers bought</span></div><div><b>10 Crores+</b><span>products sold</span></div><div><b>Since 2012</b><span>Imagined in India, Made in India</span></div></div>
+  <h2>Be a little Bewakoof. It's worked out pretty well so far.</h2>
+  <p class="offer">The two tees above are <b>Buy 2 for ₹1,199</b>, applied automatically in your bag.</p>
+  <div class="cta">SHOP BEWAKOOF →</div>
+  <div class="fine"><span>Free shipping above ₹999</span><span>15-day returns</span><span>Cash on delivery</span></div>
+ </div>
+
+ <div class="foot"><img src="r/logo-14d85fd68d.svg" alt="Bewakoof">Bewakoof Brands Pvt. Ltd. · Unsubscribe</div>
+</div></body></html>

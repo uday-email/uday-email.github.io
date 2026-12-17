@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Your shirt doesn't exist yet – Bombay Shirt Company (concept)</title>
+<style>
+@font-face{font-family:'AF Neue Berlin';src:url(r/afnb-400-7fdfa1909b.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'AF Neue Berlin';src:url(r/afnb-500-d012fb4305.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Caveat';src:url(r/caveat-18bea30720.woff2) format('woff2');font-weight:400 700}
+:root{--ink:#151515;--grey:#5b5b5b;--line:#d9d9d9;--paper:#f2ece3;--stone:#f0efeb;--off:#f7f7f7;--brass:#b8862f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'AF Neue Berlin',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#151515;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'AF Neue Berlin';font-weight:500;font-size:12px;letter-spacing:.5px}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+.head{height:62px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);position:relative}
+.head img{height:18px;width:auto;display:block}
+.head span{position:absolute;right:28px;font-size:11px;color:var(--grey);letter-spacing:.4px}
+
+.hero{background:var(--ink);color:#fff}
+.hero .tx{padding:40px 40px 30px}
+.hero .eb{font-size:11px;letter-spacing:2.2px;color:rgba(255,255,255,.55);font-weight:500}
+.hero h1{margin-top:14px;font-size:34px;line-height:40px;font-weight:400;letter-spacing:-.6px}
+.hero h1 i{font-style:normal;font-family:'Caveat';font-size:42px;color:#e8c98c;letter-spacing:0}
+.hero p{margin-top:14px;font-size:15px;line-height:24px;color:rgba(255,255,255,.72);width:470px}
+.hero img{display:block;width:600px;height:300px;object-fit:cover}
+
+.ticket{background:var(--paper);padding:44px 40px 46px;position:relative}
+.ticket .cap{font-size:11px;letter-spacing:2.2px;color:var(--grey);font-weight:500;text-align:center}
+.tagw{position:relative;width:360px;height:500px;margin:92px auto 0}
+.tagw .str{position:absolute;left:150px;top:-66px;width:80px;height:80px}
+.tagw .tg{position:absolute;left:0;top:0;width:360px;height:500px}
+.tagw .bsc{position:absolute;left:0;width:360px;top:92px;text-align:center}
+.tagw .bsc img{height:12px;width:auto;display:inline-block}
+.tagw .no{position:absolute;left:0;width:360px;top:112px;text-align:center;font-size:10px;letter-spacing:2px;color:var(--grey)}
+.fl{position:absolute;left:28px;width:304px;border-bottom:1px solid #d9cfbf;height:52px}
+.fl b{position:absolute;left:0;top:6px;font-size:9.5px;letter-spacing:1.8px;font-weight:500;color:#8b8172}
+.fl i{position:absolute;left:0;bottom:4px;font-style:normal;font-family:'Caveat';font-size:25px;line-height:28px;color:#24324f}
+.f1{top:150px}.f2{top:206px}.f3{top:262px}.f4{top:318px}
+.f1 i{font-size:23px}
+.tagw .sw{position:absolute;right:-50px;top:52px;width:112px;height:112px;transform:rotate(8deg)}
+.tagw .pin{position:absolute;right:26px;top:46px;width:32px;height:32px;transform:rotate(8deg)}
+.tagw .stamp{position:absolute;left:30px;top:392px;width:136px;padding:9px 0 7px;border:2px solid #a23a2e;border-radius:4px;color:#a23a2e;text-align:center;transform:rotate(-6deg);font-size:12px;letter-spacing:2px;font-weight:500}
+.tagw .stamp small{display:block;font-size:8.5px;letter-spacing:1.2px;margin-top:2px}
+.tagw .sig{position:absolute;right:30px;top:398px;font-family:'Caveat';font-size:26px;color:#24324f;text-align:right;line-height:24px}
+.tagw .sig small{display:block;font-family:'AF Neue Berlin';font-size:9.5px;letter-spacing:1.6px;color:#8b8172}
+
+.track{padding:44px 40px 40px}
+.track h2{font-size:24px;line-height:30px;font-weight:400;letter-spacing:-.3px}
+.track h2 i{font-style:normal;font-family:'Caveat';font-size:30px}
+.rail{position:relative;height:120px;margin-top:22px}
+.rail .th{position:absolute;left:14px;right:14px;top:36px;border-top:2px dashed #b7b0a5}
+.rail .done{position:absolute;left:14px;width:128px;top:36px;border-top:2px solid var(--ink)}
+.stop{position:absolute;top:28px;width:104px;text-align:center;margin-left:-52px}
+.stop .d{width:18px;height:18px;border-radius:50%;margin:0 auto;background:#fff;border:2px solid #b7b0a5}
+.stop.ok .d{background:var(--ink);border-color:var(--ink)}
+.stop.now .d{background:var(--brass);border-color:var(--brass);box-shadow:0 0 0 5px rgba(184,134,47,.2)}
+.stop b{display:block;margin-top:12px;font-size:12.5px;line-height:16px;font-weight:500}
+.stop span{display:block;margin-top:2px;font-size:11px;color:var(--grey)}
+.stop.later b{color:#8d877e;font-weight:400}
+.rail .needle{position:absolute;left:118px;top:-14px;width:46px;height:46px}
+.track .note{margin-top:6px;padding:14px 16px;background:var(--off);font-size:13px;line-height:20px;color:#333}
+.track .note b{font-weight:500;color:var(--ink)}
+
+.prom{background:var(--stone);padding:42px 40px 40px}
+.prom .cap{font-size:11px;letter-spacing:2.2px;color:var(--grey);font-weight:500}
+.pr{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid #dcd8cf}
+.pr:last-child{border-bottom:0;padding-bottom:0}
+.pr .n{flex:none;width:34px;font-family:'Caveat';font-size:30px;line-height:30px;color:var(--brass)}
+.pr b{display:block;font-size:19px;line-height:25px;font-weight:500;letter-spacing:-.2px}
+.pr span{display:block;margin-top:5px;font-size:13.5px;line-height:21px;color:#444}
+.pr img{flex:none;width:150px;height:100px;object-fit:cover;border-radius:3px}
+
+.next{background:var(--ink);color:#fff;padding:44px 40px 44px}
+.next .cap{font-size:11px;letter-spacing:2.2px;color:rgba(255,255,255,.55);font-weight:500}
+.next h3{margin-top:12px;font-size:28px;line-height:34px;font-weight:400;letter-spacing:-.4px}
+.next h3 i{font-style:normal;font-family:'Caveat';font-size:36px;color:#e8c98c}
+.sws{display:flex;gap:16px;margin-top:26px}
+.s{width:162px}
+.s img{display:block;width:162px;height:162px}
+.s.r1 img{transform:rotate(-3deg)}.s.r2 img{transform:rotate(2deg)}.s.r3 img{transform:rotate(-1.5deg)}
+.s b{display:block;margin-top:14px;font-size:13px;line-height:18px;font-weight:500}
+.s span{display:block;margin-top:4px;font-size:12px;color:rgba(255,255,255,.6)}
+.next .cta{margin-top:30px;width:250px;height:48px;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;letter-spacing:.6px}
+
+.foot{background:#000;color:#fff;text-align:center;padding:32px 40px 28px;border-top:1px solid #262626}
+.foot img{height:16px;width:auto;display:block;margin:0 auto}
+.foot .w{margin-top:12px;font-family:'Caveat';font-size:26px;color:#e8c98c}
+.foot .l{margin-top:12px;font-size:11.5px;line-height:18px;color:rgba(255,255,255,.65)}
+.foot .f2{margin-top:16px;padding-top:14px;border-top:1px solid #262626;font-size:10.5px;line-height:16px;color:#7d7d7d}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="head"><img src="r/logo_k-54567cc887.svg" alt="Bombay Shirt Company"><span>Order #BSC-48213</span></div>
+
+ <div class="hero">
+  <div class="tx">
+   <div class="eb">ORDER RECEIVED · CUSTOM MADE</div>
+   <h1>Right now, your shirt is a length of fabric and <i>a page of your numbers.</i></h1>
+   <p>Give us about 7 days. It's being cut to your measurements, not to a size on a chart. Here's how it gets from here to your door.</p>
+  </div>
+  <img src="r/hands-80160ceb47.jpg" alt="A tailor at work">
+ </div>
+
+ <div class="ticket">
+  <div class="cap">THE TICKET YOUR SHIRT TRAVELS WITH</div>
+  <div class="tagw">
+   <img class="str" src="r/string-61776fa44b.svg" alt="">
+   <img class="tg" src="r/tag-699d3e0ba1.svg" alt="">
+   <div class="bsc"><img src="r/logo_k-54567cc887.svg" alt="BSC"></div>
+   <div class="no">CUSTOM ORDER · NO. 48213</div>
+   <div class="fl f1"><b>FABRIC</b><i>Giza Cotton Houndstooth, Navy</i></div>
+   <div class="fl f2"><b>CUT TO</b><i>Your measurements, nobody else's</i></div>
+   <div class="fl f3"><b>COLLAR · CUFF · PLACKET · POCKET</b><i>Exactly as you picked them</i></div>
+   <div class="fl f4"><b>READY TO SHIP</b><i>In about 7 days</i></div>
+   <img class="sw" src="r/sw_navy-afedfbf875.png" alt="Navy houndstooth swatch">
+   <img class="pin" src="r/pin-9e52a3a6dc.svg" alt="">
+   <div class="stamp">MADE TO MEASURE<small>OR WE REMAKE IT</small></div>
+   <div class="sig">Your tailor<small>BOMBAY SHIRT CO.</small></div>
+  </div>
+ </div>
+
+ <div class="track">
+  <h2>Where your shirt is <i>right now</i></h2>
+  <div class="rail">
+   <div class="th"></div><div class="done"></div>
+   <img class="needle" src="r/needle-aac4f3acf4.svg" alt="">
+   <div class="stop ok" style="left:14px;margin-left:-9px;text-align:left;width:90px"><div class="d" style="margin:0"></div><b>Order in</b><span>Today</span></div>
+   <div class="stop now" style="left:142px"><div class="d"></div><b>Cutting</b><span>To your numbers</span></div>
+   <div class="stop later" style="left:260px"><div class="d"></div><b>Stitching</b><span>Up next</span></div>
+   <div class="stop later" style="left:378px"><div class="d"></div><b>Pressed &amp; packed</b><span>&nbsp;</span></div>
+   <div class="stop later" style="left:506px;margin-left:-90px;text-align:right;width:104px"><div class="d" style="margin:0 0 0 auto"></div><b>Shipped</b><span>~7 days</span></div>
+  </div>
+  <div class="note"><b>We'll email and SMS you the moment it ships.</b> You can check on it anytime from your profile on the site or in the BSC app. Ordered 4 or more? Your first shirt comes ahead as a trial fit, and we make the rest once you're happy.</div>
+ </div>
+
+ <div class="prom">
+  <div class="cap">WHAT HAPPENS AFTER IT ARRIVES</div>
+  <div class="pr"><div class="n">1</div><div><b>Made to measure. Or we remake it.</b><span>Every shirt is cut to your measurements. If it doesn't fit, we remake it.</span></div></div>
+  <div class="pr"><div class="n">2</div><div><b>30 days of free alterations.</b><span>Not quite right? Bring it to any of our 30+ stores, or book a free home pickup within 30 days of delivery.</span></div></div>
+  <div class="pr"><div class="n">3</div><div><b>Measured once, saved for next time.</b><span>Your measurements stay on file, so your next shirt takes a few taps, not another fitting.</span></div><img src="r/notebook-fd4dfda8a6.jpg" alt=""></div>
+ </div>
+
+ <div class="next">
+  <div class="cap">SHIRT NO. 2</div>
+  <h3>Your numbers are already on file. <i>Pick a fabric.</i></h3>
+  <div class="sws">
+   <div class="s r1"><img src="r/sw_oxford-eab807ae03.png" alt="Washed Oxford White"><b>Washed Oxford, White</b><span>₹2,590 · ★ 5.0</span></div>
+   <div class="s r2"><img src="r/sw_bamboo-0c4f65c9a5.png" alt="Wrinkle-free Bamboo-Blend Twill Dark Blue"><b>Wrinkle-free Bamboo-Blend Twill, Dark Blue</b><span>₹4,990 · ★ 5.0</span></div>
+   <div class="s r3"><img src="r/sw_herring-2b219d0651.png" alt="Giza Cotton Herringbone White"><b>Giza Cotton Herringbone, White</b><span>₹3,990 · ★ 4.7</span></div>
+  </div>
+  <div class="cta">PICK SHIRT NO. 2 →</div>
+ </div>
+
+ <div class="foot">
+  <img src="r/logo_w-ddf07b7114.svg" alt="Bombay Shirt Company">
+  <div class="w">Wear your confidence.</div>
+  <div class="l">30+ stores across 11 cities · 4.7 on Google from 2k+ ratings<br>Free shipping in India on orders of ₹3,000 and above</div>
+  <div class="f2">Questions about this order? Reply here or write to support@bombayshirts.com<br>© Bombay Shirt Company · Privacy · Unsubscribe</div>
+ </div>
+</div></body></html>

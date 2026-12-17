@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Same tees. Two receipts. – The Souled Store (concept)</title>
+<style>
+@font-face{font-family:'Source Sans 3';src:url(r/ss3-81e3aa90bf.woff2) format('woff2');font-weight:200 900;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF}
+@font-face{font-family:'Source Sans 3';src:url(r/ss3ext-1de9fc2f7d.woff2) format('woff2');font-weight:200 900;unicode-range:U+0100-024F,U+20A0-20CF}
+@font-face{font-family:'Montserrat';src:url(r/montserrat-b6711decba.woff2) format('woff2');font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Montserrat';src:url(r/montext-c33f88bf77.woff2) format('woff2');font-weight:100 900;unicode-range:U+0100-024F,U+20A0-20CF}
+:root{--ink:#161b24;--navy:#282c3f;--red:#ed2d2f;--coral:#e76a52;--teal:#117a7a;--grey:#58595b;--mist:#eceeef;--blush:#ffebe7;--lav:#b4a8d8;--lav2:#e0d8f8;--night:#181818}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Source Sans 3',Arial,sans-serif;color:var(--navy);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#fff;border:1px solid #eee;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inbox .av img{width:36px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;position:relative;overflow:hidden;background:var(--mist)}
+.sec{position:relative;width:600px}
+.sec>*{position:absolute}
+.ph{font-family:'Montserrat',Arial,sans-serif;font-weight:900;letter-spacing:-.02em}
+.mt{font-family:'Montserrat',Arial,sans-serif}
+.k{font-family:'Montserrat';font-weight:700;font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+
+/* 1 · the door */
+.door{height:1010px;background:linear-gradient(180deg,var(--night) 0,var(--night) 640px,var(--mist) 640px)}
+.door .city{left:0;top:0;width:600px;height:643px;background:url(r/city-66996f7f16.jpg) center top/600px auto no-repeat;opacity:.7}
+.door .fade{left:0;top:420px;width:600px;height:222px;background:linear-gradient(180deg,rgba(24,24,24,0),var(--night) 92%)}
+.door .logo{left:30px;top:24px;width:118px;height:auto}
+.door .tag{right:34px;top:44px;display:flex;align-items:center;gap:8px;color:var(--lav2)}
+.door .tag img{width:22px;height:22px}
+.door .kick{left:40px;top:150px;color:var(--coral)}
+.door h1{left:37px;top:172px;width:540px;font-size:60px;line-height:62px;background:linear-gradient(180deg,#e9e3fb 0%,var(--lav) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.door .sub{left:40px;top:316px;width:470px;font-size:18px;line-height:28px;color:#f2f2f2;font-weight:400}
+.door .sub b{font-weight:700;color:#fff}
+.door .rope{left:0;top:418px;width:600px;height:240px}
+.door .rl{left:40px;top:396px;color:var(--lav2);font-size:10px}
+
+.rcpt{background:#fff;width:244px;box-shadow:0 18px 30px rgba(22,27,36,.28)}
+.rcpt .zz{display:block;width:100%;height:10px}
+.rcpt .in{padding:14px 18px 10px;font-family:'Source Sans 3';color:var(--ink)}
+.rcpt .hd{text-align:center;padding-bottom:10px;border-bottom:1.5px dashed #a7a9ac}
+.rcpt .hd img{width:58px;height:auto;display:block;margin:0 auto 6px}
+.rcpt .hd .t{font-family:'Montserrat';font-weight:800;font-size:11px;letter-spacing:.18em}
+.rcpt .hd .o{font-size:12px;color:var(--grey);margin-top:2px}
+.rcpt .ln{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;line-height:19px;padding:7px 0 0}
+.rcpt .ln span:first-child{max-width:150px}
+.rcpt .ln s{color:#a7a9ac;font-size:12px;margin-right:5px}
+.rcpt .ln.m{color:var(--teal);font-weight:600}
+.rcpt .tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px;padding-top:10px;border-top:1.5px dashed #a7a9ac;font-family:'Montserrat';font-weight:800;font-size:15px;letter-spacing:.06em}
+.rcpt .tot b{font-size:24px;letter-spacing:0}
+.rcpt .ft{text-align:center;font-size:12px;color:var(--grey);margin-top:12px;font-style:italic}
+.r1{left:46px;top:556px;transform:rotate(-4deg);transform-origin:50% 0}
+.r2{left:316px;top:556px;transform:rotate(3deg);transform-origin:50% 0;width:250px}
+.clip{width:30px;height:38px;border-radius:5px;background:var(--coral);box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.c1{left:154px;top:528px;transform:rotate(-4deg)}
+.c2{left:428px;top:528px;transform:rotate(3deg)}
+.stamp{left:318px;top:906px;transform:rotate(-12deg);border:3px solid var(--teal);border-radius:8px;padding:5px 12px 6px;color:var(--teal);text-align:center;opacity:.9;background:rgba(255,255,255,.55)}
+.stamp .ph{font-size:28px;line-height:32px;display:block;letter-spacing:-.01em}
+.stamp .k{font-size:9px;letter-spacing:.2em;color:var(--teal)}
+.stamp:after{content:"";position:absolute;inset:3px;border:1px solid var(--teal);border-radius:5px}
+
+/* 2 · the maths */
+.maths{height:240px}
+.maths h2{left:40px;top:0;width:520px;font-family:'Montserrat';font-weight:800;font-size:31px;line-height:38px;color:var(--ink);letter-spacing:-.01em}
+.maths h2 em{font-style:normal;color:var(--red)}
+.maths .dot{left:42px;top:94px;width:180px;height:2px;background:var(--navy)}
+.maths .dot:before{content:"";position:absolute;left:-2px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--navy)}
+.maths p{left:40px;top:116px;width:500px;font-size:17px;line-height:27px;color:var(--navy)}
+
+/* 3 · the tees */
+.tees{height:560px;background:#fff}
+.tees .k{left:40px;top:44px;color:var(--coral)}
+.tees h3{left:40px;top:64px;font-family:'Montserrat';font-weight:800;font-size:22px;line-height:28px;color:var(--ink)}
+.tee{width:166px}
+.tee .img{width:166px;height:208px;background-size:cover;background-position:center;border-radius:4px}
+.tee .nm{width:96px;margin-top:12px;font-size:15px;line-height:20px;font-weight:600;color:var(--ink)}
+.tee .nm span{display:block;font-weight:400;font-size:13px;color:var(--grey)}
+.t1{left:30px;top:130px}.t2{left:217px;top:182px}.t3{left:404px;top:150px}
+.ptag{width:92px;padding:16px 8px 9px;background:var(--blush);border-radius:6px 6px 6px 6px;text-align:center;box-shadow:0 6px 12px rgba(22,27,36,.14);transform-origin:50% 0}
+.ptag:before{content:"";position:absolute;left:41px;top:6px;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:inset 0 1px 2px rgba(0,0,0,.25)}
+.ptag s{display:block;font-size:13px;line-height:15px;color:var(--grey)}
+.ptag b{display:block;font-family:'Montserrat';font-weight:800;font-size:22px;line-height:26px;color:var(--red)}
+.ptag i{display:block;font-style:normal;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);font-weight:700}
+.g1{left:116px;top:262px;transform:rotate(7deg)}.g2{left:302px;top:316px;transform:rotate(-6deg)}.g3{left:490px;top:284px;transform:rotate(5deg)}
+.tees .str{left:0;top:0;width:600px;height:610px}
+.tees .more{left:40px;top:492px;font-size:15px;color:var(--navy)}
+.tees .more a{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+/* 4 · the card */
+.perks{height:700px;background:var(--mist)}
+.perks .k{left:0;right:0;top:48px;text-align:center;color:var(--coral)}
+.perks h3{left:0;right:0;top:68px;text-align:center;font-family:'Montserrat';font-weight:800;font-size:22px;line-height:28px;color:var(--ink)}
+.card{left:160px;top:300px;width:280px;height:176px;border-radius:14px;background:var(--night) url(r/city-66996f7f16.jpg) center 30%/340px auto;box-shadow:0 20px 34px rgba(22,27,36,.35);overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(24,24,24,.35),rgba(24,24,24,.85))}
+.card>*{position:absolute}
+.card .cg{left:16px;top:12px;width:74px;height:auto}
+.card .cr{right:18px;top:18px;width:26px;height:26px}
+.card .ph{left:18px;bottom:38px;font-size:38px;line-height:38px;background:linear-gradient(180deg,#efeafd,var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent}
+.card .v{left:20px;bottom:18px;font-family:'Montserrat';font-weight:700;font-size:8.5px;white-space:nowrap;letter-spacing:.2em;color:var(--lav2)}
+.pk{width:176px}
+.pk img{width:62px;height:62px;display:block}
+.pk h4{margin-top:8px;font-family:'Source Sans 3';font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.pk .dl{position:relative;height:2px;background:var(--navy);margin:7px 0 8px 4px;width:150px}
+.pk .dl:before{content:"";position:absolute;left:-4px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--navy)}
+.pk p{font-size:14px;line-height:20px;color:var(--navy);letter-spacing:.01em}
+.p1{left:40px;top:118px}.p2{left:384px;top:118px}.p3{left:40px;top:510px}.p4{left:384px;top:510px}
+.perks .lines{left:0;top:0;width:600px;height:700px}
+
+/* 5 · the passes */
+.pass{height:520px;background:#fff}
+.pass .k{left:40px;top:52px;color:var(--coral)}
+.pass h3{left:40px;top:72px;font-family:'Montserrat';font-weight:800;font-size:26px;line-height:32px;color:var(--ink)}
+.tk{background:#fff;border:1.5px solid #cfd1d4;border-radius:10px;box-shadow:0 8px 18px rgba(22,27,36,.10)}
+.tk1{left:40px;top:180px;width:190px;height:222px;transform:rotate(-3deg);background:#f5f5f5}
+.tk1 .in{position:absolute;inset:0;text-align:center;padding-top:34px}
+.tk .mo{font-family:'Source Sans 3';font-weight:700;font-size:22px;color:var(--ink)}
+.tk .pm{font-size:15px;font-weight:600;color:var(--ink);margin-top:6px}
+.tk .pr{font-family:'Montserrat';font-weight:800;font-size:34px;color:var(--ink);margin-top:22px}
+.tk .sv{font-style:italic;font-weight:700;font-size:13px;color:var(--teal);margin-top:2px}
+.tk2{left:214px;top:150px;width:346px;height:262px;transform:rotate(2deg);border-color:var(--coral);overflow:hidden}
+.tk2 .band{position:absolute;left:0;top:0;width:258px;height:34px;background:var(--coral);color:#fff;text-align:center;font-family:'Source Sans 3';font-weight:700;font-size:13px;letter-spacing:.06em;line-height:34px}
+.tk2 .in{position:absolute;left:0;top:34px;width:258px;text-align:center;padding-top:22px}
+.tk2 .stub{position:absolute;right:0;top:0;width:88px;height:262px;background:linear-gradient(180deg,#ef8a72,var(--coral));border-left:2px dashed #fff}
+.tk2 .stub span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(90deg);white-space:nowrap;color:#fff;font-family:'Source Sans 3';font-weight:700;font-size:15px;letter-spacing:.14em}
+.tk2 .notch{position:absolute;width:22px;height:22px;border-radius:50%;background:#fff;border:1.5px solid var(--coral)}
+.tk2 .n1{right:77px;top:-12px}.tk2 .n2{right:77px;bottom:-12px}
+.pass .tear{left:420px;top:440px;width:150px;font-size:13px;line-height:18px;color:var(--grey);font-style:italic;text-align:right}
+
+/* 6 · the word */
+.word{height:250px;background:var(--mist)}
+.word q{left:60px;top:54px;width:480px;font-family:'Source Sans 3';font-style:italic;font-weight:400;font-size:21px;line-height:31px;color:var(--ink);quotes:"\201C" "\201D"}
+.word .who{left:60px;top:154px;font-family:'Source Sans 3';font-weight:700;font-size:17px;color:var(--navy)}
+.word .who span{font-weight:400;color:var(--grey);font-size:14px}
+.word .qm{left:24px;top:26px;font-family:'Montserrat';font-weight:800;font-size:72px;line-height:72px;color:var(--coral)}
+
+.foot .band{background:var(--red);color:#fff;text-align:center;font-family:'Source Sans 3';font-size:24px;letter-spacing:.08em;line-height:52px}
+.foot .six{background:#fff;text-align:center;font-family:'Source Sans 3';font-size:28px;line-height:34px;padding:18px 0 6px;color:#111}
+.foot .six b{font-weight:800}
+.foot .sm{background:#fff;text-align:center;font-size:13px;line-height:21px;color:var(--grey);padding:6px 40px 26px}
+.foot .sm img{width:84px;height:auto;display:block;margin:12px auto 8px}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="sec door">
+  <div class="city"></div><div class="fade"></div>
+  <img class="logo" src="r/logo-d472fb64f3.gif" alt="The Souled Store">
+  <div class="tag k"><img src="r/crown-without-border-38bb6c455f.png" alt="">Members only</div>
+  <div class="kick k">Psst. You're not on the list yet.</div>
+  <h1 class="ph">Same tees.<br>Two receipts.</h1>
+  <p class="sub">Members pay less on everything, every day. So we put the same three TSS Originals tees through checkout twice. <b>Once without the membership. Once with it.</b></p>
+  <svg class="rope" viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
+   <g fill="none" stroke="#e76a52" stroke-width="4" stroke-linecap="round">
+    <line x1="30" y1="96" x2="30" y2="226"></line><circle cx="30" cy="86" r="9" fill="#e76a52"></circle><line x1="12" y1="228" x2="48" y2="228"></line>
+    <line x1="570" y1="96" x2="570" y2="226"></line><circle cx="570" cy="86" r="9" fill="#e76a52"></circle><line x1="552" y1="228" x2="588" y2="228"></line>
+   </g>
+   <path d="M30 112 Q300 196 570 112" fill="none" stroke="#e76a52" stroke-width="7" stroke-linecap="round"></path>
+   <path d="M30 112 Q300 196 570 112" fill="none" stroke="#f3a08e" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"></path>
+  </svg>
+
+  <div class="rcpt r1">
+   <svg class="zz" viewBox="0 0 244 10" preserveAspectRatio="none"><polygon fill="#181818" points="0,0 244,0 244,0 232,10 220,0 208,10 196,0 184,10 172,0 160,10 148,0 136,10 124,0 112,10 100,0 88,10 76,0 64,10 52,0 40,10 28,0 16,10 4,0 0,6"></polygon></svg>
+   <div class="in">
+    <div class="hd"><img src="r/logo-c5e063aade.png" alt=""><div class="t">THE SOULED STORE</div><div class="o">Checkout #1 · without membership</div></div>
+    <div class="ln"><span>TSS Originals: Vibes</span><span>₹899</span></div>
+    <div class="ln"><span>TSS Originals: Summer</span><span>₹999</span></div>
+    <div class="ln"><span>TSS Originals: Olive Grove</span><span>₹999</span></div>
+    <div class="tot"><span>TOTAL</span><b>₹2,897</b></div>
+    <div class="ft">Full price. Like a regular person.</div>
+   </div>
+   <svg class="zz" viewBox="0 0 244 10" preserveAspectRatio="none"><polygon fill="#eceeef" points="0,10 244,10 244,4 238,0 226,10 214,0 202,10 190,0 178,10 166,0 154,10 142,0 130,10 118,0 106,10 94,0 82,10 70,0 58,10 46,0 34,10 22,0 10,10 0,2"></polygon></svg>
+  </div>
+
+  <div class="rcpt r2">
+   <svg class="zz" viewBox="0 0 250 10" preserveAspectRatio="none"><polygon fill="#181818" points="0,0 250,0 250,4 244,10 232,0 220,10 208,0 196,10 184,0 172,10 160,0 148,10 136,0 124,10 112,0 100,10 88,0 76,10 64,0 52,10 40,0 28,10 16,0 4,10 0,6"></polygon></svg>
+   <div class="in">
+    <div class="hd"><img src="r/logo-c5e063aade.png" alt=""><div class="t">THE SOULED STORE</div><div class="o">Checkout #2 · with membership</div></div>
+    <div class="ln"><span>TSS Originals: Vibes</span><span><s>₹899</s>₹799</span></div>
+    <div class="ln"><span>TSS Originals: Summer</span><span><s>₹999</s>₹899</span></div>
+    <div class="ln"><span>TSS Originals: Olive Grove</span><span><s>₹999</s>₹899</span></div>
+    <div class="ln m"><span>Membership, 12 months</span><span>₹199</span></div>
+    <div class="ln m"><span>Delivery</span><span>On us</span></div>
+    <div class="tot"><span>TOTAL</span><b>₹2,796</b></div>
+    <div class="ft">Membership included. Still cheaper.</div>
+   </div>
+   <svg class="zz" viewBox="0 0 250 10" preserveAspectRatio="none"><polygon fill="#eceeef" points="0,10 250,10 250,2 244,0 232,10 220,0 208,10 196,0 184,10 172,0 160,10 148,0 136,10 124,0 112,10 100,0 88,10 76,0 64,10 52,0 40,10 28,0 16,10 4,0 0,4"></polygon></svg>
+  </div>
+  <div class="clip c1"></div><div class="clip c2"></div>
+  <div class="stamp"><span class="ph">₹101 saved</span><span class="k">on order one</span></div>
+ </div>
+
+ <div class="sec maths">
+  <h2>₹199 pays for itself by <em>tee number two.</em></h2>
+  <div class="dot"></div>
+  <p>Members pay ₹100 less on each of these tees, so two tees cover the year's membership. The third is where you start winning. And a year has a lot of weekends that need a new tee.</p>
+ </div>
+
+ <div class="sec tees">
+  <div class="k">The evidence</div>
+  <h3>Three TSS Originals, two prices each.</h3>
+  <div class="tee t1"><div class="img" style="background-image:url(r/vibes-0e235b6f23.jpg)"></div><div class="nm">Vibes<span>Oversized T-shirt</span></div></div>
+  <div class="tee t2"><div class="img" style="background-image:url(r/summer-fefdffe519.jpg)"></div><div class="nm">Summer<span>Oversized T-shirt</span></div></div>
+  <div class="tee t3"><div class="img" style="background-image:url(r/olive-1dbb1f0c2d.jpg)"></div><div class="nm">Olive Grove<span>Oversized T-shirt</span></div></div>
+    <div class="ptag g1"><s>₹899</s><b>₹799</b><i>Members</i></div>
+  <div class="ptag g2"><s>₹999</s><b>₹899</b><i>Members</i></div>
+  <div class="ptag g3"><s>₹999</s><b>₹899</b><i>Members</i></div>
+  <div class="more">Everything on the site has a member price. <a>See yours</a></div>
+ </div>
+
+ <div class="sec perks">
+  <svg class="lines" viewBox="0 0 600 760" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#a7a9ac" stroke-width="1.5" stroke-dasharray="3 6"><path d="M190 300 L190 262"></path><path d="M410 300 L410 262"></path><path d="M190 476 L190 506"></path><path d="M410 476 L410 506"></path></g></svg>
+  <div class="k">Not just the tees</div>
+  <h3>The other perks in the ₹199</h3>
+  <div class="card"><img class="cg" src="r/logo-d472fb64f3.gif" alt=""><img class="cr" src="r/crown-without-border-38bb6c455f.png" alt=""><div class="ph">Member</div><div class="v">VALID 12 MONTHS · ONLINE + IN STORE</div></div>
+  <div class="pk p1"><img src="r/icons-01-dce14dc3c3.png" alt=""><h4>Big discounts</h4><div class="dl"></div><p>On ALL products, every day. Why wait for a sale?</p></div>
+  <div class="pk p2"><img src="r/icons-02-10e20c45aa.png" alt=""><h4>Reserved access</h4><div class="dl"></div><p>Select products and designs before everyone else.</p></div>
+  <div class="pk p3"><img src="r/icons-03-fb5c747938.png" alt=""><h4>Free delivery</h4><div class="dl"></div><p>Shipping charges are on us.</p></div>
+  <div class="pk p4"><img src="r/icons-04-05f0bbff1c.png" alt=""><h4>Wherever you go</h4><div class="dl"></div><p>Online, and across our 60+ stores pan-India.</p></div>
+ </div>
+
+ <div class="sec pass">
+  <div class="k">Pick your pass</div>
+  <h3>Get past the rope.</h3>
+  <div class="tk tk1"><div class="in"><div class="mo">3 months</div><div class="pm">(₹49.6/month)</div><div class="pr">₹149</div><div class="sv">Save 33%</div></div></div>
+  <div class="tk tk2"><div class="band">MOST POPULAR</div><div class="in"><div class="mo">12 months</div><div class="pm">(₹16.5/month)</div><div class="pr">₹199</div><div class="sv">Save 74.8%</div></div><div class="stub"><span>ADD MEMBERSHIP TO CART</span></div><div class="notch n1"></div><div class="notch n2"></div></div>
+  <div class="tear">Tear here. Your cart switches to member prices right away.</div>
+ </div>
+
+ <div class="sec word">
+  <div class="qm">“</div>
+  <q>You not only recover the money you've spent on it, but save so much more!</q>
+  <div class="who">Atharva, Pune <span>· a member, on our membership page</span></div>
+ </div>
+
+ <div class="foot">
+  <div class="band">HOMEGROWN INDIAN BRAND</div>
+  <div class="six">Over <b>6 Million</b> Happy Customers</div>
+  <div class="sm"><img src="r/logo-c5e063aade.png" alt="The Souled Store">COD available · 30 days easy returns &amp; exchanges<br>The Souled Store · Unsubscribe · Preferences</div>
+ </div>
+</div></body></html>

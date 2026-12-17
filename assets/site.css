@@ -213,6 +213,7 @@ section.concepts,section.flows,section.subs,section.loyalty,section.how{padding-
 .viewer{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#121317;color:#fff}
 .viewer::backdrop{background:rgba(18,19,23,.6)}
 .viewer[open]{animation:vopen .3s ease both}
+.viewer:focus{outline:none}
 @keyframes vopen{from{opacity:0}to{opacity:1}}
 .v-inner{display:grid;grid-template-columns:minmax(0,1fr) 420px;height:100%}
 .v-stage{overflow-y:auto;overflow-x:hidden;padding:40px 24px 80px;display:flex;justify-content:center;overscroll-behavior:contain}
@@ -280,12 +281,15 @@ section.concepts,section.flows,section.subs,section.loyalty,section.how{padding-
   .clients .hand{margin-top:0}
   .cases .mono{grid-row:auto}
   .foot{grid-template-columns:1fr}
-  .v-inner{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
-  .v-stage{padding:16px 0 30px}
-  .v-side{max-height:44dvh;padding:16px 20px 22px;gap:10px}
-  .v-head{font-size:24px}
-  .v-idea,.v-pal,.v-fonts,.v-open{display:none}
-  .v-top{position:absolute;right:12px;top:12px}
+  /* viewer on phones: the email gets the whole screen; details open as a sheet */
+  .v-inner{display:block;position:relative;height:100%}
+  .v-stage{height:100%;padding:0 0 calc(86px + env(safe-area-inset-bottom))}
+  .v-mail{border-radius:0;box-shadow:none}
+  .v-top,.v-nav .round{display:none}
+  .v-nav .textlink{margin-left:0}
+  .v-side{position:absolute;left:0;right:0;bottom:0;z-index:3;max-height:84dvh;padding:14px 22px calc(28px + env(safe-area-inset-bottom));gap:14px;border-radius:22px 22px 0 0;transform:translateY(105%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s linear .32s;box-shadow:0 -24px 60px -24px rgba(0,0,0,.6)}
+  .viewer.info .v-side{transform:none;visibility:visible;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s}
+  .v-head{font-size:26px}
 }
 @media (max-width:520px){
   .nav .btn-sm{padding:0 14px;font-size:14px}
@@ -348,3 +352,20 @@ section.motion{padding-top:120px}
 .mp-note h3{font-size:28px;line-height:1.2}
 .mp-note p{margin-top:8px;color:var(--ink2);font-size:17px}
 @media (max-width:900px){.mp-item{grid-template-columns:1fr;gap:26px}.mp-item:nth-child(even) .mp-copy{order:0}.mp-gif{order:-1}.mp-list{gap:80px}.mp-note{grid-template-columns:1fr}}
+
+/* viewer controls (phones) */
+.v-sheet-top{display:none;align-items:center;justify-content:space-between;margin:-2px 0 -4px}
+.v-hide{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:15px;cursor:pointer}
+.v-bar{display:none;position:absolute;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:2;align-items:center;gap:8px;padding:8px;border-radius:18px;background:rgba(24,25,30,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff;box-shadow:0 18px 40px -16px rgba(0,0,0,.75)}
+.v-bar button{flex:none;height:44px;border:0;border-radius:12px;cursor:pointer;font:inherit}
+.v-x,.v-bp,.v-bn{width:44px;background:rgba(255,255,255,.12);color:#fff;font-size:18px}
+.v-bn{background:#fff;color:#121317}
+.v-bt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;padding:0 2px}
+.v-bt b{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v-bt span{font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.66);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v-info{padding:0 15px;background:var(--hl)!important;color:var(--ink);font-weight:600;font-size:15px}
+.v-x:focus-visible,.v-bp:focus-visible,.v-bn:focus-visible,.v-info:focus-visible{outline:2px solid var(--hl);outline-offset:2px}
+.v-scrim{display:none;position:absolute;inset:0;z-index:2;background:rgba(10,11,14,.5);opacity:0;pointer-events:none;transition:opacity .3s}
+.viewer.info .v-scrim{opacity:1;pointer-events:auto}
+@media (max-width:900px){.v-sheet-top,.v-bar{display:flex}.v-scrim{display:block}}
+@media (max-width:360px){.v-bt span{display:none}.v-info{padding:0 12px}}

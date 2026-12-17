@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8">
+<title>Our colours have first names – BlissClub (concept)</title>
+<style>
+@font-face{font-family:'Inter';src:url(r/inter-light-de26ba0441.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Inter';src:url(r/inter-regular-7b32e07aca.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Inter';src:url(r/inter-medium-d832b03265.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Inter';src:url(r/inter-semibold-e35d9d8617.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Inter';src:url(r/inter-bold-a38dbda688.woff2) format('woff2');font-weight:700}
+:root{--cream:#f7f2ea;--sand:#efe8dd;--ink:#191712;--coral:#ff7c63;--orange:#f4510b;--mute:#6f675c;--mute2:#8b8173;--navy:#1c283c;--lilac:#707ab1;--plum:#63354b;--green:#303d33}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Inter',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#fff;border:1px solid #e5e5e5;overflow:hidden;display:flex;align-items:center;justify-content:flex-start}
+.inbox .av img{height:38px;width:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:var(--cream);overflow:hidden}
+.strip{height:32px;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500}
+.strip b{font-weight:700;margin-left:4px}
+.head{height:62px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:1px solid var(--sand)}
+.head img{height:22px;width:auto;display:block}
+.head .nav{display:flex;gap:18px;font-size:13px;font-weight:500}
+
+.hero{padding:40px 32px 10px;text-align:center}
+.hero .eb{font-size:11px;font-weight:600;letter-spacing:2.4px;color:var(--orange)}
+.hero h1{margin-top:12px;font-size:40px;line-height:44px;font-weight:600;letter-spacing:-1px}
+.hero h1 span{color:var(--coral)}
+.row{display:flex;gap:12px;margin-top:30px;justify-content:center}
+.pc{width:172px;position:relative}
+.pc .ph{width:172px;height:215px;border-radius:14px;overflow:hidden;background:#eee}
+.pc .ph img{width:172px;height:215px;object-fit:cover;display:block}
+.tag{position:absolute;left:10px;top:168px;width:152px;background:#fff;border-radius:9px;overflow:hidden;box-shadow:0 8px 18px rgba(25,23,18,.22)}
+.tag .tb{padding:7px 0 6px;text-align:center;color:#fff}
+.tag .tb b{display:block;font-size:17px;line-height:18px;font-weight:700;letter-spacing:1.5px}
+.tag .tb span{display:block;font-size:9px;line-height:11px;font-weight:500;letter-spacing:.4px;opacity:.9}
+.tag .nm{padding:9px 6px 9px;font-size:17px;line-height:20px;font-weight:600;letter-spacing:-.2px}
+.tag .ft{height:7px}
+.pc.t1 .tag{transform:rotate(-4deg)}.pc.t2 .tag{transform:rotate(2.5deg)}.pc.t3 .tag{transform:rotate(-2deg)}
+.pc .pi{margin-top:62px;font-size:12px;line-height:17px;color:var(--mute)}
+.pc .pi b{color:var(--ink);font-weight:600}
+.hero p{margin:24px auto 0;width:470px;font-size:16px;line-height:25px;color:#3a352e}
+.hero p b{font-weight:600;color:var(--ink)}
+
+.give{padding:34px 32px 10px}
+.give .h{text-align:center;font-size:12px;font-weight:600;letter-spacing:2.2px;color:var(--mute2)}
+.give .h2{margin-top:8px;text-align:center;font-size:28px;line-height:32px;font-weight:600;letter-spacing:-.5px}
+.cards{margin-top:20px;display:flex;gap:12px}
+.gc{flex:1;border-radius:16px;padding:22px 20px 20px;position:relative}
+.gc.a{background:var(--coral);color:#fff}
+.gc.b{background:#fff;border:1px solid #e6ddd0}
+.gc .who{font-size:11px;font-weight:600;letter-spacing:1.8px;opacity:.85}
+.gc .big{margin-top:8px;font-size:40px;line-height:42px;font-weight:700;letter-spacing:-1px}
+.gc .big small{font-size:18px;font-weight:600;letter-spacing:0}
+.gc .d{margin-top:8px;font-size:13.5px;line-height:19px}
+.gc.b .d{color:var(--mute)}
+.unl{margin:14px auto 0;width:max-content;background:var(--ink);color:#fff;border-radius:40px;padding:8px 16px 7px;font-size:12px;font-weight:600;letter-spacing:.4px}
+
+.blank{margin:34px 32px 0;background:#fff;border-radius:18px;padding:30px 30px 30px;text-align:center;border:1px solid #e6ddd0}
+.blank .q{font-size:22px;line-height:28px;font-weight:600;letter-spacing:-.3px}
+.btag{margin:20px auto 0;width:300px;border-radius:14px;overflow:hidden;border:2px solid var(--ink);transform:rotate(-1.5deg);background:#fff}
+.btag .tb{background:var(--ink);color:#fff;padding:10px 0 9px}
+.btag .tb b{display:block;font-size:26px;line-height:28px;font-weight:700;letter-spacing:2px}
+.btag .tb span{display:block;font-size:11px;line-height:14px;font-weight:500;letter-spacing:.4px;opacity:.85}
+.btag .ln{height:76px;position:relative}
+.btag .ln i{position:absolute;left:30px;right:30px;bottom:24px;border-bottom:2px dashed #b9b0a3}
+.btag .ln em{position:absolute;left:0;right:0;top:20px;font-style:normal;font-size:13px;color:var(--mute2)}
+.blank .cta{margin:26px auto 0;width:280px;height:50px;border-radius:40px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;letter-spacing:1.4px}
+.blank .sm{margin-top:12px;font-size:12px;color:var(--mute2)}
+
+.steps{margin:30px 32px 0;display:flex;gap:10px;padding-bottom:12px}
+.st{flex:1;padding:16px 14px;border-top:2px solid var(--ink)}
+.st b{display:block;font-size:12px;font-weight:700;color:var(--coral);letter-spacing:1px}
+.st span{display:block;margin-top:6px;font-size:13px;line-height:18px;color:#3a352e}
+
+.photo{margin:26px 32px 0;border-radius:18px;overflow:hidden;position:relative;height:300px}
+.photo img{width:536px;height:596px;object-fit:cover;display:block;margin-top:-60px}
+.photo .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 20px;background:linear-gradient(rgba(25,23,18,0),rgba(25,23,18,.78));color:#fff}
+.photo .cap b{display:block;font-size:24px;line-height:28px;font-weight:600;letter-spacing:-.4px}
+.photo .cap span{display:block;margin-top:4px;font-size:13px;opacity:.9}
+
+.foot{margin-top:36px;background:#000;color:#fff;text-align:center;padding:34px 32px 30px}
+.foot img{height:24px;width:auto;display:block;margin:0 auto}
+.foot .w{margin-top:14px;font-size:15px;font-weight:500}
+.foot .l{margin-top:16px;display:flex;justify-content:center;gap:16px;font-size:12px;color:rgba(255,255,255,.75)}
+.foot .f2{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);font-size:11px;line-height:17px;color:#9a9288}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="strip">Friends don't let friends pay full price ·<b>Refer &amp; Earn</b></div>
+ <div class="head"><img src="r/logo_k-6abef5c0b7.png" alt="blissclub"><div class="nav"><span>Shop All</span><span>Bestsellers</span><span>Refer &amp; Earn</span></div></div>
+
+ <div class="hero">
+  <div class="eb">REFER A FRIEND</div>
+  <h1>Our colours have<br><span>first names.</span></h1>
+  <div class="row">
+   <div class="pc t1"><div class="ph"><img src="r/p_naina_navy-20e811f776.jpg" alt="Ultimate Leggings - Lite in Naina Navy"></div>
+    <div class="tag"><div class="tb" style="background:#1c283c"><b>HELLO</b><span>my name is</span></div><div class="nm" style="color:#1c283c">Naina Navy</div><div class="ft" style="background:#1c283c"></div></div>
+    <div class="pi"><b>Ultimate Leggings – Lite</b><br>₹999 · ★ 4.8</div></div>
+   <div class="pc t2"><div class="ph"><img src="r/p_bella_blue_lilac-271b0fdd0b.jpg" alt="Ultimate Leggings - Lite in Bella Blue Lilac"></div>
+    <div class="tag"><div class="tb" style="background:#707ab1"><b>HELLO</b><span>my name is</span></div><div class="nm" style="color:#5a64a0">Bella Blue Lilac</div><div class="ft" style="background:#707ab1"></div></div>
+    <div class="pi"><b>Ultimate Leggings – Lite</b><br>₹999 · ★ 4.8</div></div>
+   <div class="pc t3"><div class="ph"><img src="r/p_prachi_purple_mulberry-d3145d326e.jpg" alt="Ultimate Leggings - Lite in Prachi Purple Mulberry"></div>
+    <div class="tag"><div class="tb" style="background:#63354b"><b>HELLO</b><span>my name is</span></div><div class="nm" style="color:#63354b">Prachi Purple</div><div class="ft" style="background:#63354b"></div></div>
+    <div class="pi"><b>Ultimate Leggings – Lite</b><br>₹999 · ★ 4.8</div></div>
+  </div>
+  <p>Naina Navy. Bella Blue. Prachi Purple. Gargi Green. Somewhere in your phone there's a Naina, a Bella and a Prachi who'd love them. <b>Send her ₹500 off her first order.</b></p>
+ </div>
+
+ <div class="give">
+  <div class="h">GIVE SOME, GET SOME</div>
+  <div class="h2">You both win.</div>
+  <div class="cards">
+   <div class="gc a"><div class="who">SHE GETS</div><div class="big"><small>flat </small>₹500<small> off</small></div><div class="d">on her first BlissClub order of ₹1,000 or more, with a code made just for her.</div></div>
+   <div class="gc b"><div class="who">YOU GET</div><div class="big">3000<small> Blisscoins</small></div><div class="d">worth ₹300, in your account once her order is delivered. Use them on your next order.</div></div>
+  </div>
+  <div class="unl">No limit. Invite as many friends as you want.</div>
+ </div>
+
+ <div class="blank">
+  <div class="q">So, who's getting the next name tag?</div>
+  <div class="btag"><div class="tb"><b>HELLO</b><span>my name is</span></div><div class="ln"><em>your friend's name here</em><i></i></div></div>
+  <div class="cta">GET MY REFERRAL LINK →</div>
+  <div class="sm">Enter your email, then share the link on WhatsApp or email.</div>
+ </div>
+
+ <div class="steps">
+  <div class="st"><b>01</b><span>Get your unique link with your email.</span></div>
+  <div class="st"><b>02</b><span>Share it on WhatsApp, email, or copy it anywhere.</span></div>
+  <div class="st"><b>03</b><span>She saves ₹500. You get 3000 Blisscoins on delivery.</span></div>
+ </div>
+
+ <div class="photo"><img src="r/friends-deb94abef8.jpg" alt="Three friends in BlissClub leggings"><div class="cap"><b>Let's #KeepMoving. Together.</b><span>Every friend you bring is one more woman who moves.</span></div></div>
+
+ <div class="foot">
+  <img src="r/logo_foot-4bd84616e5.png" alt="blissclub">
+  <div class="w">Let's #KeepMoving</div>
+  <div class="l"><span>Our Story</span><span>Refer and Earn</span><span>BlissQueen Royalty</span><span>Store Locator</span></div>
+  <div class="f2">Blissclub Fitness Private Limited · HSR Layout, Bengaluru 560102<br>You're receiving this because you're a BlissClub member · Unsubscribe</div>
+ </div>
+</div></body></html>
