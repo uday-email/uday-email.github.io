@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8"><title>SUGAR Cosmetics · spec email v2</title>
+<style>
+@font-face{font-family:'Playfair Display';src:url(r/pfd-400i-682cdaa40a.woff2) format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'Playfair Display';src:url(r/pfd-500i-682cdaa40a.woff2) format('woff2');font-weight:500;font-style:italic}
+@font-face{font-family:'Jost';src:url(r/jost-400-d3fc5b412c.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Jost';src:url(r/jost-500-d3fc5b412c.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Jost';src:url(r/jost-600-d3fc5b412c.woff2) format('woff2');font-weight:600}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Jost',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#111;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inbox .av img{width:30px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;overflow:hidden;background:linear-gradient(180deg,#f8ede3 0%,#f4e2d3 20%,#ecccbb 30%,#c98b8f 44%,#8e3a52 56%,#5a1730 68%,#2e0a18 80%,#16040b 100%)}
+.head{padding:28px 0 0;text-align:center}
+.head img{height:24px;width:auto;display:block;margin:0 auto}
+.head .br{margin-top:10px;font-size:10.5px;font-weight:600;letter-spacing:3px;color:#9a6a58}
+.open{padding:34px 40px 26px;text-align:center}
+.k{font-size:11px;font-weight:600;letter-spacing:3.2px;color:#9a6a58}
+.open h1{margin-top:12px;font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:56px;line-height:60px;letter-spacing:-1px;color:#3b0f1f}
+.hero img{display:block;width:600px;height:500px}
+.intro{padding:26px 70px 10px;text-align:center;font-size:16px;line-height:25px;color:#5b3a33}
+
+.tl{position:relative;padding:44px 40px 20px 92px}
+.line{position:absolute;left:56px;top:56px;bottom:120px;width:2px;background:linear-gradient(180deg,#c9926e,#e6b98f 40%,#f3d3a9)}
+.beat{position:relative;margin-bottom:56px}
+.beat .dot{position:absolute;left:-43px;top:14px;width:16px;height:16px;border-radius:8px;background:#f8ede3;border:2px solid #c9926e}
+.beat .tm{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:40px;line-height:44px;letter-spacing:-.5px}
+.beat img.ph{display:block;width:468px;height:320px;object-fit:cover;margin-top:16px;border-radius:3px;box-shadow:0 18px 40px rgba(40,8,18,.22)}
+.beat .cap{margin-top:18px;font-size:19px;line-height:26px;font-weight:500}
+.beat .cap span{font-weight:400;opacity:.8}
+.chip{margin-top:14px;display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:600;letter-spacing:2.2px}
+.chip img{width:34px;height:34px;border-radius:17px;display:block;border:2px solid rgba(255,255,255,.7)}
+.b1{color:#3b0f1f}.b1 .chip{color:#7a4a3c}
+.b2,.b3{color:#fff}.b2 .chip,.b3 .chip{color:#f3d3a9}
+.b3 .dot{background:#5a1730;border-color:#f3d3a9}.b2 .dot{background:#b46f7d;border-color:#f3d3a9}
+
+.fin{padding:10px 40px 0;text-align:center;color:#fff}
+.fin .tm{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:22px;color:#f3d3a9;letter-spacing:.5px}
+.fin h2{margin-top:6px;font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:58px;line-height:62px;letter-spacing:-1px;color:#f6dcbc}
+.fin img.case{display:block;width:520px;height:auto;margin:30px auto 0;border-radius:4px}
+.fin .pn{margin-top:24px;font-family:'Playfair Display',serif;font-style:italic;font-size:30px;line-height:34px;color:#fff}
+.fin .sh{margin-top:8px;font-size:12px;font-weight:600;letter-spacing:2.4px;color:#f3d3a9}
+.fin .pr{margin-top:10px;font-size:17px;color:#fff}
+.btn{display:inline-block;margin-top:24px;background:linear-gradient(90deg,#d9a77d,#f6dcbc 50%,#d9a77d);color:#2b0916;font-weight:600;font-size:14px;letter-spacing:3px;padding:17px 44px;border-radius:2px}
+.alt{margin:44px 40px 0;padding-top:28px;border-top:1px solid rgba(243,211,169,.25);text-align:center}
+.alt .q{font-family:'Playfair Display',serif;font-style:italic;font-size:22px;color:#f6dcbc}
+.alt .row{margin-top:18px;display:flex;gap:16px;justify-content:center}
+.alt .c{width:252px;text-align:center}
+.alt .c img{display:block;width:252px;height:auto;border-radius:3px}
+.alt .c b{display:block;margin-top:12px;font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:21px;color:#fff}
+.alt .c span{display:block;margin-top:4px;font-size:11px;font-weight:600;letter-spacing:1.6px;color:#d9b893;line-height:16px}
+.foot{margin-top:48px;padding:28px 40px 32px;text-align:center;border-top:1px solid rgba(243,211,169,.18)}
+.foot img{height:20px;width:auto;display:block;margin:0 auto}
+.foot .f{margin-top:12px;font-size:11.5px;line-height:18px;color:rgba(255,255,255,.55)}
+.foot .f span{text-decoration:underline}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="head"><img src="r/logo_k-3e448b77a7.png" alt="SUGAR"><div class="br">BEAUTY RUSH · 11–31 DEC</div></div>
+ <div class="open">
+  <div class="k">NEW YEAR'S EVE, IN THREE SHADES</div>
+  <h1>One night.<br>Three lips.</h1>
+ </div>
+ <div class="hero"><img id="gifhero" src="r/motion-25adb4259f.gif" alt="The same lips changing shade from 7 pm to 11:58 pm"></div>
+ <div class="intro">Same lips, three moments. The Glide Peptide Tripstick™ carries three lipsticks and a mirror in one sling. Here's how the 31st goes.</div>
+
+ <div class="tl">
+  <div class="line"></div>
+  <div class="beat b1"><div class="dot"></div>
+   <div class="tm">7:00 pm</div>
+   <img class="ph" src="r/n7pm-a13c679ce4.jpg" alt="">
+   <div class="cap">Dinner with the family.<br><span>Keep it soft.</span></div>
+   <div class="chip"><img src="r/chip_parisian-ad2219e073.jpg" alt="">05 · PARISIAN PINK</div>
+  </div>
+  <div class="beat b2"><div class="dot"></div>
+   <div class="tm">10:30 pm</div>
+   <img class="ph" src="r/n10pm-8a1a6299e4.jpg" alt="">
+   <div class="cap">The group photo.<br><span>Go deeper.</span></div>
+   <div class="chip"><img src="r/chip_mulberry-37d7043da1.jpg" alt="">06 · MOSCOW MULBERRY</div>
+  </div>
+  <div class="beat b3"><div class="dot"></div>
+   <div class="tm">11:58 pm</div>
+   <img class="ph" src="r/n1158-783aece2e8.jpg" alt="">
+   <div class="cap">Two minutes to midnight.<br><span>The mirror's already in your bag.</span></div>
+   <div class="chip"><img src="r/chip_mauve-9a72e49ae0.jpg" alt="">11 · MALTA MAUVE</div>
+  </div>
+ </div>
+
+ <div class="fin">
+  <div class="tm">12:00 am</div>
+  <h2>Happy New Year.</h2>
+  <img class="case" src="r/case_pink-620207a1f2.jpg" alt="SUGAR Glide Peptide Tripstick in Pink Parade">
+  <div class="pn">Pink Parade</div>
+  <div class="sh">PARISIAN PINK · MOSCOW MULBERRY · MALTA MAUVE</div>
+  <div class="pr">Rs. 1,699</div>
+  <div class="btn">PACK FOR THE 31ST</div>
+ </div>
+
+ <div class="alt">
+  <div class="q">Planning a different night?</div>
+  <div class="row">
+   <div class="c"><img src="r/tile_bare-f5f23c500f.jpg" alt=""><b>Bare Affair</b><span>POSITANO PEACH · SAHARA SANDS<br>LISBON LATTE</span></div>
+   <div class="c"><img src="r/tile_mocha-d921fdb7e8.jpg" alt=""><b>Mocha Moment</b><span>LISBON LATTE · MIAMI MOCHA<br>TULUM TOFFEE</span></div>
+  </div>
+ </div>
+
+ <div class="foot">
+  <img src="r/logo_w-3dba0aec65.png" alt="SUGAR">
+  <div class="f">hello@sugarcosmetics.com · © 2026 SUGAR Cosmetics · <span>Unsubscribe</span></div>
+ </div>
+</div></body></html>

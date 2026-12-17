@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8"><title>The Derma Co · spec email v2</title>
+<style>
+@font-face{font-family:'Roboto';src:url(r/rb-400-2019d890f0.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Roboto';src:url(r/rb-700-f38007a10a.woff2) format('woff2');font-weight:700}
+:root{--ink:#111;--body:#4a4a4a;--grey:#6f6f6f;--line:#e1e3e4;--paper:#f4f6f8;--teal:#217a6e;--mint:#e3fbf5;--purple:#880689}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Roboto',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#fff;border:1px solid #e6e6e6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inbox .av img{width:34px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+
+.mail{width:600px;background:#fff;overflow:hidden}
+.strip{height:32px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;letter-spacing:1.6px}
+.head{height:68px;display:flex;align-items:center;justify-content:center}
+.head img{height:28px;width:auto;display:block}
+.open{display:flex;align-items:center;background:#fff}
+.open .t{flex:1;padding:10px 0 30px 44px}
+.k{font-size:11px;font-weight:700;letter-spacing:2.4px;color:var(--teal)}
+.open h1{margin-top:12px;font-size:40px;line-height:44px;font-weight:700;letter-spacing:-1px}
+.open h1 span{color:var(--purple)}
+.open p{margin-top:12px;font-size:15px;line-height:23px;color:var(--body)}
+.open img{width:230px;height:auto;display:block;flex:none}
+.hero img{display:block;width:600px;height:520px}
+
+.drop{position:relative;padding:40px 44px 10px 104px}
+.dl{position:absolute;left:66px;top:0;bottom:46px;width:3px;background:linear-gradient(180deg,#c99ccd,#880689)}
+.stop{position:relative;margin-bottom:44px}
+.stop .dot{position:absolute;left:-48px;top:4px;width:18px;height:22px;background:var(--purple);border-radius:50% 50% 50% 50% / 60% 60% 40% 40%}
+.stop .day{font-size:12px;font-weight:700;letter-spacing:2.4px;color:var(--teal)}
+.stop h3{margin-top:6px;font-size:24px;line-height:30px;font-weight:700}
+.stop p{margin-top:6px;font-size:14.5px;line-height:22px;color:var(--body)}
+.stop .vis{display:flex;gap:16px;align-items:center;margin-top:14px}
+.stop img.dr{width:210px;height:auto;display:block;border-radius:4px}
+.stop img.ct{width:150px;height:auto;display:block;border:1px solid var(--line);box-shadow:0 8px 18px rgba(17,17,17,.10)}
+.stop .cap{font-size:12px;line-height:18px;color:var(--grey)}
+.big{display:flex;gap:26px;margin-top:10px}
+.big div{font-size:13.5px;line-height:19px;color:var(--body)}
+.big b{display:block;font-size:56px;line-height:60px;color:var(--purple);letter-spacing:-2px}
+
+.you{margin:0 44px;border-top:3px solid var(--purple);padding-top:26px;text-align:center}
+.you .day{font-size:12px;font-weight:700;letter-spacing:2.4px;color:var(--teal)}
+.you h2{margin-top:8px;font-size:30px;line-height:36px;font-weight:700;letter-spacing:-.5px}
+.card{margin-top:20px;display:flex;align-items:center;gap:16px;text-align:left;border:1px solid var(--line);padding:12px 18px 12px 8px}
+.card img{width:92px;height:auto;display:block}
+.card .n{font-size:15px;font-weight:700;line-height:20px}
+.card .p{margin-top:4px;font-size:15px}.card .p s{color:var(--grey);font-size:13px;margin-left:6px}
+.card .o{margin-top:6px;display:inline-block;font-size:11px;font-weight:700;letter-spacing:1px;color:var(--purple);background:#f6e9f6;padding:4px 8px;border-radius:3px}
+.btn{display:block;margin-top:16px;background:var(--teal);color:#fff;font-weight:700;font-size:16px;padding:17px 0;border-radius:4px;letter-spacing:.3px}
+.sa{margin-top:16px;font-size:14px;color:var(--body)}
+.sa b{color:var(--teal);text-decoration:underline}
+.foot{margin-top:36px;background:var(--paper);padding:26px 44px;text-align:center}
+.foot img{width:140px;height:auto;display:block;margin:0 auto}
+.foot .ys{margin-top:10px;font-size:12.5px;line-height:19px;color:var(--body)}
+.foot .fine{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;line-height:17px;color:var(--grey)}
+.foot .fine span{text-decoration:underline}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="strip">BUY 1 GET 1 FREE · CODE BFF · SALE ENDING SOON</div>
+ <div class="head"><img src="r/logo-e25db0a9d5.png" alt="The Derma Co"></div>
+ <div class="open">
+  <div class="t">
+   <div class="k">STILL THINKING ABOUT IT?</div>
+   <h1>28 days,<br><span>in one scroll.</span></h1>
+   <p>Here's what the serum you were looking at does, day by day.</p>
+  </div>
+  <img src="r/serum-d49b2b940f.jpg" alt="10% Niacinamide Face Serum with 2% Zinc PCA">
+ </div>
+ <div class="hero"><img id="gifhero" src="r/motion-e0dade99cb.gif" alt="The same face at day 0, day 14 and day 28 with a day counter"></div>
+
+ <div class="drop">
+  <div class="dl"></div>
+  <div class="stop"><div class="dot"></div>
+   <div class="day">DAY 1</div>
+   <h3>Two or three drops.</h3>
+   <p>On damp skin after cleansing, morning and night.</p>
+   <div class="vis"><img class="dr" src="r/dropper-a95b8a0045.jpg" alt=""><div class="cap">10% niacinamide fades marks.<br>2% zinc PCA keeps oil in check.</div></div>
+  </div>
+  <div class="stop"><div class="dot"></div>
+   <div class="day">DAY 14</div>
+   <h3>Marks start to fade.</h3>
+   <div class="vis"><img class="ct" src="r/cert-49c13dcf20.jpg" alt="Clinical efficacy certificate"><div class="cap">Not our words: the lab's.<br>CCFT Laboratories,<br>report no. CCFT1705.</div></div>
+  </div>
+  <div class="stop"><div class="dot"></div>
+   <div class="day">DAY 28</div>
+   <div class="big"><div><b>97%</b>saw their acne marks look better</div><div><b>81%</b>saw less oil</div></div>
+  </div>
+ </div>
+
+ <div class="you">
+  <div class="day">DAY 0</div>
+  <h2>Starts whenever you do.</h2>
+  <div class="card"><img src="r/serum-d49b2b940f.jpg" alt=""><div><div class="n">10% Niacinamide Face Serum<br><span style="font-weight:400;color:#6f6f6f;font-size:13.5px">with 2% Zinc PCA · 30 ml</span></div><div class="p"><b>₹515</b><s>MRP ₹599</s></div><div class="o">BUY 1 GET 1 FREE WITH CODE BFF</div></div></div>
+  <div class="btn">Start day 0</div>
+  <div class="sa">Not sure it's for your skin? <b>Take the free 2-minute skin assessment</b></div>
+ </div>
+
+ <div class="foot">
+  <img src="r/ys-a8f9dc0b15.png" alt="Young Scientists">
+  <div class="ys">Every order on our website funds science education for a child, with Bhumi NGO.</div>
+  <div class="fine">Results from a clinical study of 36 respondents over 28 days of continued use, and certificate CCFT1705. B1G1 on selected products; the lower-priced product is free. T&amp;Cs on thedermaco.com.<br>The Derma Co · Honasa Consumer Limited, New Delhi · <span>Unsubscribe</span></div>
+ </div>
+</div></body></html>

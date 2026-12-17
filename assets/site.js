@@ -42,6 +42,20 @@
     wall.addEventListener('click', function (e) { var b = e.target.closest('.wall-item'); if (b) openViewer(b.getAttribute('data-slug')); });
   })();
 
+  /* ---------- emails that move ---------- */
+  (function () {
+    var row = $('#motion-row'); if (!row) return;
+    C.filter(function (c) { return c.motion; }).forEach(function (c, i) {
+      var b = el('button', { type: 'button', class: 'mtile', 'data-slug': c.slug, 'aria-label': c.brand + ': ' + c.head + '. Open the animated email.' });
+      b.innerHTML = '<span class="mt-win"><img src="' + c.motion + '" alt="" loading="lazy" decoding="async" width="360"></span>' +
+        '<span class="c-brand">' + esc(c.brand) + '</span>' +
+        '<span class="c-head">' + esc(c.head) + '</span>' +
+        '<span class="mt-moves">' + esc(c.moves) + '</span>';
+      row.appendChild(b);
+    });
+    row.addEventListener('click', function (e) { var b = e.target.closest('.mtile'); if (b) openViewer(b.getAttribute('data-slug')); });
+  })();
+
   /* ---------- gallery ---------- */
   var grid = $('#grid'), filters = $('#filters');
   var visible = C.slice();
@@ -53,20 +67,23 @@
       filters.appendChild(b);
     };
     mk('All', C.length, '', true);
+    var nm = C.filter(function (c) { return c.motion; }).length;
+    if (nm) mk('Emails that move', nm, '__motion', false);
     order.forEach(function (k) { mk(k, cats[k], k, false); });
     filters.addEventListener('click', function (e) {
       var b = e.target.closest('.chip'); if (!b) return;
       $$('.chip', filters).forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       var cat = b.getAttribute('data-cat');
-      visible = C.filter(function (c) { return !cat || c.cat === cat; });
-      $$('.card', grid).forEach(function (card) { card.hidden = !!cat && card.getAttribute('data-cat') !== cat; });
+      var keep = function (c) { return !cat || (cat === '__motion' ? !!c.motion : c.cat === cat); };
+      visible = C.filter(keep);
+      $$('.card', grid).forEach(function (card) { card.hidden = !keep(byslug(card.getAttribute('data-slug'))); });
       requestAnimationFrame(measureAll);
     });
 
     C.forEach(function (c) {
       var card = el('button', { type: 'button', class: 'card', 'data-slug': c.slug, 'data-cat': c.cat, 'aria-label': c.brand + ': ' + c.head + '. Open the concept.' });
       card.innerHTML =
-        '<span class="win"><img src="' + thumb(c) + '" alt="" loading="lazy" decoding="async" width="600" height="' + Math.round(c.h) + '"><span class="open">open the email</span></span>' +
+        '<span class="win"><img src="' + thumb(c) + '" alt="" loading="lazy" decoding="async" width="600" height="' + Math.round(c.h) + '">' + (c.motion ? '<span class="mv">it moves</span>' : '') + '<span class="open">open the email</span></span>' +
         '<span class="c-brand">' + esc(c.brand) + '</span>' +
         '<span class="c-head">' + esc(c.head) + '</span>' +
         '<span class="c-type">' + esc(c.type.toLowerCase()) + '</span>';
@@ -106,7 +123,7 @@
     frame.style.height = c.h + 'px';
     frame.title = c.brand + ' email concept';
     frame.src = '/concepts/' + c.slug + '/';
-    $('#v-type').textContent = c.type + ' · ' + c.cat;
+    $('#v-type').textContent = c.type + ' · ' + c.cat + (c.motion ? ' · animated' : '');
     $('#v-brand').textContent = c.brand;
     $('#v-head').textContent = c.head;
     $('#v-idea').textContent = c.idea;

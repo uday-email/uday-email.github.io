@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8"><title>FableStreet · spec email v2</title>
+<style>
+@font-face{font-family:'Bai Jamjuree';src:url(r/bai-300-ddc936c2d7.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Bai Jamjuree';src:url(r/bai-400-2f3ff8efc8.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Bai Jamjuree';src:url(r/bai-500-fa42e9afd3.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Bai Jamjuree';src:url(r/bai-600-1d9ebee282.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Roboto';src:url(r/roboto-400-616d3dfbd3.woff2) format('woff2');font-weight:400}
+:root{--ink:#29282b;--navy:#1a2650;--cream:#f7e8da;--blush:#fdf7f7;--grey:#808080;--line:#e6e2dd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Bai Jamjuree','Roboto',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#fff;border:1px solid #e6e6e6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inbox .av img{width:32px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+.r{font-family:'Roboto',Arial,sans-serif}
+.mail{width:600px;background:#fff;overflow:hidden}
+.head{height:60px;display:flex;align-items:center;justify-content:center}
+.head img{height:16px;width:auto;display:block}
+.hero{position:relative;height:470px;overflow:hidden;background:#2a2a2a}
+.hero img{display:block;width:600px;height:582px;object-fit:cover}
+.hero .ov{position:absolute;left:0;right:0;bottom:0;padding:110px 36px 32px;background:linear-gradient(rgba(20,20,20,0),rgba(20,20,20,.72))}
+.hero .k{color:rgba(255,255,255,.75);font-size:11px;letter-spacing:3px}
+.hero h1{margin-top:10px;color:#fff;font-weight:300;font-size:34px;line-height:42px;letter-spacing:5px;text-transform:uppercase}
+.hero h1 b{font-weight:600}
+.lead{padding:30px 56px 26px;text-align:center;font-size:16px;line-height:25px;font-weight:300;color:#3d3c40}
+.wk img{display:block;width:600px;height:440px}
+.ag{padding:30px 34px 6px}
+.agh{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px;border-bottom:1.5px solid var(--navy)}
+.agh .a{font-weight:600;font-size:13px;letter-spacing:3px;color:var(--navy)}
+.agh .b{font-size:12px;color:var(--grey);letter-spacing:1px}
+.inv{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.when{width:62px;flex:none;font-size:12px;color:var(--grey);letter-spacing:1px}
+.when b{display:block;font-weight:600;font-size:14px;letter-spacing:2px;color:var(--ink)}
+.what{flex:1;border-left:3px solid var(--navy);background:var(--cream);padding:9px 12px}
+.tt{font-weight:600;font-size:15px;color:var(--navy)}
+.dc{margin-top:2px;font-size:12.5px;line-height:18px;color:#5a585e}
+.rs{flex:none;width:52px;text-align:center;font-weight:600;font-size:11px;letter-spacing:1.6px;color:#fff;background:var(--navy);padding:7px 0;border-radius:14px}
+.one{margin:26px 34px 0;display:flex;align-items:center;gap:18px;background:var(--blush);padding:14px}
+.one img{width:96px;height:128px;object-fit:cover;display:block;flex:none}
+.one .k{font-size:11px;letter-spacing:2.4px;color:var(--grey)}
+.one .n{margin-top:6px;font-weight:600;font-size:17px;color:var(--ink)}
+.one .p{margin-top:4px;font-size:15px;color:var(--ink)}
+.btn{display:block;margin:22px 34px 0;background:var(--navy);color:#fff;text-align:center;font-weight:600;font-size:14px;letter-spacing:3px;padding:17px 0}
+.btnn{margin-top:8px;text-align:center;font-size:12px;color:var(--grey);letter-spacing:.5px}
+.next{margin-top:34px;display:flex;background:#2a2a2a;height:340px}
+.next .ov{flex:1;padding:0 30px;display:flex;flex-direction:column;justify-content:center}
+.next img{width:234px;height:340px;object-fit:cover;object-position:50% 40%;display:block;flex:none}
+.next .k{color:rgba(255,255,255,.65);font-size:11px;letter-spacing:3px}
+.next h3{margin-top:8px;color:#fff;font-weight:500;font-size:24px;line-height:30px;letter-spacing:1px}
+.next .l{margin-top:14px;color:#fff;font-size:12px;letter-spacing:2.4px;text-decoration:underline}
+.foot{background:var(--navy);padding:26px 40px;text-align:center}
+.foot img{height:14px;width:auto;display:block;margin:0 auto}
+.foot .f{margin-top:12px;font-size:11px;line-height:17px;color:rgba(255,255,255,.65)}
+.foot .f span{text-decoration:underline}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="head"><img src="r/logo-1b7614ddf8.svg" alt="Fable Street"></div>
+ <div class="hero">
+  <img src="r/hero_blazer-72f535ea4a.jpg" alt="FableStreet single breasted blazer, black">
+  <div class="ov"><div class="k">YOU HAVE 5 NEW INVITES</div><h1>One blazer.<br><b>Five invites.</b></h1></div>
+ </div>
+ <div class="lead">Your week is already planned.<br>So is what you'll wear to it.</div>
+ <div class="wk"><img id="gifhero" src="r/motion-2ee6b4c448.gif" alt="A week calendar filling up from Monday to Friday, one outfit per day, the same blazer every day"></div>
+
+ <div class="ag">
+  <div class="agh"><span class="a">AGENDA</span><span class="b">5 events · 1 blazer</span></div>
+  <div class="inv"><div class="when"><b>MON</b>10:00</div><div class="what"><div class="tt">Quarterly review</div><div class="dc">Dress code: blazer + Flared Trousers, Off White · <span class="r">₹</span>2,495</div></div><div class="rs">YES</div></div>
+  <div class="inv"><div class="when"><b>TUE</b>13:00</div><div class="what"><div class="tt">Client lunch</div><div class="dc">Dress code: blazer + Flared Plaid Midi Skirt, Black · <span class="r">₹</span>2,595</div></div><div class="rs">YES</div></div>
+  <div class="inv"><div class="when"><b>WED</b>All day</div><div class="what"><div class="tt">Desk day, no meetings</div><div class="dc">Dress code: blazer + Striped Wide Leg Trousers, Olive · <span class="r">₹</span>1,995</div></div><div class="rs">YES</div></div>
+  <div class="inv"><div class="when"><b>THU</b>16:00</div><div class="what"><div class="tt">The presentation</div><div class="dc">Dress code: blazer + Livin Wide Leg Pants, Black · <span class="r">₹</span>1,995</div></div><div class="rs">YES</div></div>
+  <div class="inv"><div class="when"><b>FRI</b>18:00</div><div class="what"><div class="tt">Leaving drinks</div><div class="dc">Dress code: blazer + Striped Mandarin Collar Top, Beige · <span class="r">₹</span>1,525</div></div><div class="rs">YES</div></div>
+ </div>
+
+ <div class="one">
+  <img src="r/p_blazer-aafbef2e92.jpg" alt="Single Breasted Blazer, Black">
+  <div><div class="k">ON EVERY INVITE</div><div class="n">Single Breasted Blazer, Black</div><div class="p"><span class="r">₹</span>3,495</div></div>
+ </div>
+ <div class="btn">ACCEPT ALL FIVE</div>
+ <div class="btnn">Shop the blazer and the week</div>
+
+ <div class="next">
+  <div class="ov"><div class="k">NEXT WEEK</div><h3>New invites,<br>new workwear.</h3><div class="l">SEE THE EDIT</div></div>
+  <img src="r/work_dress-f72ee5d9e3.jpg" alt="FableStreet workwear campaign">
+ </div>
+ <div class="foot">
+  <img src="r/logo_w-f6c852b27b.svg" alt="Fable Street">
+  <div class="f">Fable Street Lifestyle Solutions Pvt. Ltd. · Gurugram<br>You're receiving this because you subscribed at fablestreet.com · <span>Unsubscribe</span></div>
+ </div>
+</div></body></html>

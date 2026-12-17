@@ -1,4 +1,9 @@
 C = [
+("sgr", "SUGAR Cosmetics", "sugarcosmetics.com", "Makeup", "Festive campaign", "One night. Three lips.", "New Year's Eve with their Tripstick, told as one night: the background turns from champagne to midnight while the same lips change shade from 7:00 to 11:58 pm.", ["#3b0f1f", "#f8ede3", "#c98b8f", "#f3d3a9", "#16040b"], "Jost, Playfair Display"),
+("plm", "Plum BodyLovin'", "plumgoodness.com", "Skin & wellness", "Gift guide", "Can't take everyone on holiday? Send the holiday.", "Their scents are named like places, so a departures board flips through Bora Bora, The Tropics, The Disco and Paris, and everyone on the gift list gets a boarding pass.", ["#170323", "#5c0f8b", "#c2188b", "#f7c6dd", "#fbf1e8"], "Host Grotesk, Source Sans 3"),
+("mme", "Mamaearth", "mamaearth.in", "Skin & wellness", "Birthday sale", "Tonight, everything comes in twos.", "Buy 1 Get 1 told as twins: every bottle splits into 'yours' and 'theirs', and a line down the middle of the email gives each free one a home.", ["#00aeef", "#82c341", "#ebf5e0", "#1d1d1d"], "Open Sans, Cookie"),
+("tdc", "The Derma Co", "thedermaco.com", "Skin & wellness", "Browse abandonment", "28 days, in one scroll.", "Their own Day 0, 14 and 28 study photos with a ticking day counter, then a purple drop line through the 28 days to 'Day 0: starts whenever you do'.", ["#880689", "#217a6e", "#f4f6f8", "#111111"], "Roboto"),
+("fbs", "FableStreet", "fablestreet.com", "Fashion", "Cross-sell", "One blazer. Five invites.", "The workweek as calendar invites: the week fills up Monday to Friday with one outfit a day and the same blazer every day, then you 'Accept all five'.", ["#1a2650", "#f7e8da", "#fdf7f7", "#29282b"], "Bai Jamjuree"),
 ("mtk","Material Kitchen","materialkitchen.com","Pantry & kitchen","New year campaign","A clean slate for the year.","The whole email sits on their own cutting board, extended from Material's product render, with the juice groove framing every block. Board, knife and founders' story land as one set.",["#1d322d","#fdfcee","#964726"],"Teodor, Rom"),
 ("hdy","Heyday Canning Co.","heydaycanning.com","Pantry & kitchen","Seasonal campaign","Hey, soup weather!","A cold January weeknight told in Heyday's own 'Hey' voice. Four soups run as one long patchwork table of their photography, each tagged with a can-label badge.",["#47510b","#fdf9da","#fff24d","#ff5b03"],"HeydaySans, GT America, GT Alpina"),
 ("snz","Sanzo","drinksanzo.com","Drinks","Product education","It's like a lime, but… with hints of tangerine.","Every Sanzo can translates its fruit in brackets. So the email is a phrasebook for all six flavours, running down a gradient of their own can colours.",["#d82061","#8d164e","#fff0f4"],"Trump Gothic Pro, Sharp Sans"),
@@ -41,3 +46,27 @@ C = [
 ("hrf","Herbal Revolution","herbalrev.com","Skin & wellness","Hero product","This shot took a whole season to make.","A Fire Cider poster: a seed-to-shot timeline, every ingredient, three ways to take it, Original against Unsweetened.",["#000000","#d7261e","#f26b1d","#f7b32b"],"Anton, Federo"),
 ("fmtc","Full Moon Tea Company","fullmoonteacompany.com","Tea & coffee","Founder note","A note from Katie.","A handwritten-style thank-you from the founder after a hard year, her Moon Cocoa recipe for the supermoon, and gifts pinned up as taped polaroids.",["#317873","#fffdf6"],"Cinzel"),
 ]
+
+# Animated (GIF) concepts: slug -> small tile GIF and what moves. Full GIFs live in /concepts/<slug>/r/motion-*.gif
+MOTION = {
+ "sgr": {
+  "tile": "/assets/motion/sgr.gif",
+  "moves": "The same lips change shade as the clock runs to midnight."
+ },
+ "plm": {
+  "tile": "/assets/motion/plm.gif",
+  "moves": "A split-flap departures board flips through four scents."
+ },
+ "mme": {
+  "tile": "/assets/motion/mme.gif",
+  "moves": "Every bottle splits into two: yours, and theirs for free."
+ },
+ "tdc": {
+  "tile": "/assets/motion/tdc.gif",
+  "moves": "Day 0 to Day 28 on their own study photos, with a ticking counter."
+ },
+ "fbs": {
+  "tile": "/assets/motion/fbs.gif",
+  "moves": "The week fills up, Monday to Friday, one outfit a day."
+ }
+}

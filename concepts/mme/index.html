@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8"><title>Mamaearth · spec email v2</title>
+<style>
+@font-face{font-family:'Open Sans';src:url(r/os-400-c32e4d4eca.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Open Sans';src:url(r/os-700-a9393be157.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Open Sans';src:url(r/os-800-3b90f1b72b.woff2) format('woff2');font-weight:800}
+@font-face{font-family:'Cookie';src:url(r/cookie-6c502bd8dd.woff2) format('woff2');font-weight:400}
+:root{--ink:#1d1d1d;--body:#4b4b4b;--blue:#00aeef;--deep:#0b8fc6;--green:#82c341;--lg:#ebf5e0;--grey:#8a8a8a;--line:#d7e6c8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Open Sans',Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#fff;border:1px solid #e6e6e6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inbox .av img{width:34px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+.mail{width:600px;background:#fff;overflow:hidden}
+.strip{height:34px;background:var(--lg);display:flex;align-items:center;justify-content:center;gap:9px;font-size:11px;font-weight:700;letter-spacing:1.2px;color:#2f4a1a}
+.strip img{width:18px;height:18px;display:block}
+.head{height:70px;display:flex;align-items:center;justify-content:center}
+.head img{height:28px;width:auto;display:block}
+.open{padding:8px 50px 0;text-align:center}
+.open h1{font-weight:800;font-size:38px;line-height:44px;letter-spacing:-.8px}
+.open h1 span{color:var(--blue)}
+.open p{margin-top:12px;font-size:16px;line-height:24px;color:var(--body)}
+.open p b{color:var(--ink)}
+.hero img{display:block;width:600px;height:500px}
+
+.mirror{position:relative;padding:6px 0 0}
+.axis{position:absolute;left:299px;top:58px;bottom:0;width:2px;background:var(--line)}
+.hdr{display:flex;padding:18px 0 6px}
+.hdr div{flex:1;text-align:center}
+.hdr .y{font-size:12px;font-weight:700;letter-spacing:3px;color:var(--grey);padding-top:12px}
+.hdr .t{font-family:'Cookie',cursive;font-size:40px;line-height:40px;color:var(--deep)}
+.pair{position:relative;padding:26px 0 4px}
+.pnw{text-align:center;position:relative;z-index:2}
+.pn{position:relative;z-index:2;display:inline-block;background:#fff;border:2px solid var(--line);border-radius:20px;padding:6px 14px;font-size:10.5px;font-weight:700;letter-spacing:1.8px;color:#5d8f2c}
+.sides{display:flex;margin-top:14px}
+.sd{flex:1;padding:0 24px;text-align:center}
+.ph{width:220px;height:220px;margin:0 auto;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:6px}
+.ph img{height:206px;width:auto;display:block}
+.lc{margin-top:12px;font-size:15px;line-height:21px;color:var(--body);min-height:42px}
+.rc{margin-top:6px;font-family:'Cookie',cursive;font-size:27px;line-height:27px;color:var(--deep);min-height:54px}
+
+.close{position:relative;padding:34px 50px 40px;text-align:center;background:linear-gradient(180deg,#fff 0%,var(--lg) 100%)}
+.close .eq{font-weight:800;font-size:44px;line-height:48px;color:var(--ink);letter-spacing:-1px}
+.close .eq span{color:var(--green)}
+.close img{width:190px;height:auto;display:block;margin:18px auto 0}
+.close p{margin-top:10px;font-size:15px;line-height:23px;color:var(--body)}
+.btn{display:inline-block;margin-top:20px;background:var(--blue);color:#fff;font-weight:700;font-size:16px;padding:16px 42px;border-radius:30px}
+.close .under{margin-top:12px;font-size:13px;color:var(--grey)}
+.close .under b{color:var(--ink);letter-spacing:1px}
+.close .b2{margin-top:18px;font-size:13.5px;color:#44523a}
+.close .b2 b{color:var(--deep);letter-spacing:1px}
+.fine{padding:20px 48px 28px;text-align:center;font-size:11px;line-height:17px;color:var(--grey);background:var(--lg)}
+.fine span{text-decoration:underline}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="strip"><img src="r/cake-ce61ccc0c0.svg" alt="">BIRTHDAY SALE ENDS TONIGHT · CODE OMG</div>
+ <div class="head"><img src="r/logo-14cbd34587.png" alt="mamaearth"></div>
+ <div class="open">
+  <h1>Tonight, everything<br>comes in <span>twos.</span></h1>
+  <p>Buy 1, get 1 free with code <b>OMG</b>.<br>The first one's yours. Who gets the second?</p>
+ </div>
+ <div class="hero"><img id="gifhero" src="r/motion-4aad760c06.gif" alt="A Mamaearth bottle splitting into two: yours and theirs, free"></div>
+
+ <div class="mirror">
+  <div class="axis"></div>
+  <div class="hdr"><div class="y">YOURS</div><div class="t">theirs</div></div>
+  <div class="pair">
+   <div class="pnw"><div class="pn">ONION SHAMPOO · 400 ML</div></div>
+   <div class="sides">
+    <div class="sd"><div class="ph" style="background:#ffffff"><img src="r/g_onion-2e3e03ef51.jpg" alt=""></div><div class="lc">The shower shelf.</div></div>
+    <div class="sd"><div class="ph" style="background:#ffffff"><img src="r/g_onion-2e3e03ef51.jpg" alt=""></div><div class="rc">your brother's. He keeps finishing yours.</div></div>
+   </div>
+  </div>
+  <div class="pair">
+   <div class="pnw"><div class="pn">VITAMIN C SUNSCREEN SPF 50</div></div>
+   <div class="sides">
+    <div class="sd"><div class="ph" style="background:#ffffff"><img src="r/g_vitc-07f312634b.jpg" alt=""></div><div class="lc">By the door, for mornings.</div></div>
+    <div class="sd"><div class="ph" style="background:#ffffff"><img src="r/g_vitc-07f312634b.jpg" alt=""></div><div class="rc">your work bag, for the 2 pm top-up.</div></div>
+   </div>
+  </div>
+  <div class="pair">
+   <div class="pnw"><div class="pn">ROSEMARY HAIR GROWTH OIL</div></div>
+   <div class="sides">
+    <div class="sd"><div class="ph" style="background:#ffffff"><img src="r/g_rosem-86d8422f49.jpg" alt=""></div><div class="lc">Your Sunday champi.</div></div>
+    <div class="sd"><div class="ph" style="background:#ffffff"><img src="r/g_rosem-86d8422f49.jpg" alt=""></div><div class="rc">Maa's. She taught you the champi.</div></div>
+   </div>
+  </div>
+  <div class="pair">
+   <div class="pnw"><div class="pn">MILKY SOFT HEAD TO TOE WASH</div></div>
+   <div class="sides">
+    <div class="sd"><div class="ph" style="background:#d9effa"><img src="r/t_baby-ec09f8a0fd.jpg" alt=""></div><div class="lc">Bath time at home.</div></div>
+    <div class="sd"><div class="ph" style="background:#d9effa"><img src="r/t_baby-ec09f8a0fd.jpg" alt=""></div><div class="rc">Nani's house, for the weekend stays.</div></div>
+   </div>
+  </div>
+  <div class="pair">
+   <div class="pnw"><div class="pn">BEETROOT TINTED LIP BALM</div></div>
+   <div class="sides">
+    <div class="sd"><div class="ph" style="background:#fff6e7"><img src="r/t_lip-9eed024dc8.jpg" alt=""></div><div class="lc">Your jeans pocket.</div></div>
+    <div class="sd"><div class="ph" style="background:#fff6e7"><img src="r/t_lip-9eed024dc8.jpg" alt=""></div><div class="rc">the friend who always asks, “what's that shade?”</div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="close">
+  <div class="eq">1 + 1 = <span>10</span></div>
+  <img src="r/goodness-1c1fe9f292.png" alt="10 years of Goodness">
+  <p>Ten years of goodness. Two of everything, tonight.</p>
+  <div class="btn">Shop the birthday sale</div>
+  <div class="under">Code <b>OMG</b> · ends tonight</div>
+  <div class="b2">Longer list? Buy 2, get 2 free plus a freebie with <b>B2G2</b>.</div>
+ </div>
+ <div class="fine">Buy 1 Get 1 on selected products; the lower-priced product is free. Can't be combined with other offers. T&amp;Cs on mamaearth.in.<br>Honasa Consumer Limited · New Delhi · <span>Unsubscribe</span></div>
+</div></body></html>

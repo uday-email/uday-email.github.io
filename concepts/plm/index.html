@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html><head><meta name="robots" content="noindex"><meta name="viewport" content="width=600"><meta charset="utf-8"><title>Plum BodyLovin' · spec email v2</title>
+<style>
+@font-face{font-family:'Host Grotesk';src:url(r/hostgrotesk-400-18d421f096.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Host Grotesk';src:url(r/hostgrotesk-500-18d421f096.woff2) format('woff2');font-weight:500}
+@font-face{font-family:'Host Grotesk';src:url(r/hostgrotesk-600-18d421f096.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Host Grotesk';src:url(r/hostgrotesk-700-18d421f096.woff2) format('woff2');font-weight:700}
+@font-face{font-family:'Source Sans 3';src:url(r/sourcesans3-400-114a0e5e16.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Source Sans 3';src:url(r/sourcesans3-600-114a0e5e16.woff2) format('woff2');font-weight:600}
+@font-face{font-family:'Tinos';src:url(r/tinos-400i-250d8daf45.woff2) format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'Roboto';src:url(r/roboto-500-eaefcb9954.woff2) format('woff2');font-weight:500}
+:root{--aub:#170323;--plum:#5c0f8b;--mag:#c2188b;--pink:#f7c6dd;--cream:#fbf1e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e3e3e3;font-family:'Source Sans 3',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.frame{width:680px;margin:0 auto;padding:30px 40px 34px}
+.label{font-family:Arial,sans-serif;font-weight:700;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:#222;margin-bottom:12px}
+.inbox{width:600px;background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:18px;display:flex;gap:12px;border:1px solid #d9d9d9;font-family:Arial,sans-serif}
+.inbox .av{width:40px;height:40px;border-radius:50%;flex:none;background:#fff;border:1px solid #e6e6e6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.inbox .av img{width:34px;height:auto;display:block}
+.inbox .m{flex:1;font-size:14px;line-height:20px;color:#1f1f1f}
+.inbox .s{font-weight:700}.inbox .pv{color:#6b6b6b;font-size:13px}.inbox .dt{color:#6b6b6b;font-size:12px;float:right}
+.credit{width:600px;margin-top:18px;font-family:Arial,sans-serif;font-size:12px;line-height:19px;color:#303030}
+.r{font-family:'Roboto',Arial,sans-serif;font-weight:500}
+
+.mail{width:600px;overflow:hidden;background:linear-gradient(180deg,#170323 0%,#170323 30%,#3a0c4e 40%,#7a2a6e 52%,#c86a98 64%,#f2b9cf 76%,#fbe3df 86%,#fbf1e8 100%)}
+.head{padding:30px 0 0;text-align:center}
+.head img{height:30px;width:auto;display:block;margin:0 auto}
+.open{padding:34px 50px 30px;text-align:center;color:#fff}
+.k{font-family:'Host Grotesk',sans-serif;font-size:11px;font-weight:600;letter-spacing:3px;color:var(--pink)}
+.open h1{margin-top:14px;font-family:'Host Grotesk',sans-serif;font-weight:700;font-size:40px;line-height:44px;letter-spacing:-1px}
+.open h1 em{display:block;margin-top:2px;font-family:'Tinos',serif;font-weight:400;font-size:48px;line-height:54px;letter-spacing:-.5px;color:var(--pink)}
+.hero img{display:block;width:600px;height:560px}
+.intro{padding:28px 70px 26px;text-align:center;font-size:16.5px;line-height:25px;color:#e7d6ee}
+.intro b{color:#fff;font-weight:600}
+
+.journey{padding:10px 40px 0}
+.pass{position:relative;display:flex;height:250px;background:var(--cream);border-radius:10px;overflow:hidden;box-shadow:0 20px 44px rgba(23,3,35,.35)}
+.pass.flip{flex-direction:row-reverse}
+.pass .st{width:200px;height:250px;object-fit:cover;display:block;flex:none}
+.pass .bd{flex:1;padding:18px 22px 16px;border-left:2px dashed #e2cfd9}
+.pass.flip .bd{border-left:0;border-right:2px dashed #e2cfd9}
+.tp{display:flex;justify-content:space-between;font-family:'Host Grotesk',sans-serif;font-size:10px;font-weight:600;letter-spacing:2.2px;color:var(--mag)}
+.pass b{display:block;font-family:'Host Grotesk',sans-serif;font-size:9.5px;font-weight:600;letter-spacing:1.8px;color:#9a8aa3;margin-bottom:2px}
+.who{margin-top:12px;font-family:'Tinos',serif;font-style:italic;font-size:18px;line-height:22px;color:var(--aub)}
+.to{margin-top:10px;font-family:'Host Grotesk',sans-serif;font-weight:700;font-size:32px;line-height:34px;letter-spacing:-.5px;color:var(--plum)}
+.ft{margin-top:12px;display:flex;justify-content:space-between;align-items:flex-end;font-family:'Host Grotesk',sans-serif;font-size:13.5px;font-weight:600;color:var(--aub)}
+.ft i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:#6d5a77}
+.fare{text-align:right;font-size:20px;font-weight:700}
+.n1,.n2{position:absolute;width:20px;height:20px;border-radius:10px;left:190px}
+.pass.flip .n1,.pass.flip .n2{left:auto;right:190px}
+.n1{top:-10px}.n2{bottom:-10px}
+.path{display:block;width:520px;height:70px;margin:0 auto}
+
+.carry{margin:54px 40px 0;display:flex;align-items:center;gap:22px}
+.carry img{width:150px;height:150px;border-radius:75px;display:block;flex:none;border:4px solid #fff;box-shadow:0 12px 28px rgba(23,3,35,.18)}
+.carry .k2{font-family:'Host Grotesk',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:2.4px;color:var(--mag)}
+.carry h3{margin-top:6px;font-family:'Host Grotesk',sans-serif;font-weight:700;font-size:22px;line-height:27px;color:var(--aub)}
+.carry p{margin-top:6px;font-size:15px;line-height:22px;color:#45354f}
+.land{margin:46px 40px 0;padding:26px 0 0;border-top:1px solid rgba(23,3,35,.12);text-align:center}
+.land .bag{font-family:'Host Grotesk',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:2.4px;color:var(--plum)}
+.land p{margin-top:8px;font-size:15.5px;line-height:23px;color:#45354f}
+.btn{display:inline-block;margin-top:22px;background:var(--aub);color:#fff;font-family:'Host Grotesk',sans-serif;font-weight:600;font-size:15px;letter-spacing:.4px;padding:17px 48px;border-radius:30px}
+.foot{margin-top:44px;padding:26px 40px 30px;text-align:center;border-top:1px solid rgba(23,3,35,.1)}
+.foot img{height:24px;width:auto;display:block;margin:0 auto}
+.foot .f{margin-top:10px;font-size:12px;line-height:18px;color:#7a6a82}
+.foot .f span{text-decoration:underline}
+</style><style>html,body{margin:0!important;padding:0!important;background:#ecebe7!important}body{min-width:600px}#mail{margin:0 auto!important}</style></head>
+<body class=""><div class="mail" id="mail">
+ <div class="head"><img src="r/pbl_w-8df1049621.svg" alt="Plum BodyLovin'"></div>
+ <div class="open">
+  <div class="k">THE DECEMBER GIFT LIST</div>
+  <h1>Can't take everyone<br>on holiday?<em>Send the holiday.</em></h1>
+ </div>
+ <div class="hero"><img id="gifhero" src="r/motion-820ffe52bb.gif" alt="A departures board flipping between Bora Bora, The Tropics, The Disco and Paris"></div>
+ <div class="intro">Four getaways, <b>no visa needed.</b><br>Pick a destination for everyone on your list.</div>
+
+ <div class="journey">
+  <div class="pass">
+   <img class="st" src="r/p_bora-bf79c88c8d.jpg" alt="Boardroom in Bora Bora">
+   <div class="bd">
+    <div class="tp"><span>BOARDING PASS</span><span>GATE 01</span></div>
+    <div class="who"><b>PASSENGER</b>Answers emails on leave</div>
+    <div class="to"><b>TO</b>BORA BORA</div>
+    <div class="ft"><div><b>SCENT</b>Boardroom in Bora Bora<i>Fruity floral</i></div><div class="fare"><b>FARE</b><span class="r">₹</span>999</div></div>
+   </div>
+  </div>
+  <img class="path" src="r/path0-479454bf49.svg" alt="">
+  <div class="pass flip">
+   <img class="st" src="r/p_trop-cbaf971d65.jpg" alt="Tropic of Discussion">
+   <div class="bd">
+    <div class="tp"><span>BOARDING PASS</span><span>GATE 02</span></div>
+    <div class="who"><b>PASSENGER</b>The one with a story for everything</div>
+    <div class="to"><b>TO</b>THE TROPICS</div>
+    <div class="ft"><div><b>SCENT</b>Tropic of Discussion<i>Breezy tropical</i></div><div class="fare"><b>FARE</b><span class="r">₹</span>1,300</div></div>
+   </div>
+  </div>
+  <img class="path" src="r/path1-903d67e87f.svg" alt="">
+  <div class="pass">
+   <img class="st" src="r/p_disco-7642c95eea.jpg" alt="Matcha, But Disco">
+   <div class="bd">
+    <div class="tp"><span>BOARDING PASS</span><span>GATE 03</span></div>
+    <div class="who"><b>PASSENGER</b>Yoga at 7, dancing at 11</div>
+    <div class="to"><b>TO</b>THE DISCO</div>
+    <div class="ft"><div><b>SCENT</b>Matcha, But Disco<i>Milky matcha</i></div><div class="fare"><b>FARE</b><span class="r">₹</span>1,300</div></div>
+   </div>
+  </div>
+  <img class="path" src="r/path2-10b0a665d7.svg" alt="">
+  <div class="pass flip">
+   <img class="st" src="r/p_paris-7c8683127e.jpg" alt="Oh So Pistachio">
+   <div class="bd">
+    <div class="tp"><span>BOARDING PASS</span><span>GATE 04</span></div>
+    <div class="who"><b>PASSENGER</b>The dessert-first friend</div>
+    <div class="to"><b>TO</b>PARIS</div>
+    <div class="ft"><div><b>SCENT</b>Oh So Pistachio<i>Creamy pistachio</i></div><div class="fare"><b>FARE</b><span class="r">₹</span>999</div></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="carry">
+  <img src="r/p_diary-6704de33c0.jpg" alt="Pocket Diary Perfume Discovery Set">
+  <div><div class="k2">CARRY-ON</div><h3>Drew a Secret Santa you barely know?</h3><p>Four mini perfumes in a pocket diary. <b><span class="r">₹</span>399.</b></p></div>
+ </div>
+
+ <div class="land">
+  <div class="bag">BAGGAGE ALLOWANCE</div>
+  <p>Checking in the whole list? Orders above <span class="r">₹</span>2,999 get the puffy tote, worth <span class="r">₹</span>1,099, free.</p>
+  <div class="btn">Book their getaway</div>
+ </div>
+
+ <div class="foot">
+  <img src="r/pbl-3c1186117c.svg" alt="Plum BodyLovin'">
+  <div class="f">hello@plumgoodness.com · Thane 400607 · <span>Unsubscribe</span></div>
+ </div>
+</div></body></html>
